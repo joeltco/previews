@@ -1,18 +1,181 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Willow Creek Cooperative Preschool | Westland MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Willow Creek Cooperative Preschool | Westland, Michigan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,650,65&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#fdf8e8;color:#2c3a22;font:18px/1.65 "Comic Neue","Segoe UI",sans-serif}
-.w{max-width:700px;margin:auto;padding:28px 18px}
-.top{border:5px solid #5b8c2a;border-radius:28px 6px 28px 6px;padding:26px;background:#fff}
-h1{margin:0;font-size:clamp(2rem,7vw,3.4rem);line-height:1.1;color:#3f6b17}
-.s{border-radius:18px;padding:18px 22px;margin:16px 0}.a{background:#dcefc4}.y{background:#ffe9a8}.o{background:#ffd9c2}
-a.b{display:inline-block;background:#3f6b17;color:#fff;border-radius:10px;padding:13px 20px;margin:6px 8px 0 0;text-decoration:none;font-weight:700}
-footer{font-size:.78rem;color:#6d7560;margin-top:26px}
-</style></head><body><main class="w">
-<div class="top"><h1>Willow Creek Cooperative Preschool</h1><p>A parent co-op preschool in Westland, founded in 1972.</p><a class="b" href="tel:+17343260078">Call 734-326-0078</a><a class="b" href="mailto:pdwillowcreekpreschool@gmail.com">Ask about enrollment</a><a class="b" href="https://maps.google.com/?q=36660+Cherry+Hill+Rd+Westland+MI+48185">Directions</a></div>
-<div class="s a"><h2>Our classes</h2><p>For children about two to five: a parent and tot class, a 3-year class, a 4-year class and an optional afternoon enrichment class. This year's days, times and tuition: to be confirmed.</p></div>
-<div class="s y"><h2>Parents take part</h2><p>As a co-op, parents volunteer alongside the school. The program follows the HighScope curriculum. There is a fenced playground.</p></div>
-<div class="s o"><h2>Where we are</h2><p>36660 Cherry Hill Rd, Westland, MI 48185. Serving Westland, Wayne, Canton, Garden City, Livonia and nearby.</p></div>
-<footer>Private sample website draft. Details come from public pages and need confirmation. No photos or reviews are copied.</footer>
-</main></body></html>
+:root{--paper:#fff8eb;--ink:#233c31;--green:#28493b;--peach:#f4c6aa;--line:#c8cbbb;--display:Fraunces,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 "DM Sans",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid #a44227;outline-offset:5px}
+.wrap{width:min(100% - 40px,1160px);margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:15px}
+.wordmark{font-family:var(--display);font-size:1.32rem;line-height:1;text-decoration:none}
+.wordmark small{display:block;margin-top:6px;font:600 .76rem/1 "DM Sans",system-ui,sans-serif}
+nav{display:flex;gap:clamp(14px,3vw,34px);align-items:center;font-weight:700;font-size:.9rem}
+nav a{display:inline-flex;min-height:44px;align-items:center}
+.hero{display:grid;gap:30px;padding-block:36px 42px}
+.kicker{margin:0 0 12px;font-size:.82rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--display);font-weight:650;line-height:1.02;margin:0}
+h1{font-size:clamp(2.6rem,6.2vw,5.2rem);letter-spacing:-.05em}
+h2{font-size:clamp(2.05rem,4.6vw,3.8rem);letter-spacing:-.045em}
+h3{font-size:clamp(1.35rem,2.4vw,1.95rem);letter-spacing:-.025em}
+.intro{max-width:34ch;font-size:1.13rem;margin:17px 0 22px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:51px;padding:10px 20px;border:1px solid var(--green);border-radius:7px;background:var(--green);color:var(--paper);font-weight:700;text-decoration:none}
+.button:hover{background:#3b614e}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.button.call{background:transparent;color:var(--green)}
+.button.call:hover{background:#e7ecd5}
+.art{display:block;width:100%;height:auto;border-radius:46% 46% 14px 14px / 25% 25% 14px 14px;background:#d9e5c6}
+.classes{background:#e7ecd5;padding-block:35px 41px;border-block:1px solid #d1d9bd}
+.class-list{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid #b4bda3}
+.class-list li{padding:13px 0;border-bottom:1px solid #b4bda3;display:flex;gap:12px;align-items:center}
+.seed{width:13px;height:17px;flex:none;background:#a84b32;border-radius:80% 15% 80% 15%;transform:rotate(22deg)}
+.classes p,.coop p{margin:12px 0 0;max-width:45ch}
+.bottom{display:grid;gap:16px;padding-block:34px}
+.coop,.visit{border-radius:14px}
+.coop{display:grid;background:var(--peach);overflow:hidden}
+.coop-copy,.visit{padding:26px}
+.playground{display:block;width:100%;height:auto;align-self:end}
+.visit{background:var(--green);color:var(--paper);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.visit :focus-visible{outline-color:#ffdb9f}
+address{font-style:normal;margin:16px 0 20px}
+.visit a{display:inline-flex;align-items:center;min-height:46px;padding-inline:14px;border:1px solid #c2cfb1;border-radius:7px;font-weight:700}
+.visit a:hover{background:#3b614e}
+footer{border-top:1px solid var(--line);padding-block:18px 25px;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.owner-note{margin:0;padding:8px 12px;border-inline-start:3px solid #a84b32;background:#f6e8d8}
+.owner-note strong{display:block}
+@media(max-width:520px){.actions .button{width:100%}}
+@media(min-width:760px){
+.hero{grid-template-columns:1fr 1.05fr;align-items:center;gap:48px;padding-block:64px}
+.classes{padding-block:46px}
+.classes .wrap{display:grid;grid-template-columns:2fr 3fr;gap:36px;align-items:start}
+.class-list{margin-top:0}
+.class-list h3{font-size:clamp(1.2rem,2vw,1.6rem)}
+.bottom{grid-template-columns:2fr 1fr;gap:20px;padding-block:46px}
+.coop-copy,.visit{padding:32px}
+}
+@media(min-width:1000px){
+.class-list{display:grid;grid-template-columns:4fr 5fr;column-gap:24px}
+.class-list li{padding-block:18px}
+.coop{grid-template-columns:1.15fr 1fr}
+.playground{height:100%;object-fit:cover;object-position:bottom;mask-image:linear-gradient(to right,transparent,#000 14%)}
+.playground-sun,.playground-duck{transform:translateX(-62px)}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="wordmark" href="#top">Willow Creek<small>Cooperative Preschool</small></a>
+    <nav aria-label="Main navigation"><a href="#classes">Classes</a><a href="#visit">Location</a></nav>
+  </div>
+</header>
+<main id="top">
+  <section class="wrap hero" aria-labelledby="school">
+    <div>
+      <p class="kicker">Westland, Michigan</p>
+      <h1 id="school">Willow Creek Cooperative Preschool</h1>
+      <p class="intro">A parent co-op where children learn through play and families take part.</p>
+      <div class="actions">
+        <a class="button" href="mailto:pdwillowcreekpreschool@gmail.com?subject=Preschool%20enrollment%20inquiry">Email about enrollment</a>
+        <a class="button call" href="tel:+17343260078">Call 734-326-0078</a>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 560 450" role="img" aria-labelledby="creek-title">
+      <title id="creek-title">A storybook illustration of ducks swimming beneath a willow tree</title>
+      <defs>
+        <pattern id="paper-grain" width="21" height="19" patternUnits="userSpaceOnUse">
+          <path d="M2 4l3 1m10 8 2-1M8 17h1" stroke="#28493b" stroke-opacity=".14" stroke-linecap="round"/>
+        </pattern>
+        <g id="duckling">
+          <path d="M23 20c3-7 9-9 15-6l7 5-10 4c1 10-7 16-20 16C4 39-2 31 0 24c7 5 15 5 23-4Z" fill="#ffd779"/>
+          <path d="m38 17 10 3-10 4" fill="#ce683f"/>
+          <circle cx="33" cy="19" r="1.7" fill="#233c31"/>
+          <path d="M10 30q7 5 15-1" fill="none" stroke="#ad702d" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </defs>
+      <path fill="#eadf9f" d="M0 267q127-83 285-55t275-15v253H0Z"/>
+      <path fill="#83b6af" d="M560 235c-85 44-236-7-281 22-55 36 107 46 76 101-22 39-129 49-149 92h354Z"/>
+      <path fill="#659b94" d="M560 263c-81 20-154 2-214 6 39 18 92 33 80 76-12 42-62 67-98 105h232Z"/>
+      <circle cx="404" cy="107" r="47" fill="#f6cb6c"/>
+      <path d="M62 297c46-59 29-121 61-171 37-61 113-52 166-33-74-1-119 21-131 64-12 47 7 86 0 133-31-12-67-9-96 7Z" fill="#97604b"/>
+      <path d="M112 262q17-32 18-70t26-67m-11 150q7-31 1-60" fill="none" stroke="#724938" stroke-width="4" stroke-linecap="round"/>
+      <path d="M0 41C65-4 159-11 244 22c62 24 93 57 104 116-34-32-62-47-96-50 18 29 23 60 13 92-19-40-42-68-78-80 12 37 7 63-6 81-9-33-22-55-51-70-1 43-19 77-48 95 9-34 10-66 0-87-21 37-48 52-82 64Z" fill="#486b48"/>
+      <path d="M0 54c56-37 128-31 191-17 44 10 86 28 113 53-42-14-80-21-119-17 16 15 25 33 29 54-25-22-49-35-79-36 3 20-3 38-14 52-8-27-19-40-34-49-24 20-53 31-87 34Z" fill="#6b8a55"/>
+      <path d="M15 78q56-18 98-15m51-10q48 3 97 27M18 145q29-11 47-35" fill="none" stroke="#a6b77b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M359 325c22 3 41 3 60 0m-57 49c39 7 87 7 126-3m-38 38q42 6 79-4m-44-112h39" stroke="#c4e0ce" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M421 308c11-4 17-15 21-27 5-14 21-16 31-8 7 6 8 19 0 26-2 23-20 35-47 33-24-1-41-14-46-31 14 7 29 10 41 7Z" fill="#fff3cc"/>
+      <path d="m475 279 22 7-22 7" fill="#d47140"/>
+      <circle cx="468" cy="280" r="2.7" fill="#233c31"/>
+      <path d="M407 313q21 14 39 1" fill="none" stroke="#d2a867" stroke-width="2.6" stroke-linecap="round"/>
+      <use href="#duckling" x="392" y="333"/>
+      <use href="#duckling" x="456" y="352"/>
+      <use href="#duckling" x="335" y="369"/>
+      <g fill="none" stroke="#50734d" stroke-width="4" stroke-linecap="round">
+        <path d="M49 390q-3-33-21-46m20 36q8-30 18-41m31 65q8-26 24-33m-25 22q-1-29-13-41m451-86q-5-27-16-40m16 32q5-27 19-37M199 386q-1-24-12-36m13 30q6-21 17-28"/>
+      </g>
+      <g fill="#bd6547"><circle cx="134" cy="366" r="6"/><circle cx="164" cy="390" r="5"/><circle cx="63" cy="331" r="5"/><circle cx="181" cy="343" r="5"/></g>
+      <path fill="url(#paper-grain)" d="M0 0h560v450H0z"/>
+    </svg>
+  </section>
+  <section class="classes" id="classes" aria-labelledby="class-title">
+    <div class="wrap">
+      <div>
+        <h2 id="class-title">Preschool classes</h2>
+        <p>Ask about current class availability, schedules and tuition.</p>
+      </div>
+      <ul class="class-list">
+        <li><span class="seed" aria-hidden="true"></span><h3>Parent &amp; tot</h3></li>
+        <li><span class="seed" aria-hidden="true"></span><h3>Three-year-olds</h3></li>
+        <li><span class="seed" aria-hidden="true"></span><h3>Four-year-olds</h3></li>
+        <li><span class="seed" aria-hidden="true"></span><h3>Afternoon enrichment</h3></li>
+      </ul>
+    </div>
+  </section>
+  <div class="wrap bottom">
+    <section class="coop" aria-labelledby="coop-title">
+      <div class="coop-copy">
+        <h2 id="coop-title">Parents take part</h2>
+        <p>Families volunteer as part of the cooperative. Children learn hands-on with the HighScope curriculum and have a fenced playground for outdoor play.</p>
+      </div>
+      <svg class="playground" viewBox="0 0 350 158" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <circle class="playground-sun" cx="251" cy="53" r="35" fill="#ffdf8a"/>
+        <path d="M0 158v-22q61-28 129-15t116-1q50-12 105-9v47Z" fill="#a8b379"/>
+        <path d="M0 158v-10q86-24 168-3t182-12v25Z" fill="#6b8a55"/>
+        <g fill="none" stroke="#724938" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M45 112q86 13 178 3t127-2m-305 14q86 13 178 3t127-2" stroke-width="3"/>
+          <path d="M57 104v32m36-29v32m36-31v32m36-32v32m36-34v32m36-35v32m36-35v32m36-32v32m36-29v32" stroke-width="6"/>
+        </g>
+        <path d="M0 7q43 32 112 21M14 17q18 15 21 42m17-30q20 13 26 34m-3-32q23 2 43 14" fill="none" stroke="#486b48" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#486b48">
+          <path d="M35 59q-18-9-16-27 17 9 16 27Zm43 4q-19-4-21-23 16 5 21 23Zm40-18q-21 5-30-9 17-5 30 9Zm-6-17q-13 7-28-4 17-9 28 4Z"/>
+        </g>
+        <use class="playground-duck" href="#duckling" x="230" y="116"/>
+        <path d="M31 145q-2-13-11-18m11 18q3-11 9-13m272 13q2-10 10-15" fill="none" stroke="#28493b" stroke-width="2" stroke-linecap="round"/>
+        <path fill="url(#paper-grain)" d="M0 0h350v158H0z"/>
+      </svg>
+    </section>
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">Find Willow Creek</h2>
+      <address>36660 Cherry Hill Rd<br>Westland, MI 48185</address>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=36660+Cherry+Hill+Rd%2C+Westland%2C+MI+48185">Get directions</a>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Willow Creek Cooperative Preschool</span>
+    <p class="owner-note"><strong>Note for the owner</strong>Preview: we’ll confirm your hours and services with you.</p>
+  </div>
+</footer>
+</body>
+</html>
