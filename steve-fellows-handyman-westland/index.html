@@ -1,19 +1,183 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Steve Fellows Handyman Services | Westland MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Steve Fellows Handyman Services | Westland, Michigan</title>
+<meta name="description" content="Painting, flooring and handyman jobs in Westland, Michigan. Call Steve Fellows at (734) 991-3236.">
 <style>
-body{margin:0;background:#fff;color:#1d1d1d;font:21px/1.6 Georgia,serif}
-.w{max-width:620px;margin:auto;padding:28px 22px}
-header{border-left:12px solid #8c2f39;padding-left:20px}
-h1{font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.1;margin:0}
-a.b{display:block;background:#8c2f39;color:#fff;text-align:center;padding:20px;font-size:1.3rem;font-weight:700;text-decoration:none;margin:20px 0 10px}
-a.m{color:#8c2f39}
-h2{margin-top:40px;border-top:2px solid #eee;padding-top:20px}
-footer{font:.8rem Arial,sans-serif;color:#777;margin-top:40px}
-</style></head><body><main class="w">
-<header><h1>Steve Fellows<br>Handyman Services</h1><p>Westland, Michigan. Big jobs or small.</p></header>
-<a class="b" href="tel:+17349913236">Call Steve: (734) 991-3236</a><p>Or <a class="m" href="mailto:sfellows1970@gmail.com">send an email</a>.</p>
-<h2>What I do</h2><ul><li>Handyman work</li><li>House painting</li><li>Flooring</li></ul>
-<h2>About me</h2><p>Self-employed for 20 years, and glad to help older neighbors (from the public description, to be confirmed).</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer>
-</main></body></html>
+:root{--cream:#f7f0e3;--ink:#29233e;--violet:#3b3057;--rust:#a53e26;--peach:#f7bc9d;--line:#d6c8b9}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--cream);font:1rem/1.55 system-ui,sans-serif}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.03}
+a{color:inherit;text-underline-offset:.22em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.wrap{width:min(1160px,calc(100% - 80px));margin-inline:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:23px;border-bottom:1px solid var(--line)}
+.brand{text-decoration:none;display:grid;line-height:1.05}
+.brand strong{font:700 1.7rem Georgia,serif;letter-spacing:-.045em}
+.brand small,.location{font-weight:750;font-size:.79rem;text-transform:uppercase;letter-spacing:.13em}
+.brand small{margin-top:5px}
+.nav nav{display:flex;align-items:center;gap:28px;font-weight:650}
+.nav nav a{text-decoration:none}
+.nav nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:42px;padding-block:58px 62px}
+.location{color:#83331f;display:flex;align-items:center;gap:9px}
+.location::before{content:"";width:19px;border-top:2px solid currentColor}
+h1{font-size:clamp(3.5rem,6.1vw,6.1rem);letter-spacing:-.064em;margin-block:15px 19px}
+h1 em{font-weight:normal;color:var(--rust)}
+.lede{font-size:1.135rem;max-width:35ch}
+.button{display:inline-flex;min-height:56px;align-items:center;justify-content:center;gap:11px;padding:12px 21px;background:var(--rust);color:#fff;text-decoration:none;font-weight:780;border-radius:5px}
+.button:hover{background:#852f1c}
+.button svg{width:20px;height:20px;flex:none}
+.hero .button{margin-top:25px}
+.house{background:var(--violet);border-radius:160px 160px 8px 8px;border:1px solid var(--violet);overflow:hidden}
+.house svg{display:block;width:100%;height:auto}
+.contact{background:var(--violet);color:var(--cream);border-block:4px solid var(--peach)}
+.contact .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:32px;padding-block:33px}
+.contact h2{font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.045em;margin-bottom:8px}
+.contact p{max-width:47ch;color:#f1ded7}
+.contact-links{display:grid;justify-items:start}
+.contact-phone{font:normal clamp(1.6rem,3.5vw,2.65rem)/1.2 Georgia,serif;text-decoration:none;color:var(--peach)}
+.contact-phone:hover{text-decoration:underline}
+.email{font-weight:650;margin-top:4px;overflow-wrap:anywhere}
+.services{padding-block:71px 64px}
+.services h2{font-size:clamp(2.7rem,5.2vw,4.5rem);letter-spacing:-.05em;margin-bottom:25px}
+.service-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.service-list li{display:grid;grid-template-columns:62px minmax(170px,.8fr) 1.3fr;gap:22px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.service-list svg{width:54px;height:54px;padding:10px;background:#f0dfce;border-radius:50%;color:#883722}
+.service-list h3{font-size:clamp(1.5rem,2.4vw,2.2rem);letter-spacing:-.035em}
+.note{margin-top:30px;border-left:3px solid var(--rust);background:#f0e5d6;padding:11px 15px;font-size:.88rem;width:fit-content}
+footer{background:var(--ink);color:var(--cream);padding-block:28px}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--peach)}
+.footer-location{white-space:nowrap}
+.footer-location::before{content:"· "}
+.sticky{display:none}
+@media(max-width:820px){
+  .wrap{width:calc(100% - 40px)}
+  .hero{gap:24px;padding-block:40px}
+}
+@media(max-width:650px){
+  .nav{padding-block:17px;gap:10px}
+  .nav nav a:last-child{display:none}
+  .brand strong{font-size:1.55rem}
+  .brand small{font-size:.68rem}
+  .hero{grid-template-columns:1fr;gap:28px;padding-block:31px 28px}
+  h1{font-size:clamp(3.15rem,12.3vw,4.8rem);margin-block:10px 15px}
+  .lede{font-size:1.04rem}
+  .hero .button{width:100%;margin-top:19px}
+  .house{border-radius:105px 105px 6px 6px}
+  .contact .wrap{grid-template-columns:1fr;gap:15px;padding-block:25px}
+  .contact h2{margin-bottom:6px}
+  .services{padding-block:39px 32px}
+  .services h2{margin-bottom:20px}
+  .service-list li{grid-template-columns:46px 1fr;gap:4px 13px;padding:12px 0}
+  .service-list svg{grid-row:span 2;width:41px;height:41px;padding:8px;align-self:start}
+  footer{padding:20px 0 calc(84px + env(safe-area-inset-bottom))}
+  .footer-location{display:block}
+  .footer-location::before{content:none}
+  .sticky{display:flex;position:fixed;z-index:2;bottom:0;left:0;right:0;background:var(--cream);border-top:1px solid var(--line);padding:8px 15px calc(8px + env(safe-area-inset-bottom))}
+  .sticky .button{width:100%}
+}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#top"><strong>Steve Fellows</strong><small>Handyman Services</small></a>
+  <nav aria-label="Main navigation"><a href="#services">Services</a><a href="tel:+17349913236">(734) 991-3236</a></nav>
+</header>
+<main id="top">
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div>
+      <p class="location">Westland, Michigan</p>
+      <h1 id="hero-title">A hand with<br> the <em>house.</em></h1>
+      <p class="lede">House painting, flooring and the small jobs on your list, from hanging blinds to putting up a ceiling fan.</p>
+      <a class="button" href="tel:+17349913236">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2 18 18 0 0 1-8-3A18 18 0 0 1 5 12.7a18 18 0 0 1-3-8.1 2 2 0 0 1 2-2.2h3a2 2 0 0 1 2 1.7l.7 3a2 2 0 0 1-.5 2.1l-1.3 1.3a14 14 0 0 0 5.6 5.6l1.3-1.3a2 2 0 0 1 2.1-.5l2.4.5a2 2 0 0 1 1.7 1.7z"/></svg>
+        Call Steve · (734) 991-3236
+      </a>
+    </div>
+    <figure class="house">
+      <svg viewBox="0 0 600 430" role="img" aria-labelledby="house-title">
+        <title id="house-title">Illustrated cutaway of a Westland-style brick ranch with blinds, a ceiling fan, and plank flooring</title>
+        <defs>
+          <pattern id="brick" width="44" height="22" patternUnits="userSpaceOnUse"><rect width="44" height="22" fill="#ac574b"/><path d="M0 0h44M0 11h44M22 0v11M7 11v11" stroke="#e38c72" stroke-width="1.3"/></pattern>
+          <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#766890" stroke-width="1" opacity=".4"/></pattern>
+          <pattern id="shingle" width="24" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h24M12 0v6M0 6h24M5 6v6" fill="none" stroke="#866e96" stroke-width="1"/></pattern>
+        </defs>
+        <path fill="url(#grid)" d="M0 0h600v430H0z"/>
+        <circle cx="429" cy="128" r="73" fill="#e9a68e"/>
+        <path d="M59 327V174m0 54-24-28m24 50 24-38m456 119V140m0 64 20-23m-20 57-26-32" fill="none" stroke="#b7a4c7" stroke-width="2"/>
+        <path d="M28 344h545M55 363h488M87 380h429" fill="none" stroke="#ad9ac2" stroke-width="1.5" stroke-dasharray="10 7"/>
+        <g stroke="#29233e" stroke-width="4" stroke-linejoin="round">
+          <path d="M81 212h438v116H81z" fill="url(#brick)"/>
+          <path d="M454 165v-50h28v57" fill="url(#brick)"/>
+          <path d="M62 213l117-87 244 1 117 86z" fill="#534061"/>
+          <path d="M62 213l117-87 244 1 117 86z" fill="url(#shingle)"/>
+          <path d="M80 212l122-70 211 1 105 69" fill="none" stroke="#f7bc9d" stroke-width="3"/>
+          <path d="M154 209h292v119H154z" fill="#f4d5ba"/>
+          <path d="M154 209h292v90H154z" fill="#dfa497"/>
+          <path d="M154 296h292l37 49H118z" fill="#c98360"/>
+          <path d="M118 345h365v9H118z" fill="#92524a"/>
+          <path d="M150 307h306m-316 12h325m-334 12h344m-300-24 3-11m63 23 2-12m92 24v-12m72 26-5-14m-178 14 1-14" fill="none" stroke="#80504a" stroke-width="2"/>
+          <path d="M181 224h86v61h-86z" fill="#faf0db"/>
+          <path d="M190 234h68v39h-68z" fill="#9e9eb4" stroke-width="2"/>
+          <path d="M190 242h68m-68 7h68m-68 7h68m-68 7h68m-17-29v39" stroke="#554764" stroke-width="1.6"/>
+          <path d="M383 238h33v58h-33z" fill="#f8e8d2"/>
+          <path d="M399 267h8" stroke-width="2"/>
+          <path d="M316 212v19m-40 6 36-5m10 0 34-7" stroke-linecap="round"/>
+          <circle cx="317" cy="233" r="6" fill="#f7bc9d" stroke-width="2"/>
+          <path d="M290 283h48v13h-48z" fill="#8e657f"/>
+          <path d="M297 283v-13h33v13" fill="#f5b78e"/>
+          <path d="M105 248h26v39h-26zm364 0h26v39h-26z" fill="#f0cab1" stroke-width="2"/>
+          <path d="M118 248v39m364-39v39" stroke-width="1.6"/>
+        </g>
+        <path d="M36 328h48m434 0h49M50 392h501" fill="none" stroke="#e2bbbd" stroke-width="1"/>
+        <path d="M50 386v12m501-12v12M46 396l8-8m493 8 8-8" stroke="#e2bbbd" stroke-width="1.5"/>
+      </svg>
+    </figure>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Tell Steve what’s on your list.</h2>
+        <p>Call with your Westland address and a short description of the job to ask about availability.</p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-phone" href="tel:+17349913236">(734) 991-3236</a>
+        <a class="email" href="mailto:sfellows1970@gmail.com">sfellows1970@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap services" id="services" aria-labelledby="services-title">
+    <h2 id="services-title">Around the house</h2>
+    <ul class="service-list">
+      <li>
+        <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="21" height="9" rx="2"/><path d="M25 9h6v9l-13 4v4m-3 0h6v8h-6z"/></svg>
+        <h3>House painting</h3><p>Painting projects around the house.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h28v24H4zM4 14h28M4 22h28M13 6v8m10 0v8m-12 0v8"/></svg>
+        <h3>Flooring</h3><p>Laying new flooring.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5v15M6 13h24"/><circle cx="18" cy="13" r="3"/><path d="M8 25h20m-17 5h14"/></svg>
+        <h3>Fixtures and blinds</h3><p>Ceiling fans, garbage disposals and hanging blinds.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6a8 8 0 0 0-10 10L5 25a4 4 0 0 0 6 6l9-9A8 8 0 0 0 30 12l-5 5-5-5z"/></svg>
+        <h3>Small repair jobs</h3><p>Small plumbing and electrical jobs.</p>
+      </li>
+    </ul>
+    <aside class="note"><strong>Preview</strong> · We’ll confirm current hours, availability and the service list with you.</aside>
+  </section>
+</main>
+<footer><div class="wrap"><span>Steve Fellows Handyman Services <span class="footer-location">Westland, MI</span></span><a href="https://nextdoor.com/pages/steve-fellows-westland-mi/">Find Steve on Nextdoor</a></div></footer>
+<div class="sticky"><a class="button" href="tel:+17349913236">Call Steve · (734) 991-3236</a></div>
+</body>
+</html>
