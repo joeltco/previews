@@ -1,22 +1,238 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>A Step Above Home Improvement LLC | Garden City MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>A Step Above Home Improvement LLC | Garden City, MI</title>
+<meta name="description" content="Roofing, decks, fences and handyman work in Garden City, Michigan. Call A Step Above Home Improvement at (734) 564-0375.">
 <style>
-body{margin:0;background:#f4efe6;color:#2d2a26;font:17px/1.55 Tahoma,sans-serif}
-.w{max-width:680px;margin:auto;padding:30px 20px}
-h1{font:700 clamp(2.2rem,9vw,3.8rem)/1.05 Rockwell,"Roboto Slab",serif;margin:0 0 10px}
-.step{background:#2f6f6a;color:#fff;padding:18px 20px;margin-top:6px;border-radius:4px}
-.s2{margin-left:7%;background:#285f5b}.s3{margin-left:14%;background:#214f4c}.s4{margin-left:21%;background:#1a403d}
-.step h3{margin:0 0 4px}
-a.b{display:inline-block;background:#d9762b;color:#fff;padding:14px 22px;border-radius:4px;text-decoration:none;font-weight:700;margin:6px 6px 22px 0}
-footer{font-size:.78rem;color:#716b62;margin-top:30px}
-</style></head><body><main class="w">
-<h1>A Step Above<br>Home Improvement</h1><p>Handyman, roof, deck and fence work in Garden City, Michigan.</p>
-<a class="b" href="tel:+17345640375">Call (734) 564-0375</a><a class="b" href="mailto:Astepabovehomeimprovementllc@gmail.com">Email for a quote</a>
-<div class="step"><h3>Handyman</h3>The small jobs that pile up.</div>
-<div class="step s2"><h3>Roofs</h3>Ask about repairs.</div>
-<div class="step s3"><h3>Decks</h3>Building and renovation.</div>
-<div class="step s4"><h3>Fences</h3>Ask about your yard line.</div>
-<h2>Experience</h2><p>The business says it has over 10 years in the industry (to be confirmed). Listed hours: 8 to 8, every day (to be confirmed).</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer>
-</main></body></html>
+:root{--ink:#172940;--navy:#142947;--blue:#1e3c68;--paper:#f3f0e8;--white:#fffdf7;--orange:#ffbc80;--rust:#974326;--muted:#46576a;--rule:#b6b9b7}
+*{box-sizing:border-box}
+body{display:flex;flex-direction:column;min-height:100vh;margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.23em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:Georgia,serif;letter-spacing:-.055em;line-height:.98}
+.wrap{width:min(1136px,calc(100% - 48px));margin-inline:auto}
+.mast,.hero{background:var(--navy);color:var(--white)}
+.mast .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:87px;border-bottom:1px solid #506481}
+.wordmark{display:inline-block;font:700 1.78rem/.96 Georgia,serif;letter-spacing:-.055em}
+.wordmark span{display:block;margin-top:8px;font:650 .875rem/1.2 system-ui,sans-serif;letter-spacing:.025em}
+nav{display:flex;align-items:center;gap:28px}
+nav a{font-weight:650;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero-grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:48px;align-items:center;padding-block:52px 44px}
+.kicker{font:750 .875rem/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.hero .kicker{color:var(--orange)}
+h1{font-size:clamp(3rem,6.2vw,5.4rem);margin:16px 0 23px}
+h1 em{display:block;color:var(--orange);font-weight:400}
+.lede{max-width:37ch;color:#dbe5f2;font-size:1.115rem}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 22px;background:var(--orange);color:var(--ink);font-weight:800;text-decoration:none;border-radius:4px}
+.button:hover{background:#ffd1a9}
+.hero .button{margin-top:26px}
+.phone-icon{width:18px;height:18px;flex:none}
+.drawing{border:1px solid #647b9b;background:#203e68}
+.drawing svg{display:block;width:100%;height:auto}
+figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px 18px;flex-wrap:wrap;border-top:1px solid #647b9b;padding:10px 14px;color:#e3eaf5;font-size:.875rem}
+.service-nav{border-block:1px solid var(--rule);background:#e7e9e6}
+.service-nav .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.service-nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:4px;font-weight:750;text-decoration:none}
+.service-nav a+a{border-left:1px solid var(--rule)}
+.service-nav a:hover,.service-nav a:focus-visible{background:var(--white);text-decoration:underline}
+.services{padding-block:66px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px 30px;margin-bottom:22px}
+.section-head .kicker{color:var(--rust)}
+h2{font-size:clamp(2.65rem,5.1vw,4.4rem)}
+.service-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}
+.roof{min-height:305px;position:relative;isolation:isolate;overflow:hidden;background:var(--blue);color:var(--white);padding:30px;display:flex;align-items:end}
+.roof svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.roof h3{font-size:clamp(2.8rem,4.5vw,4.15rem)}
+.roof p{margin-top:8px;color:#e2ebf6}
+.service-list{display:grid;border-top:1px solid var(--rule)}
+.service{display:grid;grid-template-columns:62px 1fr;align-items:center;gap:18px;border-bottom:1px solid var(--rule);padding:15px 12px}
+.service svg{width:59px;height:54px;color:var(--rust)}
+.service h3{font-size:clamp(1.85rem,3.2vw,2.55rem)}
+.service p{margin-top:5px;color:var(--muted)}
+.contact{background:var(--white);border-block:1px solid var(--rule)}
+.contact .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;padding-block:42px}
+.contact .kicker{color:var(--rust);margin-bottom:10px}
+.contact h2{font-size:clamp(2.6rem,4.5vw,4rem)}
+.prep{margin-top:14px;max-width:49ch;color:var(--muted)}
+.contact-links{align-self:center;border-left:1px solid var(--rule);padding-left:30px}
+.contact-links p{margin-top:12px;color:var(--muted)}
+.contact-links .email{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-weight:750}
+footer{flex:1;background:var(--navy);color:var(--white)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px 26px;padding-block:22px}
+footer small{display:block;font-size:.875rem;color:#d9e4f3}
+.owner-note{font-size:.875rem;border-left:3px solid var(--orange);padding:8px 12px;background:#213959}
+.callbar{display:none}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 36px)}
+  .mast .wrap{min-height:74px;gap:10px}
+  .wordmark{font-size:1.52rem}
+  .wordmark span{margin-top:5px}
+  nav{gap:12px;font-size:.875rem}
+  nav .nav-phone,nav .nav-contact{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:22px;padding-block:26px 20px}
+  h1{font-size:clamp(2.68rem,10.4vw,4.55rem);margin:10px 0 12px}
+  .lede{font-size:1rem}
+  .hero .button{margin-top:16px;width:100%}
+  .drawing svg{max-height:320px}
+  figcaption{padding:8px 10px}
+  .service-nav a{font-size:.875rem;min-height:48px}
+  .services{padding-block:36px 32px}
+  .section-head{display:block;margin-bottom:17px}
+  .section-head .kicker{margin-bottom:6px}
+  .service-grid,.contact .wrap{grid-template-columns:1fr}
+  .roof{min-height:198px;padding:20px}
+  .service{padding:10px 6px;gap:12px}
+  .service svg{width:49px;height:47px}
+  .contact .wrap{gap:20px;padding-block:28px}
+  .contact-links{border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}
+  footer .wrap{display:grid}
+}
+@media(max-width:520px){
+  :root{--callbar-height:calc(72px + env(safe-area-inset-bottom,0px))}
+  html{scroll-padding-bottom:var(--callbar-height)}
+  footer{padding-bottom:var(--callbar-height)}
+  .callbar{position:fixed;inset:auto 0 0;z-index:2;display:grid;align-items:center;height:var(--callbar-height);padding:7px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--navy);border-top:1px solid #6a82a0}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="m5 3 4 1 1 5-2 2a12 12 0 0 0 5 5l2-2 5 1 1 4c0 1.1-.9 2-2 2C10 21 3 14 3 5c0-1.1.9-2 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="mast">
+  <div class="wrap">
+    <div class="wordmark">A Step Above<span>Home Improvement LLC</span></div>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+      <a class="nav-phone" href="tel:+17345640375">(734) 564-0375</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Garden City, Michigan</p>
+        <h1 id="headline">Home repairs <em>from roof to yard.</em></h1>
+        <p class="lede">Roofing, decks, fences and handyman work in Garden City.</p>
+        <a class="button" href="tel:+17345640375"><svg class="phone-icon" aria-hidden="true"><use href="#phone"/></svg>Call (734) 564-0375</a>
+      </div>
+      <figure class="drawing">
+        <svg viewBox="0 0 560 356" role="img" aria-labelledby="house-title" xmlns="http://www.w3.org/2000/svg">
+          <title id="house-title">Illustration of a brick Garden City bungalow with a gabled roof, raised deck and picket fence</title>
+          <defs>
+            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7994b9" stroke-opacity=".24"/></pattern>
+            <pattern id="brick" width="28" height="14" patternUnits="userSpaceOnUse"><path d="M0 0H28M0 7H28M0 0V7M14 7V14" fill="none" stroke="#ffe0ba" stroke-opacity=".48"/></pattern>
+            <pattern id="shingles" width="32" height="13" patternUnits="userSpaceOnUse"><path d="M0 0H32M0 6.5H32M0 0v6.5m16 0V13" fill="none" stroke="#adc0dd" stroke-opacity=".55"/></pattern>
+            <path id="picket" d="M0 48V5L4 0l4 5v43Z"/>
+          </defs>
+          <rect width="560" height="356" fill="url(#grid)"/>
+          <g fill="none" stroke="#9eb6d5" stroke-width="1.1">
+            <path d="M27 48V27h21m464 0h21v21m0 260v21h-21m-464 0H27v-21"/>
+            <path d="M41 280h477M89 298h362M89 292v12m362-12v12M100 119V71m-5 5h310m-5-5v42" stroke-dasharray="4 4"/>
+            <path d="M412 247c-6-24 2-43 11-49-5-15 4-32 15-35 2-16 15-21 25-11 13-1 21 10 18 23 17 6 21 24 13 36 11 12 5 29-8 36m-25-45v59m-12-45 12 12 13-19"/>
+            <path d="M44 237c3-15 14-21 23-15 0-10 12-12 19-6m-41 32-8-8m53 18-8-8"/>
+          </g>
+          <g stroke="#142947" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M112 146h244v117H112z" fill="#ba7155"/>
+            <path d="M112 146h244v117H112z" fill="url(#brick)" stroke="none"/>
+            <path d="M356 146l53-28v118l-53 27z" fill="#905542"/>
+            <path d="m110 98 251 0 56 40-320 17z" fill="#38567f"/>
+            <path d="m110 98 251 0 56 40-320 17z" fill="url(#shingles)" stroke="none"/>
+            <path d="m361 98 28-25 43 53-15 12z" fill="#294366"/>
+            <path d="M385 108V79l14-8 12 9v43" fill="#ba7155"/>
+            <path d="m119 144 80-63 78 63z" fill="#e7b18a"/>
+            <path d="M164 119h68m-58-8h49m-37-9h24" stroke="#905542" stroke-width="1.2"/>
+            <path d="m106 148 93-73 92 73" fill="none" stroke="#ffe3bd" stroke-width="4"/>
+            <path d="M96 154h264l60-17" fill="none" stroke="#ffe3bd" stroke-width="3"/>
+            <path d="M131 172h57v49h-57zm73 0h57v49h-57z" fill="#213e66" stroke="#ffe3bd"/>
+            <path d="M159 172v49m73-49v49m-101-25h57m16 0h57" stroke="#ffe3bd" stroke-width="1.5"/>
+            <path d="M291 164h37v88h-37z" fill="#e0a16f" stroke="#ffe3bd"/>
+            <path d="M299 173h21v29h-21z" fill="#2a476e"/>
+            <circle cx="299" cy="214" r="2" fill="#142947" stroke="none"/>
+            <path d="M112 251h244v12H112z" fill="#dfbf9c"/>
+            <path d="m272 242 98 0 40-21 0 11-40 23h-98z" fill="#e1a276" stroke="#ffe3bd"/>
+            <path d="M370 255v16m35-36v14m-124 6v14M273 254h77v7h-82v6h-7v7h86v-7h8v-12" fill="#b57553" stroke="#ffe3bd" stroke-width="1.5"/>
+            <path d="M350 240v-31h20l40-22v35m-40-13v30m-13-27v28m25-35v27m12-34v28m9-33v27" fill="none" stroke="#ffd3a6" stroke-width="2"/>
+          </g>
+          <g transform="translate(395 245)" fill="#efbc93" stroke="#142947" stroke-width="1.6">
+            <path d="M0 14h116v7H0zm0 20h116v6H0z"/>
+            <use href="#picket"/><use href="#picket" x="15"/><use href="#picket" x="30"/><use href="#picket" x="45"/>
+            <use href="#picket" x="60"/><use href="#picket" x="75"/><use href="#picket" x="90"/><use href="#picket" x="105"/>
+          </g>
+          <path d="M62 279h55m-40 8h28m345 18h27m-344-34h103" fill="none" stroke="#9eb6d5"/>
+        </svg>
+        <figcaption><span>Garden City bungalow study</span><span>Illustration</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <nav class="service-nav" aria-label="Jump to a service">
+    <div class="wrap">
+      <a href="#roofing">Roofing</a>
+      <a href="#decks">Decks</a>
+      <a href="#fences">Fences</a>
+      <a href="#handyman">Handyman</a>
+    </div>
+  </nav>
+  <section class="wrap services" id="services" aria-labelledby="services-title">
+    <div class="section-head">
+      <h2 id="services-title">Home improvement services</h2>
+    </div>
+    <div class="service-grid">
+      <article class="roof" id="roofing">
+        <svg viewBox="0 0 620 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><pattern id="roof-lines" width="54" height="26" patternUnits="userSpaceOnUse"><path d="M0 0h54M0 13h54M0 0v13m27 0v13" fill="none" stroke="#859abb" stroke-width="1.4"/></pattern></defs>
+          <path d="M119 142 316 27h230l-95 115Z" fill="url(#roof-lines)" stroke="#a4b9d9"/>
+          <path d="m384 144 162-117 127 117M384 144h-265m290 9 137-100 139 100M546 54v112m-91-38v48m157-48v48" fill="none" stroke="#ffbc80" stroke-width="2.5"/>
+          <path d="M99 166h540M546 15v-10M316 15V5m0 5h230" fill="none" stroke="#b9cae3" stroke-dasharray="4 4"/>
+        </svg>
+        <div><h3>Roofing</h3><p>Ask about roof repairs.</p></div>
+      </article>
+      <div class="service-list">
+        <article class="service" id="decks">
+          <svg viewBox="0 0 64 56" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m4 34 26-13 30 7-25 14zM4 34v6l31 8 25-15v-5M35 42v6M15 36l23-13m-12 16 24-13M9 31V16l21-10 27 6v14M9 16l24 6 24-10M33 22v15m-12-18v8m23-8v13"/></svg>
+          <div><h3>Decks</h3><p>Deck building and renovation.</p></div>
+        </article>
+        <article class="service" id="fences">
+          <svg viewBox="0 0 64 56" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 43V16l5-7 5 7v27zm14 0V16l5-7 5 7v27zm14 0V16l5-7 5 7v27zm14 0V16l5-7 5 7v27zM3 22h58M3 36h58"/></svg>
+          <div><h3>Fences</h3><p>Ask about your fence project.</p></div>
+        </article>
+        <article class="service" id="handyman">
+          <svg viewBox="0 0 64 56" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 43 26-25 7 7-26 25a5 5 0 0 1-7-7Zm17-32 6-6 9 3 13 13-6 6-11-11-4 2zm12 28 9 9m-5 4 9-9m-7 5 7-7"/></svg>
+          <div><h3>Handyman</h3><p>Bring your list of small repairs.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Project inquiries</p>
+        <h2 id="contact-title">Talk through the job.</h2>
+        <p class="prep">Start with your address and what you’d like repaired or changed. If you’re emailing about a deck or fence, include a photo and rough dimensions if you have them.</p>
+      </div>
+      <div class="contact-links">
+        <a class="button" href="tel:+17345640375"><svg class="phone-icon" aria-hidden="true"><use href="#phone"/></svg>Call (734) 564-0375</a>
+        <p>Listed hours · Daily, 8 am–8 pm</p>
+        <a class="email" href="mailto:astepabovehomeimprovementllc@gmail.com">Email about your project</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><strong>A Step Above Home Improvement LLC</strong><small>Garden City, Michigan</small></div>
+    <p class="owner-note"><strong>Preview</strong> · We’ll confirm your hours and services with you.</p>
+  </div>
+</footer>
+<div class="callbar">
+  <a class="button" href="tel:+17345640375"><svg class="phone-icon" aria-hidden="true"><use href="#phone"/></svg>Call (734) 564-0375</a>
+</div>
+</body>
+</html>
