@@ -1,18 +1,320 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Kenz Custom Kutz &amp; Handyman Services | Wayne MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kenz Custom Kutz &amp; Handyman Services · Wayne, MI</title>
+<meta name="description" content="Lawn cutting and handyman work in Wayne, Michigan. Call (734) 686-5868.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#151a12;color:#e8f0dc;font:17px/1.55 "Courier New",monospace}
-.w{max-width:700px;margin:auto;padding:0 20px}
-h1{font:900 clamp(2.2rem,8vw,4.2rem)/1.02 "Arial Black",sans-serif;color:#9bd13c;margin:44px 0 14px}
-.ticket{border:2px dashed #9bd13c;padding:6px 20px;margin:28px 0}
-.ticket p{border-bottom:1px solid #394030;padding:6px 0}
-a.b{display:inline-block;background:#9bd13c;color:#151a12;padding:14px 20px;font-weight:700;text-decoration:none;margin:6px 8px 0 0}
-footer{font-size:.76rem;color:#8b9580;padding:30px 0}
-</style></head><body><main class="w">
-<h1>KENZ CUSTOM KUTZ<br>&amp; HANDYMAN</h1><p>Handyman services in Wayne.</p>
-<a class="b" href="tel:+17346865868">CALL (734) 686-5868</a><a class="b" href="mailto:bigken0828@gmail.com">EMAIL THE JOB</a>
-<div class="ticket"><h2>JOB LIST (examples, to be confirmed)</h2><p>[ ] Lawn cutting</p><p>[ ] Drywall hanging, mud and sand</p><p>[ ] Paint touch-ups</p><p>[ ] Boards, fascia, posts</p></div>
-<h2>HOURS</h2><p>Listed as most days 8 AM to 10 PM, Sunday differs (to be confirmed).</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer></main>
-</body></html>
+:root{--deep:#123b22;--grass:#2e7d32;--grass2:#3f9a42;--lime:#c6e548;--sun:#ffc928;--soil:#3a2a1a;--paper:#f6f4ea;--ink:#121a13}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+.display{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.92}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:10px;font-weight:800;text-decoration:none;font-size:1.02rem}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 5px 0 #c99400}
+.btn-ghost{border:2px solid rgba(255,255,255,.75);color:#fff}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-line{border:2.5px solid var(--ink)}
+
+/* ---------- hero: a mowed lawn with a yard sign in it ---------- */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:
+   repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 90px,rgba(255,255,255,.07) 90px 180px),
+   linear-gradient(180deg,#1d5a2c,#163f22)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% -10%,rgba(255,201,40,.25),transparent 45%);pointer-events:none}
+.nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .mark{width:46px;height:46px;flex:none}
+.brand b{font:400 1.45rem/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.brand small{display:block;font:700 .68rem/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-top:5px}
+.nav .call{font-weight:800;text-decoration:none;background:var(--sun);color:var(--ink);padding:11px 18px;border-radius:8px;white-space:nowrap}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end;padding:34px 0 0}
+.hero-copy{padding-bottom:70px}
+.eyebrow{display:inline-block;background:var(--lime);color:var(--deep);font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:4px}
+.hero h1{font-size:clamp(3.9rem,9.6vw,8.2rem);margin:20px 0 16px}
+.hero h1 span{color:var(--lime)}
+.hero p.lede{font-size:1.18rem;max-width:38ch;opacity:.92}
+.hero .btns{margin-top:30px}
+
+/* the yard sign, planted in the grass fringe */
+.sign{justify-self:center;position:relative;width:min(100%,470px);display:flex;flex-direction:column;align-items:center;transform:rotate(-2.5deg);transform-origin:50% 100%}
+.board{position:relative;width:100%;background:var(--paper);color:var(--ink);border-radius:8px;padding:26px 26px 24px;box-shadow:0 18px 30px rgba(0,0,0,.28),inset 0 0 0 6px var(--sun)}
+.board:before,.board:after{content:"";position:absolute;top:14px;width:9px;height:9px;border-radius:50%;background:#b9b4a2}
+.board:before{left:16px}.board:after{right:16px}
+.board .top{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:14px}
+.board .top svg{width:52px;height:52px;flex:none}
+.board .top b{font:400 1.9rem/.95 Anton,sans-serif;text-transform:uppercase}
+.board .top small{display:block;font:800 .66rem/1 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--grass);margin-top:6px}
+.board .what{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 14px}
+.board .what span{background:var(--deep);color:var(--lime);font:800 .76rem/1 Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:8px 11px;border-radius:5px}
+.board .call-l{font:700 .8rem/1 Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#56604f}
+.board a.num{display:block;font:400 clamp(2.3rem,4.4vw,3.15rem)/1.05 Anton,sans-serif;text-decoration:none;letter-spacing:.01em;margin-top:6px}
+.stakes{display:flex;gap:170px;height:150px}
+.stakes i{display:block;width:12px;height:100%;background:linear-gradient(90deg,#8a8f86,#c9ccc4 45%,#7b8077)}
+.turf{position:absolute;left:0;right:0;bottom:-1px;height:64px;z-index:3;pointer-events:none}
+.turf svg{display:block;width:100%;height:100%}
+
+/* ---------- ribbon ---------- */
+.ribbon{background:var(--sun);color:var(--ink);overflow:hidden;border-block:3px solid var(--ink);position:relative;z-index:4}
+.ribbon div{display:flex;gap:34px;white-space:nowrap;padding:14px 0;font:400 1.5rem/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:.04em;width:max-content;animation:roll 38s linear infinite}
+.ribbon svg{width:20px;height:20px;align-self:center}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ribbon div{animation:none}}
+
+/* ---------- two halves ---------- */
+.split{padding:84px 0 80px}
+.head{margin-bottom:40px;max-width:640px}
+.head h2{font-size:clamp(2.8rem,6vw,4.6rem)}
+.head h2 span{color:var(--grass)}
+.head p{max-width:46ch;color:#3e4a3f;margin-top:16px;font-size:1.08rem}
+.trades{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.trade{border-radius:16px;padding:36px 34px 0;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.trade.lawn{background:var(--grass);color:#fff}
+.trade.lawn:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 40px,rgba(255,255,255,.07) 40px 80px);pointer-events:none}
+.trade.fix{background:#fff;border:3px solid var(--ink)}
+.trade.fix .art{margin-inline:-37px;margin-bottom:-3px}
+.trade>*{position:relative;z-index:1}
+.trade .no{position:absolute;top:22px;right:28px;font:400 7.5rem/1 Anton,sans-serif;color:transparent;-webkit-text-stroke:2px var(--ink);opacity:.16;pointer-events:none}
+.trade.lawn .no{-webkit-text-stroke-color:var(--lime);opacity:.45}
+.trade .tag{font:800 .74rem/1 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;opacity:.8}
+.trade h3{font:400 clamp(2.6rem,4.4vw,3.4rem)/.95 Anton,sans-serif;text-transform:uppercase;margin:12px 0 14px}
+.trade.lawn h3 span{color:var(--lime)}
+.trade.fix h3 span{color:var(--grass)}
+.trade p.body{max-width:42ch;font-size:1.04rem}
+.trade.lawn p.body{opacity:.92}
+.trade .art{margin:auto -34px 0;padding-top:26px}
+.trade.fix .art{padding-top:30px}
+.trade .art svg{display:block;width:100%;height:auto}
+
+/* ---------- book + hours ---------- */
+.book{padding:10px 0 90px}
+.book-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:start}
+.ticket{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:40px;position:relative}
+.ticket h2{font-size:clamp(2.6rem,5vw,3.8rem)}
+.ticket h2 span{color:var(--grass)}
+.ticket .hand{font-size:1.75rem;color:var(--grass);display:block;margin:10px 0 18px;line-height:1.1}
+.tel{display:block;font:400 clamp(2.5rem,6.2vw,4.2rem)/1 Anton,sans-serif;text-decoration:none;color:var(--ink);letter-spacing:.01em}
+.ticket .nof{color:#3e4a3f;font-size:1.06rem;margin:-6px 0 26px;max-width:40ch}
+.mail{display:inline-block;margin-top:14px;font-weight:700;color:var(--grass);word-break:break-all}
+.hours{background:var(--sun);border-radius:16px;padding:38px}
+.hours h3{font:400 2.6rem/1 Anton,sans-serif;text-transform:uppercase}
+.clock{display:flex;align-items:center;gap:18px;margin:24px 0 18px}
+.clock svg{width:88px;height:88px;flex:none}
+.clock b{font:400 2.5rem/1 Anton,sans-serif;display:block;white-space:nowrap}
+.clock span{font-weight:700}
+.hours ul{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:2px solid rgba(18,26,19,.2);font-weight:700}
+.hours li span:last-child{text-align:right}
+.hours li a{text-decoration:none;word-break:break-all}
+.where{margin-top:18px;padding-top:16px;border-top:2px solid rgba(18,26,19,.2);font-weight:700;display:flex;align-items:center;gap:10px}
+.where svg{width:22px;height:22px;flex:none}
+
+footer{background:var(--ink);color:rgba(255,255,255,.66);padding:28px 0;font-size:.86rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer b{color:#fff}
+.mbar{display:none}
+
+@media (max-width:860px){
+  body{font-size:16px}
+  .nav .call{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:10px;padding-top:14px}
+  .hero-copy{padding-bottom:30px}
+  .hero .btns .btn{flex:1 1 100%;justify-content:center}
+  .sign{width:min(100%,330px)}
+  .board{padding:22px 20px 20px}
+  .board .top b{font-size:1.55rem}
+  .board .what .w{display:none}
+  .trade .no{font-size:5rem;top:18px;right:18px}
+  footer{padding-bottom:92px!important}
+}
+@media (max-width:520px){
+  .trade .no{display:none}
+  .stakes{gap:120px;height:80px}
+  .ribbon div{font-size:1.2rem;padding:12px 0}
+  .split{padding:64px 0 56px}.book{padding:0 0 64px}
+  .trades{grid-template-columns:1fr;gap:18px}
+  .trade{padding:28px 22px 0}
+  .trade .art{margin:auto -22px 0}
+  .trade.fix .art{margin:auto -25px -3px}
+  .trade.lawn .art svg{height:180px}
+  .book-grid{grid-template-columns:1fr;gap:20px}
+  .ticket,.hours{padding:28px 22px}
+  .turf{height:44px}
+  .clock b{font-size:2rem}
+  .clock svg{width:70px;height:70px}
+  footer{padding-bottom:100px}
+  .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:30;gap:8px}
+  .mbar a{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;font-weight:800;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+  .mbar .c{background:var(--sun);color:var(--ink);flex:1.4}
+  .mbar .e{background:var(--deep);color:#fff}
+  .mbar svg{width:18px;height:18px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <svg class="mark" viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="10" fill="#c6e548"/><g fill="#123b22"><path d="M8 38 L12 18 L15 38Z"/><path d="M15 38 L20 12 L23 38Z"/><path d="M23 38 L28 15 L31 38Z"/><path d="M31 38 L35 21 L38 38Z"/></g><rect x="6" y="37" width="34" height="3" fill="#123b22"/></svg>
+      <span><b>Kenz Custom Kutz</b><small>&amp; Handyman Services</small></span>
+    </a>
+    <a class="call" href="tel:+17346865868">(734) 686-5868</a>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Wayne, Michigan</span>
+      <h1 class="display">Cut grass.<br><span>Fixed things.</span></h1>
+      <p class="lede">Lawn cutting and handyman work from a local Wayne business. Call or text with the job and ask for a price.</p>
+      <div class="btns">
+        <a class="btn btn-sun" href="tel:+17346865868"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call or text (734) 686-5868</a>
+        <a class="btn btn-ghost" href="mailto:bigken0828@gmail.com?subject=A%20job%20in%20Wayne"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email the job</a>
+      </div>
+    </div>
+    <div class="sign" aria-label="Kenz Custom Kutz yard sign">
+      <div class="board">
+        <div class="top">
+          <svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="10" fill="#123b22"/><g fill="#c6e548"><path d="M8 38 L12 18 L15 38Z"/><path d="M15 38 L20 12 L23 38Z"/><path d="M23 38 L28 15 L31 38Z"/><path d="M31 38 L35 21 L38 38Z"/></g><rect x="6" y="37" width="34" height="3" fill="#c6e548"/></svg>
+          <div><b>Kenz Custom Kutz</b><small>&amp; Handyman Services</small></div>
+        </div>
+        <div class="what"><span>Lawn cutting</span><span>Handyman</span><span class="w">Wayne</span></div>
+        <div class="call-l">Call or text</div>
+        <a class="num" href="tel:+17346865868">(734) 686-5868</a>
+      </div>
+      <div class="stakes" aria-hidden="true"><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="turf" aria-hidden="true"><svg viewBox="0 0 1200 64" preserveAspectRatio="none" id="turf"></svg></div>
+</header>
+
+<div class="ribbon" aria-hidden="true"><div id="ribbon"></div></div>
+
+<section class="split" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="display">The yard and<br><span>the house.</span></h2>
+      <p>Two halves to the name, one local number for both. Tell us what needs doing and ask for a price.</p>
+    </div>
+    <div class="trades">
+      <article class="trade lawn">
+        <span class="no" aria-hidden="true">01</span>
+        <span class="tag">The “Kutz”</span>
+        <h3>Lawn <span>cutting</span></h3>
+        <p class="body">Your grass cut, in Wayne. Call or text with your address and how often you want it done.</p>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 520 190" preserveAspectRatio="xMaxYMax slice">
+            <defs><linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff"/></linearGradient><mask id="fadeM" maskUnits="userSpaceOnUse" x="0" y="70" width="520" height="120"><rect x="0" y="70" width="520" height="120" fill="url(#fadeG)"/></mask></defs>
+            <g mask="url(#fadeM)">
+            <!-- mowed stripes in perspective -->
+            <path d="M0 190 L0 70 L520 70 L520 190Z" fill="#256b2a"/>
+            <path d="M40 190 L150 70 L215 70 L150 190Z" fill="#3f9a42"/>
+            <path d="M260 190 L280 70 L345 70 L370 190Z" fill="#3f9a42"/>
+            <path d="M480 190 L410 70 L475 70 L520 150 L520 190Z" fill="#3f9a42"/>
+            <!-- uncut strip ahead of the mower -->
+            <path d="M370 190 L345 70 L410 70 L480 190Z" fill="#1f5a24"/>
+            <g stroke="#3f9a42" stroke-width="3" stroke-linecap="round"><path d="M392 182 l-4 -14"/><path d="M410 186 l2 -16"/><path d="M430 180 l-3 -12"/><path d="M448 186 l3 -15"/><path d="M400 150 l-2 -10"/><path d="M420 146 l2 -11"/><path d="M386 120 l-1 -8"/><path d="M404 116 l2 -9"/></g>
+            </g>
+            <!-- mower, to scale with the stripe -->
+            <g transform="translate(336 96)">
+              <path d="M30 26 L-8 -40" stroke="#121a13" stroke-width="7" stroke-linecap="round"/>
+              <rect x="-26" y="-48" width="30" height="10" rx="5" fill="#121a13"/>
+              <path d="M18 20 h78 a14 14 0 0 1 14 14 v16 h-92z" fill="#ffc928"/>
+              <rect x="36" y="10" width="40" height="14" rx="5" fill="#121a13"/>
+              <circle cx="30" cy="54" r="12" fill="#121a13"/><circle cx="30" cy="54" r="4" fill="#f6f4ea"/>
+              <circle cx="100" cy="54" r="12" fill="#121a13"/><circle cx="100" cy="54" r="4" fill="#f6f4ea"/>
+            </g>
+          </svg>
+        </div>
+      </article>
+      <article class="trade fix">
+        <span class="no" aria-hidden="true">02</span>
+        <span class="tag">The handyman half</span>
+        <h3>Handyman <span>jobs</span></h3>
+        <p class="body">Repairs, fixes and the odd jobs around the house. Describe what you’ve got and ask whether it’s one we take on.</p>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 520 190">
+            <!-- pegboard with tools -->
+            <rect x="0" y="20" width="520" height="170" fill="#efe9d6"/><rect x="0" y="20" width="520" height="6" fill="#121a13"/>
+            <g fill="#d8d0b6" id="pegs"></g>
+            <!-- hammer -->
+            <g transform="translate(70 46) rotate(-8)">
+              <rect x="22" y="22" width="14" height="110" rx="5" fill="#3a2a1a"/>
+              <path d="M0 8 h58 v24 h-58 z" fill="#121a13"/><path d="M58 8 l18 6 v12 l-18 6z" fill="#121a13"/>
+            </g>
+            <!-- wrench -->
+            <g transform="translate(196 40) rotate(10)">
+              <rect x="16" y="34" width="16" height="104" rx="7" fill="#2e7d32"/>
+              <path d="M24 0 a24 24 0 1 1 -0.1 0 z" fill="#2e7d32"/><rect x="18" y="-4" width="12" height="22" fill="#efe9d6"/>
+            </g>
+            <!-- screwdriver -->
+            <g transform="translate(300 40) rotate(-6)">
+              <rect x="6" y="0" width="22" height="58" rx="9" fill="#ffc928"/>
+              <rect x="14" y="58" width="6" height="78" fill="#8a8f86"/>
+            </g>
+            <!-- tape measure -->
+            <g transform="translate(372 70)">
+              <rect width="96" height="84" rx="16" fill="#ffc928"/><circle cx="48" cy="42" r="22" fill="#121a13"/><circle cx="48" cy="42" r="7" fill="#ffc928"/>
+              <rect x="90" y="66" width="170" height="12" fill="#e6c02a"/><g stroke="#121a13" stroke-width="2"><path d="M104 66v5M116 66v8M128 66v5M140 66v8"/></g>
+            </g>
+          </svg>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="ticket">
+      <h2 class="display">Get on <span>the schedule.</span></h2>
+      <span class="hand">Lawn or a fix, same number.</span>
+      <p class="nof">No forms, no app. Just the phone or an email.</p>
+      <a class="tel" href="tel:+17346865868">(734) 686-5868</a>
+      <a class="mail" href="mailto:bigken0828@gmail.com?subject=A%20job%20in%20Wayne">bigken0828@gmail.com</a>
+    </div>
+    <div class="hours">
+      <h3>Hours</h3>
+      <div class="clock">
+        <svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#fff" stroke="#121a13" stroke-width="5"/><g stroke="#121a13" stroke-width="4" stroke-linecap="round"><line x1="48" y1="12" x2="48" y2="18"/><line x1="84" y1="48" x2="78" y2="48"/><line x1="48" y1="84" x2="48" y2="78"/><line x1="12" y1="48" x2="18" y2="48"/><line x1="48" y1="48" x2="48" y2="26"/><line x1="48" y1="48" x2="64" y2="56"/></g><circle cx="48" cy="48" r="4" fill="#121a13"/></svg>
+        <div><b>8 am – 10 pm</b><span>Most days of the week</span></div>
+      </div>
+      <ul>
+        <li><span>Sunday</span><span>Hours differ, call first</span></li>
+      </ul>
+      <p class="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Based in Wayne, Michigan</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span><b>Kenz Custom Kutz &amp; Handyman Services</b> · Wayne, MI · (734) 686-5868</span><span>Design sample, not yet published</span></div></footer>
+
+<div class="mbar">
+  <a class="c" href="tel:+17346865868"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call now</a>
+  <a class="e" href="mailto:bigken0828@gmail.com?subject=A%20job%20in%20Wayne">Email</a>
+</div>
+
+<script>
+// turf along the hero's foot: the sign's stakes are planted in it
+(function(){function row(base,minH,varH,seed,fill){let d=`M0 64 L0 ${base} `,x=0,i=seed;while(x<1200){const w=7+(i*7%5),h=minH+((i*13)%7)*varH,lean=((i*5)%5)-2;d+=`L${x+w/2+lean} ${base-h} L${x+w} ${base} `;x+=w;i++;}return `<path d="${d}L1200 64Z" fill="${fill}"/>`;}
+document.getElementById('turf').innerHTML=row(40,8,4,3,'#1f5a2c')+row(52,6,3,1,'#2b7034')+row(60,4,2,5,'#163f22');})();
+// ribbon text, doubled for a seamless loop
+(function(){const blade='<svg viewBox="0 0 20 20"><path d="M3 18 L7 4 L10 18Z M10 18 L14 2 L17 18Z" fill="#123b22"/></svg>';
+const items=['Lawn cutting','Handyman','Wayne, Michigan','(734) 686-5868'];let s='';
+for(let k=0;k<4;k++)items.forEach(t=>s+=`<span>${t}</span>${blade}`);document.getElementById('ribbon').innerHTML=s+s;})();
+// pegboard holes
+(function(){let h='';for(let y=36;y<190;y+=22)for(let x=16;x<520;x+=22)h+=`<circle cx="${x}" cy="${y}" r="3"/>`;document.getElementById('pegs').innerHTML=h;})();
+</script>
+</body>
+</html>
