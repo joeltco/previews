@@ -1,21 +1,195 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Mark Randazzo, Licensed Electrician | Garden City MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mark Randazzo Licensed Electrician | Garden City, MI</title>
+<meta name="description" content="Electrical service work, pool and hot tub electrical work, and city certifications. Call Mark Randazzo in Garden City at (734) 564-8933.">
 <style>
-body{margin:0;background:#0d1117;color:#e6edf3;font:16px/1.6 ui-monospace,Menlo,Consolas,monospace}
-.w{max-width:700px;margin:auto;padding:28px 20px}
-h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1.1;margin:0;color:#ffe14d}
-.wire{height:4px;background:repeating-linear-gradient(90deg,#ffe14d 0 28px,transparent 28px 38px);margin:28px 0}
-.p{border:1px solid #30363d;border-radius:8px;padding:16px;margin:10px 0}
-.p b{color:#6fd3ff}
-a.b{display:block;background:#ffe14d;color:#0d1117;padding:15px;border-radius:6px;text-align:center;font-weight:700;text-decoration:none;margin:10px 0}
-footer{font-size:.75rem;color:#8b949e}
-</style></head><body><main class="w">
-<h1>Mark Randazzo<br>Licensed Electrician</h1><p>Garden City, Michigan. Services, pools, hot tubs and city certifications.</p>
-<a class="b" href="tel:+17345648933">Call (734) 564-8933</a><a class="b" href="mailto:Mvrandazzo@gmail.com">Email the job details</a><div class="wire"></div>
-<div class="p"><b>Electrical services</b><br>Service work for the home.</div>
-<div class="p"><b>Pools and hot tubs</b><br>Power for pools and spas.</div>
-<div class="p"><b>City certifications</b><br>Ask what your city needs.</div>
-<div class="p"><b>License</b><br>No. 6108541 as listed publicly (to be confirmed).</div>
-<div class="wire"></div><footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer>
-</main></body></html>
+:root {
+  --ink: #162844;
+  --blue: #213e6a;
+  --paper: #f8f4e9;
+  --rust: #aa381b;
+  --orange: #ffac72;
+  --line: #c9c6ba;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif }
+a { color: inherit; text-underline-offset: .24em }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px }
+h1, h2, h3, p { margin: 0 }
+.wrap { width: min(1120px, calc(100% - 2 * clamp(20px, 5vw, 64px))); margin-inline: auto }
+nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-block: 24px; border-bottom: 1px solid var(--line) }
+.brand { display: inline-grid; text-decoration: none; line-height: 1 }
+.brand strong { font: bold clamp(1.3rem, 3vw, 1.75rem)/1 Georgia, serif; letter-spacing: -.045em }
+.brand span, .label { font: 700 .71rem/1.4 ui-monospace, monospace; letter-spacing: .11em; text-transform: uppercase }
+.brand span { margin-top: 6px }
+.nav-call { font-weight: 700; white-space: nowrap }
+.hero { display: grid; grid-template-columns: 1fr 1.02fr; align-items: center; gap: clamp(28px, 5vw, 72px); padding-block: clamp(36px, 6vw, 80px) }
+.label { color: var(--rust) }
+h1, h2 { font-family: Georgia, serif; letter-spacing: -.065em; line-height: .99 }
+h1 { margin-block: 16px 22px; font-size: clamp(3.2rem, 6.4vw, 5.6rem) }
+h1 span { display: block; color: var(--rust) }
+.lede { max-width: 34ch; font-size: clamp(1rem, 1.5vw, 1.18rem) }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; gap: 11px; padding: 12px 22px; background: var(--rust); color: white; text-decoration: none; font-weight: 750; border-radius: 4px }
+.button:hover { background: #872b14 }
+.button svg { width: 20px; height: 20px; flex: none }
+.hero .button { margin-top: 26px }
+.hero-art { display: block; width: 100%; height: auto; border-radius: 5px }
+.credentials { background: #e8e9df; border-block: 1px solid var(--line) }
+.credentials .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-block: 19px }
+.credentials p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 12px }
+.credentials small { font: 700 .82rem/1.5 ui-monospace, monospace }
+.credentials a { font-weight: 700 }
+.services { padding-block: clamp(56px, 8vw, 100px) }
+h2 { font-size: clamp(2.75rem, 5.5vw, 4.6rem) }
+.service-list { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; margin: 30px 0 0; padding: 0; border-block: 1px solid var(--line) }
+.service-list li { padding: 26px 24px 30px; border-inline-start: 1px solid var(--line) }
+.service-list li:first-child { padding-inline-start: 0; border-inline-start: 0 }
+.service-list svg { display: block; width: 52px; height: 52px; margin-bottom: 20px; color: var(--rust) }
+h3 { font: bold clamp(1.35rem, 2.4vw, 1.85rem)/1.1 Georgia, serif; letter-spacing: -.035em; margin-bottom: 9px }
+.service-list p { max-width: 28ch }
+.contact { background: var(--blue); color: var(--paper); padding-block: clamp(38px, 6vw, 70px) }
+.contact .wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 26px 60px }
+.contact p { margin-top: 15px; max-width: 39ch }
+.contact-links { display: grid; justify-items: start; gap: 9px }
+.contact-phone { font: bold clamp(2rem, 4.6vw, 3.9rem)/1 Georgia, serif; letter-spacing: -.05em; color: var(--orange); padding-block: 9px; text-decoration: none }
+.contact-phone:hover { text-decoration: underline }
+footer { padding-block: 26px 32px }
+footer .wrap { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px }
+.note { border-inline-start: 2px solid var(--rust); padding-inline-start: 10px; font-size: .83rem }
+.mobile-call, .symbols { display: none }
+@media (max-width: 720px) {
+  nav { padding-block: 18px }
+  .nav-call { display: none }
+  .hero, .contact .wrap { grid-template-columns: 1fr }
+  .hero-art { max-width: 520px }
+  .hero .button { width: 100% }
+  .service-list { grid-template-columns: 1fr; margin-top: 22px }
+  .service-list li, .service-list li:first-child { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 18px 0; border: 0 }
+  .service-list li + li { border-top: 1px solid var(--line) }
+  .service-list svg { width: 44px; height: 44px; margin: 0 }
+  footer { padding-bottom: calc(94px + env(safe-area-inset-bottom)) }
+  .mobile-call { display: flex; position: fixed; z-index: 2; inset: auto 12px calc(10px + env(safe-area-inset-bottom)) }
+  .mobile-call a { width: 100%; box-shadow: 0 4px 22px #16284460 }
+}
+</style>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24">
+    <path d="M7 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3l-5-2-2 2a13 13 0 0 1-7-7l2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<header class="wrap">
+  <nav aria-label="Business">
+    <a class="brand" href="#top"><strong>Mark Randazzo</strong><span>Licensed Electrician</span></a>
+    <a class="nav-call" href="tel:+17345648933">(734) 564-8933</a>
+  </nav>
+</header>
+<main>
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div>
+      <p class="label">Garden City, Michigan</p>
+      <h1 id="hero-title">Electrical work <span>for your home.</span></h1>
+      <p class="lede">Call Mark Randazzo for electrical service work, pool and hot tub power, or a city certification.</p>
+      <a class="button" href="tel:+17345648933"><svg aria-hidden="true"><use href="#phone"/></svg>Call (734) 564-8933</a>
+    </div>
+    <svg class="hero-art" viewBox="0 0 548 466" role="img" aria-labelledby="art-title" xmlns="http://www.w3.org/2000/svg">
+      <title id="art-title">Illustrated Garden City brick ranch with an electrical meter and a backyard hot tub</title>
+      <defs>
+        <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#91a8c2" stroke-opacity=".24"/></pattern>
+        <pattern id="brick" width="30" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h30M0 8h30M7 0v8m15 0v8" stroke="#ffceb0" stroke-opacity=".48" fill="none"/></pattern>
+        <pattern id="shingles" width="12" height="7" patternUnits="userSpaceOnUse"><path d="M0 0h12M6 0v4" stroke="#8299b8" stroke-opacity=".65" fill="none"/></pattern>
+      </defs>
+      <rect width="548" height="466" fill="#203b64"/>
+      <rect x="20" y="20" width="508" height="390" fill="url(#grid)" stroke="#6b85a7"/>
+      <circle cx="397" cy="139" r="77" fill="#e19468"/>
+      <path d="M20 344h508v66H20z" fill="#172b4b"/>
+      <g fill="#355982" stroke="#8b9fb9" stroke-width="1.5">
+        <path d="M38 326v-44h67v44m-73-44 39-34 41 34ZM420 327v-52h78v52m-86-52 44-35 50 35Z"/>
+        <path d="M493 322v-89m0 51c-32-3-35-38-11-49-3-20 24-26 31-10 17 13 12 40-20 59Z"/>
+      </g>
+      <g stroke="#172b4b" stroke-width="3" stroke-linejoin="round">
+        <path d="M72 259h291v85H72z" fill="#ad553e"/>
+        <path d="M72 259h291v85H72z" fill="url(#brick)" stroke="none"/>
+        <path d="M54 260l52-54h224l49 54Z" fill="#36577c"/>
+        <path d="M54 260l52-54h224l49 54Z" fill="url(#shingles)"/>
+        <path d="M270 260l43-40 51 40Z" fill="#7591ac"/>
+        <path d="M101 278h77v42h-77z" fill="#ffcf9e"/>
+        <path d="M113 278v42m27-42v42m26-42v42m-65-21h77" fill="none"/>
+        <path d="M197 275h41v69h-41z" fill="#203b64"/>
+        <path d="M205 285h25v23h-25z" fill="#ffa871"/>
+        <path d="M257 278h36v34h-36z" fill="#ffcf9e"/>
+        <path d="M275 278v34m-18-17h36" fill="none"/>
+        <path d="M62 345h310M188 351h60m-68 7h77" stroke="#9eb0c5"/>
+      </g>
+      <g fill="none" stroke="#ffbb86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M333 291v-67h32v-37h75v-20M333 312v65h105v-29"/>
+        <circle cx="440" cy="158" r="9" fill="#203b64"/>
+        <path d="m440 158 4-3"/>
+      </g>
+      <rect x="319" y="283" width="28" height="34" rx="3" fill="#e2d9c5" stroke="#172b4b" stroke-width="2"/>
+      <circle cx="333" cy="298" r="8" fill="#304f74"/>
+      <path d="m330 300 6-5" stroke="#ffbb86" stroke-width="2"/>
+      <g stroke="#172b4b" stroke-width="2">
+        <path d="M401 322h92l-8 29h-76Z" fill="#b96b50"/>
+        <path d="M415 323v27m11-27v27m11-27v27m11-27v27m11-27v27m11-27v27m11-27v27" opacity=".45"/>
+        <rect x="397" y="311" width="100" height="14" rx="7" fill="#c3d4e0"/>
+        <path d="M414 317h63" stroke="#477c9b" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <path d="M417 302q-8-9 0-18t0-16m23 34q-8-9 0-18t0-16m23 34q-8-9 0-18t0-16" fill="none" stroke="#dfe6e2" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+      <path d="M20 426h508" stroke="#6b85a7"/>
+      <text x="34" y="449" fill="#f7e8d5" font-family="monospace" font-size="14" letter-spacing="2">GARDEN CITY, MI</text>
+      <path d="M449 445h63m-63-5v10m21-8v6m21-6v6m21-8v10" fill="none" stroke="#ffbb86"/>
+    </svg>
+  </section>
+  <div class="credentials">
+    <div class="wrap">
+      <p><strong>Michigan electrical contractor</strong><small>Lic. 6108541</small></p>
+      <a href="https://aca-prod.accela.com/LARA/GeneralProperty/LicenseeDetail.aspx?LicenseeNumber=6108541&amp;LicenseeType=Electrical+Contractor">Look up the license ↗</a>
+    </div>
+  </div>
+  <section class="wrap services" aria-labelledby="services-title">
+    <h2 id="services-title">Electrical specialties</h2>
+    <ul class="service-list">
+      <li>
+        <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="11" y="5" width="30" height="42" rx="3"/><circle cx="26" cy="23" r="9"/><path d="m26 23 4-5M21 38h10M26 47v5"/></svg>
+        <div><h3>Electrical service work</h3><p>Call Mark to discuss the electrical service at your home.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 26h40l-5 16H11Z M13 32h26m-22 5h18M16 20c-5-5 5-6 0-11m10 11c-5-5 5-6 0-11m10 11c-5-5 5-6 0-11"/></svg>
+        <div><h3>Pools &amp; hot tubs</h3><p>Electrical work for pool and hot tub equipment.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5h19l9 9v33H12zM31 5v9h9M19 23h14m-14 7h14m-14 8 4 4 9-8"/></svg>
+        <div><h3>City certifications</h3><p>If the city has asked for an electrical certification, tell Mark what’s required.</p></div>
+      </li>
+    </ul>
+  </section>
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Call Mark.</h2>
+        <p>Tell Mark where the job is and what electrical work you need.</p>
+      </div>
+      <div class="contact-links">
+        <a class="contact-phone" href="tel:+17345648933">(734) 564-8933</a>
+        <a href="mailto:mvrandazzo@gmail.com">mvrandazzo@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <strong>Mark Randazzo · Garden City, MI</strong>
+    <p class="note"><b>Preview</b> · We’ll confirm your hours and service list with you.</p>
+  </div>
+</footer>
+<div class="mobile-call">
+  <a class="button" href="tel:+17345648933"><svg aria-hidden="true"><use href="#phone"/></svg>Call Mark · (734) 564-8933</a>
+</div>
+</body>
+</html>
