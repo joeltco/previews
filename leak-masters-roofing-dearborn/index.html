@@ -1,22 +1,204 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Leak Masters Roofing | Dearborn MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Leak Masters Roofing LLC in Dearborn, Michigan. Flat roofing and roof leak repair. Call (313) 636-1777.">
+<title>Leak Masters Roofing LLC · Dearborn, MI</title>
 <style>
-body{margin:0;background:#f3f6f8;color:#102a3a;font:17px/1.55 system-ui,sans-serif}
-.w{max-width:760px;margin:auto;padding:0 22px}
-header{background:#0f3b57;color:#fff;padding:52px 0 38px;border-bottom:14px solid #39b3d7}
-h1{font-size:clamp(2.6rem,10vw,5rem);line-height:.95;text-transform:uppercase;margin:0 0 14px}
-a.b{display:inline-block;padding:14px 22px;margin:8px 8px 0 0;background:#39b3d7;color:#06202e;font-weight:800;text-decoration:none}
-a.o{background:none;color:#fff;border:2px solid #fff}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px;background:#0f3b57;margin:28px 0}
-.g div{background:#fff;padding:22px}
-footer{font-size:.8rem;color:#5a6d79;padding:34px 0}
-</style></head><body>
-<header><div class="w"><h1>Leak<br>Masters</h1><p>Flat roofing and leak repair from Dearborn. Family owned, licensed and insured (your listing's words, to be confirmed).</p>
-<a class="b" href="tel:+13136361777">Call (313) 636-1777</a><a class="b o" href="sms:+13136361777">Text</a></div></header>
-<main class="w"><div class="g"><div><b>Flat roof repair</b><p>Residential and commercial.</p></div><div><b>Leak repair</b><p>Tell us where water is coming in.</p></div><div><b>Experience</b><p>Listed as over 25 years (to be confirmed).</p></div></div>
-<h2>Where we are</h2><p>2600 Westwood St, Dearborn (to be confirmed).</p>
-<a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=2600+Westwood+St+Dearborn+MI">Directions</a>
-<h2>Send a photo of the leak</h2><p><small>Example text:</small> text a picture of the ceiling stain and, if safe, the roof area above it.</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. Texting needs confirmation. No photos or reviews are copied.</footer></main>
-</body></html>
+:root {
+  --ink:#162b30;
+  --deep:#132a31;
+  --panel:#203d45;
+  --sky:#afd3d4;
+  --paper:#f7f1e7;
+  --orange:#ffad7d;
+  --rust:#9a3c22;
+  --line:#c9bbac;
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+h1,h2,h3,p,figure {margin:0}
+a {color:inherit}
+a:focus-visible {outline:3px solid currentColor;outline-offset:5px}
+.wrap {width:min(1160px,calc(100% - 80px));margin-inline:auto}
+.hero {background:var(--deep);color:var(--paper)}
+.nav {min-height:100px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #53696e}
+.brand {display:inline-grid;gap:5px;text-decoration:none;border-left:4px solid var(--orange);padding-left:13px}
+.brand strong {font-size:1.33rem;font-weight:900;letter-spacing:-.05em;line-height:1;text-transform:uppercase}
+.brand small,.label {font:700 .74rem/1.2 ui-monospace,monospace;letter-spacing:.15em;text-transform:uppercase}
+.brand small {color:var(--sky)}
+.nav-call {text-decoration:none;font-weight:750;border:1px solid #799298;padding:10px 16px}
+.hero-grid {display:grid;grid-template-columns:.88fr 1.12fr;gap:40px;align-items:center;padding-block:65px 74px}
+.hero .label {color:var(--sky)}
+h1,h2,h3 {font-weight:850;letter-spacing:-.065em;line-height:1}
+h1 {font-size:clamp(3.35rem,6.45vw,6.1rem);margin:16px 0 21px}
+h1 em {display:block;color:var(--orange);font-style:normal}
+.lede {max-width:30ch;color:#e2efed;font-size:1.12rem}
+.button {display:inline-flex;min-height:56px;align-items:center;justify-content:center;gap:11px;padding:10px 19px;background:var(--orange);color:var(--deep);text-decoration:none;font-weight:850}
+.button svg {width:21px;height:21px}
+.hero-copy .button {margin-top:26px}
+.drawing {background:var(--panel);border:1px solid #65838a}
+.drawing svg {display:block;width:100%;height:auto}
+.drawing figcaption {border-top:1px solid #65838a;padding:12px 16px;color:#d0e4e3;font:600 .69rem/1.35 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+.ribbon {background:var(--orange);color:var(--deep)}
+.ribbon .wrap {display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:15px}
+.ribbon p {font:750 .8rem/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.ribbon a {font-size:.92rem;font-weight:750;text-underline-offset:4px;white-space:nowrap}
+.contact {display:grid;grid-template-columns:1.1fr .9fr;gap:36px;padding-block:65px;align-items:center}
+.contact .label,.services .label {color:var(--rust)}
+h2 {font-size:clamp(2.6rem,5.5vw,4.65rem)}
+.contact h2,.services h2 {margin:9px 0 14px}
+.contact p {max-width:37ch}
+.ticket {border:1px solid var(--line);border-left:5px solid var(--rust);padding:23px 26px;background:#fff9ef}
+.ticket .number {display:block;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.12;font-weight:850;letter-spacing:-.06em;text-decoration:none;width:fit-content}
+.ticket .email {display:inline-block;margin-top:10px;color:var(--rust);text-underline-offset:4px;overflow-wrap:anywhere;font-weight:650}
+.services {border-top:1px solid var(--line);padding-block:54px 52px}
+.trades {display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:25px}
+.trade {display:flex;flex-direction:column;overflow:hidden;background:#e9d9c7;border:1px solid #c2a991}
+.trade:last-child {background:var(--panel);color:var(--paper);border-color:var(--panel)}
+.trade-copy {padding:24px 25px 10px}
+.trade h3 {font-size:clamp(1.8rem,3.5vw,3.1rem);margin-bottom:9px}
+.trade svg {display:block;width:100%;height:auto;margin-top:auto}
+.note {margin-top:30px;padding:12px 15px;border-left:3px solid var(--rust);background:#efe4d7;color:#514239;font-size:.87rem}
+footer {background:var(--deep);color:var(--paper);padding:26px 0;font-size:.87rem}
+footer .wrap {display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+footer span {color:var(--sky)}
+.mobile-call {display:none}
+@media(max-width:820px) {
+  .wrap {width:calc(100% - 48px)}
+  .hero-grid {gap:24px}
+}
+@media(max-width:640px) {
+  body {font-size:16px;background:var(--deep)}
+  main {background:var(--paper)}
+  .wrap {width:calc(100% - 36px)}
+  .nav {min-height:74px}
+  .nav-call {display:none}
+  .hero-grid,.contact,.trades {grid-template-columns:1fr}
+  .hero-grid {padding-block:34px 27px;gap:27px}
+  h1 {margin-block:11px 15px}
+  .hero-copy .button {width:100%;margin-top:19px}
+  .ribbon .wrap {gap:12px}
+  .ribbon p {font-size:.68rem}
+  .contact {padding-block:37px;gap:21px}
+  .ticket {padding:17px 19px}
+  .services {padding-block:34px}
+  .trades {gap:14px;margin-top:18px}
+  .trade-copy {padding:18px 18px 6px}
+  .note {margin-top:19px}
+  footer {padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+  .mobile-call {position:fixed;display:flex;bottom:0;inset-inline:0;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--deep);border-top:1px solid #799298;z-index:2}
+  .mobile-call .button {width:100%}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24">
+    <path d="M7 3H4.6C3.7 3 3 3.7 3 4.6 3 14 10 21 19.4 21c.9 0 1.6-.7 1.6-1.6V17l-5-2-1.6 2c-3.3-1.3-6.1-4.1-7.4-7.4L9 8 7 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<header class="hero" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><strong>Leak Masters</strong><small>Roofing LLC</small></a>
+    <a class="nav-call" href="tel:+13136361777">(313) 636-1777</a>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="label">Dearborn, Michigan</p>
+      <h1>Flat roofs.<em>Roof leaks.</em></h1>
+      <p class="lede">Flat roofing and leak repair for homes and commercial buildings.</p>
+      <a class="button" href="tel:+13136361777"><svg aria-hidden="true"><use href="#phone"/></svg>Call (313) 636-1777</a>
+    </div>
+    <figure class="drawing">
+      <svg viewBox="0 0 620 430" role="img" aria-labelledby="roof-title">
+        <title id="roof-title">Illustration of a flat roof above a Dearborn brick storefront, with rain over the Rouge industrial skyline</title>
+        <defs>
+          <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a9cccf" stroke-opacity=".16"/></pattern>
+          <pattern id="brick" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 0H36M0 9H36M18 0V9M0 9V18" fill="none" stroke="#f9b287" stroke-opacity=".36"/></pattern>
+          <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#b6d6d6"/><stop offset="1" stop-color="#789ba0"/></linearGradient>
+          <clipPath id="wall"><path d="M64 274l270 66v70L64 346zm270 66 222-96v77l-222 89z"/></clipPath>
+        </defs>
+        <rect width="620" height="430" fill="url(#grid)"/>
+        <path d="M15 151h35v-17h28v-20h14v20h42v-32h26v-42h9v42h32v-19h48v45h36v-12h36v16h34v-34h24V55h11v43h22v34h37v-18h33V70h10v44h25v27h42v-14h38v31H15z" fill="#173038" stroke="#64888e"/>
+        <path d="M46 40l-15 26m75-33L90 60m220-17-16 28m154-37-15 26m127-24-17 30M39 174l-13 21m526-70-13 22m42 21-14 24M98 90l-11 19m129-59-15 24m130 13-16 29m-89 23-13 22" fill="none" stroke="#99bec2" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+        <path d="M64 274l270 66v70L64 346z" fill="#8c492f"/>
+        <path d="M334 340l222-96v77l-222 89z" fill="#583d36"/>
+        <rect x="60" y="236" width="500" height="175" fill="url(#brick)" clip-path="url(#wall)"/>
+        <path d="M88 298l79 19v39l-79-18zm95 23 63 15v40l-63-15zm80 20 49 12v43l-49-13zm96 11 57-24v37l-57 23zm73-31 48-21v38l-48 21zm64-28 37-16v40l-37 15z" fill="#17343c" stroke="#de9670" stroke-width="2"/>
+        <path d="M110 304v39m27-32v38m77-20v40m75-21v42m96-49v37m71-68v37m59-63v39" stroke="#709297" stroke-width="2"/>
+        <path d="M55 250l223-90 287 63-231 99z" fill="url(#roof)" stroke="#d6e7e5" stroke-width="2"/>
+        <path d="M55 250l279 72v20L55 271z" fill="#f1a47a"/>
+        <path d="M334 322l231-99v20l-231 99z" fill="#c27854"/>
+        <path d="M98 233l277 71m-234-88 277 70m-234-88 277 70m-235-87 278 69" stroke="#496a72" stroke-width="1.5" opacity=".8"/>
+        <path d="M137 258l145-63 202 48" fill="none" stroke="#e1eeee" stroke-width="2"/>
+        <path d="M261 232l33-14 69 17-33 15z" fill="#df8963" stroke="#663d32"/>
+        <ellipse cx="313" cy="233" rx="83" ry="29" fill="none" stroke="#fbe0cb" stroke-width="1.5" stroke-dasharray="6 6"/>
+        <path d="M372 213l59-50h107" fill="none" stroke="#ffba92" stroke-width="1.5"/>
+        <circle cx="372" cy="213" r="4" fill="#ffba92"/>
+        <text x="538" y="155" text-anchor="end" fill="#ffe3d0" font-family="monospace" font-size="14" letter-spacing="1.3">ROOF SEAM</text>
+      </svg>
+      <figcaption>Flat roof detail · Dearborn streetscape</figcaption>
+    </figure>
+  </div>
+</header>
+<main>
+  <div class="ribbon">
+    <div class="wrap"><p>Residential &amp; commercial</p><a href="#services">Roofing services ↓</a></div>
+  </div>
+  <section class="wrap contact" aria-labelledby="contact-title">
+    <div>
+      <p class="label">Contact</p>
+      <h2 id="contact-title">Tell us where<br>it’s leaking.</h2>
+      <p>When you call, have the property address and where you first noticed water.</p>
+    </div>
+    <div class="ticket">
+      <a class="number" href="tel:+13136361777">(313) 636-1777</a>
+      <a class="email" href="mailto:leakmastersroofingllc@gmail.com">leakmastersroofingllc@gmail.com</a>
+    </div>
+  </section>
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Roofing services</h2>
+      <div class="trades">
+        <article class="trade">
+          <div class="trade-copy">
+            <h3>Leak repair</h3>
+            <p>Seeing a ceiling stain or a drip after rain? Call to describe what you’re seeing and when it started.</p>
+          </div>
+          <svg viewBox="0 24 520 126" aria-hidden="true">
+            <path d="M0 52h150l30 10 80-11h260v22H0z" fill="#6e4c3d"/>
+            <path d="M0 44h150l30 10 80-11h260v9H260l-80 11-30-10H0z" fill="#a15f43"/>
+            <path d="M0 74h520v13H0z" fill="#bc9274"/>
+            <path d="M174 58l15 13 37 11 21 18" fill="none" stroke="#b5d0cf" stroke-width="4" stroke-dasharray="4 5"/>
+            <path d="M247 101c-4 9-12 15-12 23a12 12 0 0 0 24 0c0-8-8-14-12-23z" fill="#406e76"/>
+            <ellipse cx="247" cy="145" rx="30" ry="3" fill="#406e76" opacity=".4"/>
+            <path d="M33 78l-8 7m50-7-8 7m50-7-8 7m188-7-8 7m50-7-8 7m50-7-8 7m50-7-8 7m50-7-8 7" stroke="#795643" opacity=".6"/>
+          </svg>
+        </article>
+        <article class="trade">
+          <div class="trade-copy">
+            <h3>Flat roofing</h3>
+            <p>Call about flat roof work on a house or commercial property.</p>
+          </div>
+          <svg viewBox="0 24 520 126" aria-hidden="true">
+            <path d="M0 117L267 32l253 39v79H0z" fill="#719498"/>
+            <path d="M0 148L282 57l238 34M130 150L342 80l178 29M279 150l128-45 113 18" fill="none" stroke="#c3dddd" stroke-width="2"/>
+            <path d="M313 70l72-25 58 9-72 26z" fill="#f0ae87"/>
+            <path d="M313 70v11l58 10V80zm58 10v11l72-26V54z" fill="#aa6147"/>
+            <path d="M365 63V37c0-9 24-9 24 0v26c0 9-24 9-24 0z" fill="#2d4b52"/>
+            <ellipse cx="377" cy="37" rx="12" ry="5" fill="#b6d4d4"/>
+            <ellipse cx="377" cy="37" rx="8" ry="2.6" fill="#203d45"/>
+          </svg>
+        </article>
+      </div>
+      <aside class="note"><strong>Preview.</strong> We’ll confirm your hours, street address and service list with you.</aside>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><strong>Leak Masters Roofing LLC</strong><span>Dearborn, Michigan</span></div></footer>
+<div class="mobile-call"><a class="button" href="tel:+13136361777"><svg aria-hidden="true"><use href="#phone"/></svg>Call (313) 636-1777</a></div>
+</body>
+</html>
