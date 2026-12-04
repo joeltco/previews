@@ -1,24 +1,162 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>FaMiri Designs | Bridal alterations and custom design, Canton MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="FaMiri Designs in Canton, Michigan. Bridal alterations, custom design and tailoring.">
+<title>FaMiri Designs | Bridal Alterations &amp; Tailoring in Canton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#fbf5f3;color:#3b2430;font:17px/1.65 Georgia,serif}
-main{max-width:640px;margin:auto;padding:0 22px;text-align:center}
-header{padding:70px 0 36px;border-bottom:1px solid #d9b9c2}
-h1{font-weight:400;font-size:clamp(2.6rem,10vw,4.4rem);letter-spacing:.06em;margin:0}
-h2{font-weight:400;font-style:italic;color:#9a4b66;margin:46px 0 8px}
-.k{font:600 .72rem/1 Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#9a4b66}
-a.b{display:inline-block;margin:6px;padding:14px 28px;border:1px solid #9a4b66;border-radius:40px;color:#3b2430;text-decoration:none}
-a.b:first-of-type{background:#9a4b66;color:#fff}
-ul{list-style:none;padding:0}li{padding:12px;border-bottom:1px dotted #d9b9c2}
-footer{font:.8rem Arial,sans-serif;color:#7d6670;padding:44px 0}
-</style></head><body><main>
-<header><p class="k">Canton, Michigan</p><h1>FaMiri Designs</h1><p>Fashion design and alterations, from the wedding gown to the veil.</p>
-<a class="b" href="tel:+17343313959">Call (734) 331-3959</a><a class="b" href="mailto:famiridesigns@yahoo.com">Email about a fitting</a></header>
-<h2>What we make and mend</h2>
-<ul><li>Bridal alterations</li><li>Custom garment design</li><li>Veils and jewelry</li><li>Formalwear</li><li>Other tailoring</li></ul>
-<h2>Visit</h2><p>3400 S Canton Center Rd<br>Canton, MI 48188</p>
-<p>Monday to Saturday, 10 to 6. Sunday closed.<br><small>Hours to be confirmed.</small></p>
-<h2>Before your fitting</h2><p><small>Example text:</small> bring the shoes you plan to wear and your event date.</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer>
-</main></body></html>
+:root{--paper:#fcf6ef;--ink:#311e2c;--plum:#54293f;--rose:#f1d9dd;--rule:#c8aab5;--display:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 "DM Sans",Arial,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid #a7587d;outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.masthead{border-bottom:1px solid var(--rule)}
+.masthead .wrap,.footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.masthead .wrap{min-height:68px}
+.wordmark{font:600 1.23rem/1.2 var(--display)}
+nav{display:flex;gap:16px;font-size:.875rem;font-weight:700}
+nav a{padding-block:12px}
+.eyebrow{margin:0;color:var(--plum);font-size:.875rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,h3,p{margin-top:0}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08}
+h1{font-size:clamp(2.85rem,8.5vw,6.7rem);letter-spacing:-.055em;margin:.23em 0 .27em}
+h1 em{display:block;color:var(--plum);font-weight:500}
+h2{font-size:clamp(2.2rem,5vw,4.2rem);letter-spacing:-.045em;margin:.1em 0 .35em}
+h3{font-size:clamp(1.25rem,2.4vw,2rem);margin:0}
+.hero{display:grid;gap:22px;padding-block:26px}
+.hero p:not(.eyebrow){max-width:35ch;margin-bottom:20px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:47px;padding:10px 19px;background:var(--plum);color:#fff9f4;text-decoration:none;font-weight:700;border:1px solid var(--plum)}
+.button:hover{background:#713b56}
+.art{margin:0;background:#efdadf;border:1px solid var(--rule);overflow:hidden}
+.art svg{display:block;width:100%;height:auto}
+.services{border-top:1px solid var(--rule);padding-block:28px 38px}
+.services h2{margin-bottom:.65em}
+.service-list{list-style:none;padding:0;margin:0}
+.service-list li{display:grid;gap:5px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.service-list li:first-child{border-top:1px solid var(--rule)}
+.service-list p,.visit p{margin:0}
+.visit{background:var(--plum);color:var(--paper);padding-block:35px}
+.visit .eyebrow{color:#f5d4df}
+.visit .wrap{display:grid;gap:20px}
+.visit h2{margin-bottom:0}
+.visit address{font-style:normal;margin:0 0 14px}
+.visit p{max-width:34ch;margin-bottom:14px}
+.visit .button{background:var(--paper);color:var(--plum);border-color:var(--paper)}
+.visit .button:hover{background:var(--rose)}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+.visit .button.secondary{background:transparent;color:var(--paper)}
+.visit .button.secondary:hover{background:#713b56}
+.directions{display:inline-flex;min-height:44px;align-items:center}
+.footer .wrap{flex-wrap:wrap}
+.footer p{margin:0;color:var(--plum)}
+.footer{padding-block:20px;font-size:.875rem}
+@media(min-width:760px){
+.masthead .wrap{min-height:78px}
+nav{gap:32px}
+.hero{grid-template-columns:1.03fr 1fr;align-items:center;gap:clamp(30px,5vw,72px);padding-block:42px}
+.hero p:not(.eyebrow){font-size:1.125rem}
+.services{display:grid;grid-template-columns:1fr;gap:14px;padding-block:38px 52px}
+.services h2{margin-bottom:.2em}
+.service-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--rule)}
+.service-list li,.service-list li:first-child{align-content:start;gap:10px;padding:20px 16px;border:0}
+.service-list li:first-child{padding-left:0}
+.service-list li+li{border-left:1px solid var(--rule)}
+.visit{padding-block:46px}
+.visit .wrap{grid-template-columns:1fr 1.45fr .8fr;align-items:start;gap:26px}
+.visit h2{margin-bottom:0}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="wordmark">FaMiri Designs</span>
+    <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#visit">Visit</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="title">
+    <div>
+      <p class="eyebrow">Bridal tailor · Canton, MI</p>
+      <h1 id="title">Bridal <em>alterations</em></h1>
+      <p>From the wedding gown to the veil, FaMiri Designs offers alterations and custom garment design for your occasion.</p>
+      <a class="button" href="#visit">Plan a fitting</a>
+    </div>
+    <figure class="art">
+      <svg viewBox="0 0 540 420" role="img" aria-labelledby="art-title">
+        <title id="art-title">An illustrated wedding gown on a dress form, with seam markings and a measuring tape</title>
+        <defs>
+          <radialGradient id="paper"><stop stop-color="#f9e9e3"/><stop offset="1" stop-color="#e8c9d4"/></radialGradient>
+          <linearGradient id="tape" x2="1" y2="1"><stop stop-color="#f9d9bf"/><stop offset="1" stop-color="#cb9a81"/></linearGradient>
+          <pattern id="lace" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M8 13C1 8 3 3 8 8c5-5 7 0 0 5Zm0-5V2" fill="none" stroke="#985a76" stroke-width=".8"/></pattern>
+          <linearGradient id="silk"><stop stop-color="#dbaeba"/><stop offset=".45" stop-color="#fff7ec"/><stop offset=".75" stop-color="#f4dfdc"/><stop offset="1" stop-color="#d9a9b7"/></linearGradient>
+          <path id="bodice" d="M224 84q27-9 46 20 19-29 46-20c0 28-13 48-17 75q-29 10-58 0c-4-27-17-47-17-75Z"/>
+          <path id="measuring-tape" d="M-12 321c67 31 111 10 105-17-5-25-56-22-57 9-1 38 62 62 93 109"/>
+        </defs>
+        <rect width="540" height="420" fill="url(#paper)"/>
+        <rect x="16" y="16" width="508" height="388" fill="none" stroke="#af758d" stroke-opacity=".5"/>
+        <path d="M270 32v368M94 161h352M94 349h352" fill="none" stroke="#98677d" stroke-opacity=".27" stroke-dasharray="2 7"/>
+        <ellipse cx="270" cy="380" rx="164" ry="11" fill="#75445f" opacity=".1"/>
+        <path d="M270 32v42m0 255v58m-37 0h74" fill="none" stroke="#54293f" stroke-width="3" stroke-linecap="round"/>
+        <path d="M261 46h18v15l34 12 5 23-48 20-48-20 5-23 34-12Z" fill="#d39fb0" stroke="#54293f" stroke-width="1.5"/>
+        <path d="M241 154q29 10 58 0c5 61 79 141 139 191-49 23-104 33-168 32-66-1-121-8-168-31 57-48 130-128 139-192Z" fill="url(#silk)" stroke="#74445a" stroke-width="1.45"/>
+        <g fill="none" stroke="#fff8ef" stroke-width="4" opacity=".64">
+          <path d="M251 168c-11 72-35 142-74 195m88-194c-3 79-12 151-23 198m48-198c12 77 39 140 79 195"/>
+        </g>
+        <g fill="none" stroke="#9b5d79" stroke-width="1.05" opacity=".75">
+          <path d="M246 164c-12 71-40 138-84 200m98-199c-5 89-18 153-30 211m51-211c5 86 19 158 32 210m-20-212c14 75 49 144 86 200"/>
+          <path d="M113 337q65 26 157 27 94 0 157-28" stroke-dasharray="4 4"/>
+        </g>
+        <use href="#bodice" fill="#fdf0e7" stroke="#74445a" stroke-width="1.45"/>
+        <use href="#bodice" fill="url(#lace)"/>
+        <path d="M242 158q8-28-3-54m59 54q-8-28 3-54m-31 6v53" fill="none" stroke="#985a76" stroke-width="1.3"/>
+        <g fill="none" stroke="#794359" stroke-width="1.2">
+          <path d="M232 159h-45l-29-22h-45m290 188h24l17-18h37"/>
+          <circle cx="233" cy="159" r="3" fill="#efd9df"/><circle cx="402" cy="325" r="3" fill="#efd9df"/>
+        </g>
+        <g fill="#54293f" font-family="Arial,sans-serif" font-size="21" letter-spacing="1.2">
+          <text x="113" y="126">WAIST</text><text x="452" y="296">HEM</text>
+        </g>
+        <g fill="none" stroke-linecap="round">
+          <use href="#measuring-tape" stroke="#804f60" stroke-width="14"/>
+          <use href="#measuring-tape" stroke="url(#tape)" stroke-width="12"/>
+          <use href="#measuring-tape" stroke="#844f55" stroke-width="5" stroke-dasharray="1 7" transform="translate(0 -2)"/>
+        </g>
+      </svg>
+    </figure>
+  </section>
+  <section class="services wrap" id="services" aria-labelledby="services-title">
+    <h2 id="services-title">What we make and alter</h2>
+    <ul class="service-list">
+      <li><h3>Bridal alterations</h3><p>Wedding gown fittings and alterations.</p></li>
+      <li><h3>Custom design</h3><p>Custom garment design for special occasions.</p></li>
+      <li><h3>Veils &amp; jewelry</h3><p>Accessories to complete your bridal look.</p></li>
+      <li><h3>Formalwear &amp; tailoring</h3><p>Alterations for formalwear and other garments.</p></li>
+    </ul>
+  </section>
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div><p class="eyebrow">Canton, Michigan</p><h2 id="visit-title">Plan a fitting</h2></div>
+      <div>
+        <p>Include your event date and what you’d like altered when you reach out.</p>
+        <div class="contact-actions">
+          <a class="button" href="tel:+17343313959">Call (734) 331-3959</a>
+          <a class="button secondary" href="mailto:famiridesigns@yahoo.com">Email about a fitting</a>
+        </div>
+      </div>
+      <div>
+        <address>3400 S Canton Center Rd<br>Canton, MI 48188</address>
+        <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=3400%20S%20Canton%20Center%20Rd%2C%20Canton%2C%20MI%2048188">Get directions</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><span class="wordmark">FaMiri Designs</span><p>For the owner · We’ll confirm hours and services with you before launch.</p></div></footer>
+</body>
+</html>
