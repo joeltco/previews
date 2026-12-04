@@ -4,40 +4,210 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>House of Graphics · Local website sample</title>
+<meta name="description" content="House of Graphics offers printing services in Romulus, Michigan. Email your print project details or get directions to Goddard Road.">
+<title>House of Graphics | Printing in Romulus, MI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&amp;family=DM+Sans:wght@400..800&amp;display=block">
 <style>
-:root{--bg:#f7f3ff;--ink:#231b4a;--accent:#dac8ff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
-.wrap{width:min(70rem,calc(100% - 2.25rem));margin:auto}
-header,footer{padding:1.25rem 0}
-header{border-bottom:2px solid var(--accent);font-weight:700}
-main{padding:clamp(2rem,7vw,6rem) 0}
-h1{font:700 clamp(2.5rem,7vw,5.25rem)/1.02 system-ui, sans-serif;max-width:16ch;margin:.35em 0}
-h2{font-size:1.25rem;margin:0 0 .5rem}
-p{margin:0 0 .75rem}
-.options{padding:1.35rem}
-li+li{margin-top:.45rem}
-footer{border-top:1px solid var(--accent)}
-.hero{max-width:52rem;margin:auto}.options{padding:0}.options ul{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:0;list-style:none}.options li{background:var(--accent);color:#321e32;border-radius:.5rem;padding:1.25rem}
-@media(max-width:42rem){.hero,.options ul{display:block}.options{margin-top:1rem}}
+:root {
+  color-scheme: light;
+  --paper: #f5f1e8;
+  --ink: #231b2e;
+  --purple: #5427a0;
+  --lime: #e7fa69;
+  --line: #beb5c1;
+}
+html { background: var(--ink); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 "DM Sans", system-ui, sans-serif; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #a348d2; outline-offset: 4px; }
+.wrap { width: min(71rem, calc(100% - 2.5rem)); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+.bar { min-height: 3.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.name { font-weight: 850; letter-spacing: -.04em; }
+.bar a { font-weight: 650; text-underline-offset: .25em; }
+.hero { padding-block: 1.65rem 1.4rem; display: grid; gap: 1.3rem; }
+.label { font: 700 .875rem/1.4 ui-monospace, monospace; letter-spacing: .065em; text-transform: uppercase; margin: 0 0 .85rem; }
+h1, h2 { font-family: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif; font-weight: 800; letter-spacing: -.025em; line-height: .88; margin: 0; }
+h1 { font-size: clamp(4.1rem, 9vw, 7.25rem); }
+h1 span { display: block; color: var(--purple); }
+h2 { font-size: clamp(2.4rem, 5.1vw, 4.75rem); }
+.intro > p:not(.label) { max-width: 31ch; font-size: 1.125rem; margin: .9rem 0 1rem; }
+.button { display: inline-flex; justify-content: center; align-items: center; min-height: 3.25rem; padding: .75rem 1.25rem; background: var(--ink); color: white; text-decoration: none; font-weight: 750; }
+.button:hover { background: var(--purple); }
+.proof { background: #ded3ec; margin: 0; overflow: hidden; }
+.proof svg { display: block; width: 100%; height: auto; }
+
+.job { padding-block: 1.3rem 1.5rem; display: grid; gap: .95rem; border-top: 1px solid var(--line); }
+.job > div > .label { color: var(--purple); }
+.specs { border: 1px solid var(--line); background: #fffcf5; }
+.specs-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .65rem .9rem; background: var(--purple); color: white;
+}
+.specs-head .label { margin: 0; }
+.swatches {
+  width: 3rem; height: .65rem; flex: none;
+  background: linear-gradient(to right, var(--lime) 25%, #bda0fa 25% 50%, #fffaf0 50% 75%, var(--ink) 75%);
+}
+.job dl { margin: 0; }
+.job dl > div {
+  display: grid; grid-template-columns: 5.2rem minmax(0, 1fr);
+  gap: .65rem; padding: .8rem .9rem; align-items: baseline;
+}
+.job dl > div + div { border-top: 1px solid var(--line); }
+dt { font-weight: 850; letter-spacing: -.025em; }
+dd { margin: 0; }
+.contact-zone { background: var(--ink); color: var(--paper); padding-block: 1.2rem; }
+.contact { display: grid; gap: 1rem; }
+.contact > section {
+  padding: clamp(1rem, 2vw, 1.65rem); color: var(--ink); background: var(--lime);
+  display: flex; flex-direction: column; align-items: start;
+}
+.contact > section + section { background: #e8def2; }
+.card-head {
+  display: flex; align-items: center; justify-content: space-between;
+  align-self: stretch; gap: 1rem; border-bottom: 1px solid currentColor;
+  padding-bottom: .75rem; margin: 0 0 1rem;
+}
+.register { width: 1.25rem; height: 1.25rem; flex: none; }
+.contact h2 { font-size: clamp(2rem, 3.7vw, 3.5rem); }
+.contact p:not(.card-head), address { margin: .65rem 0 .8rem; font-style: normal; }
+.contact .button { margin-top: auto; }
+.contact a[href^="mailto:"] {
+  display: inline-flex; align-items: center; min-height: 2.75rem;
+  font-weight: 750; text-underline-offset: .25em;
+}
+footer { background: var(--ink); color: var(--paper); }
+.footer-inner {
+  display: grid; gap: .4rem; border-top: 1px solid #80748c;
+  padding-block: .9rem; font-size: .875rem;
+}
+.footer-inner p { margin: 0; }
+.preview { color: #e0d4e9; border-inline-start: 3px solid #bda0fa; padding-inline-start: .75rem; }
+@media (min-width: 52rem) {
+  .wrap { width: min(71rem, calc(100% - 5rem)); }
+  .hero {
+    grid-template-columns: .9fr 1.1fr; align-items: center;
+    gap: 2.5rem; padding-block: 2.4rem;
+  }
+  .job {
+    grid-template-columns: .9fr 1.1fr; align-items: center;
+    padding-block: 2rem; gap: 2.5rem;
+  }
+  h1 { font-size: clamp(4.1rem, 8vw, 7.25rem); }
+  .job h2 { font-size: clamp(3rem, 5.5vw, 4.75rem); }
+  .job dl > div { grid-template-columns: minmax(7rem, 26%) minmax(0, 1fr); padding: 1rem 1.2rem; }
+  .specs-head { padding-inline: 1.2rem; }
+  .contact-zone { padding-block: 1.65rem; }
+  .contact { grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+  .footer-inner { grid-template-columns: 1fr auto; align-items: center; padding-block: 1.5rem; }
+}
 </style>
 </head>
 <body>
-<header><div class="wrap">House of Graphics</div></header>
-<main class="wrap">
-  <div class="hero">
-    <section class="intro" aria-labelledby="headline">
-      <p>Printing services · Romulus, Michigan</p>
-      <h1 id="headline">Tell us about your print project</h1>
-      <p>35465 Goddard Road, Romulus, MI</p>
-    </section>
-    <section class="options" aria-labelledby="visit">
-      <h2 id="visit">Before your visit or inquiry</h2>
-      <ul><li>Share dimensions and quantity</li><li>Ask about files and timing</li></ul>
-    </section>
+<header>
+  <div class="wrap bar">
+    <div class="name">House of Graphics</div>
+    <a href="#visit">Find the shop</a>
+  </div>
+</header>
+<main>
+  <section class="wrap hero" aria-labelledby="title">
+    <div class="intro">
+      <p class="label">Printing services · Romulus, MI</p>
+      <h1 id="title">House of <span>Graphics</span></h1>
+      <p>Tell us what you’re printing and when you need it.</p>
+      <a class="button" href="mailto:thebgb333@gmail.com?subject=Print%20project%20inquiry">Email your project</a>
+    </div>
+    <figure class="proof">
+      <svg viewBox="0 0 600 395" role="img" aria-labelledby="proof-title proof-desc">
+        <title id="proof-title">Goddard Road, an illustrated House of Graphics print proof</title>
+        <desc id="proof-desc">A sample poster spells out Goddard Road over a purple printed curve with lime halftone dots, trim marks and ink swatches.</desc>
+        <defs>
+          <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M0 20V0H20" fill="none" stroke="#c9bade"/>
+          </pattern>
+          <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+            <circle cx="3" cy="3" r="1.5" fill="#e7fa69"/>
+          </pattern>
+          <clipPath id="trim"><rect x="70" y="54" width="460" height="276"/></clipPath>
+        </defs>
+        <path fill="url(#grid)" d="M0 0h600v395H0z"/>
+        <path fill="#5427a0" d="M53 30l495 15-10 309-495-15z"/>
+        <rect x="49" y="36" width="502" height="312" fill="#fffaf0"/>
+        <g clip-path="url(#trim)">
+          <rect x="70" y="54" width="460" height="276" fill="#e7fa69"/>
+          <path d="M350 330c-59-95 34-159 67-213 14-23 21-44 21-63h92v276z" fill="#5427a0"/>
+          <path d="M377 330c-50-87 36-149 70-203 16-25 23-49 23-73h60v276z" fill="url(#dots)"/>
+          <path d="M363 330c-54-90 35-153 69-207 15-24 22-47 22-69" fill="none" stroke="#e7fa69" stroke-width="2"/>
+          <g fill="#231b2e">
+            <text x="92" y="87" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.8">HOUSE OF GRAPHICS</text>
+            <g font-family="Barlow Condensed, Impact, sans-serif" font-weight="800" font-size="97">
+              <text x="88" y="181" textLength="287" lengthAdjust="spacingAndGlyphs">GODDARD</text>
+              <text x="88" y="263" textLength="191" lengthAdjust="spacingAndGlyphs">ROAD</text>
+            </g>
+            <path d="M92 281h207" stroke="#231b2e"/>
+            <text x="92" y="307" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">35465 / ROMULUS, MI</text>
+          </g>
+        </g>
+        <g fill="none" stroke="#231b2e">
+          <path d="M54 54h11m5-14v9m460-9v9m5 5h11M54 330h11m5 5v9m460-9v9m5-14h11"/>
+          <circle cx="25" cy="192" r="7"/><path d="M14 192h22m-11-11v22"/>
+          <circle cx="575" cy="192" r="7"/><path d="M564 192h22m-11-11v22"/>
+        </g>
+        <text x="50" y="376" fill="#231b2e" font-family="monospace" font-size="17" font-weight="700" letter-spacing="1">ILLUSTRATED PROOF / TWO-INK STUDY</text>
+        <path fill="#5427a0" d="M510 361h18v18h-18z"/>
+        <path fill="#e7fa69" d="M533 361h18v18h-18z"/>
+      </svg>
+    </figure>
+  </section>
+  <section class="wrap job" aria-labelledby="job-title">
+    <div>
+      <h2 id="job-title">What to send</h2>
+    </div>
+    <div class="specs">
+      <div class="specs-head">
+        <p class="label">Print specifications</p>
+        <span class="swatches" aria-hidden="true"></span>
+      </div>
+      <dl>
+        <div><dt>Size</dt><dd>Finished width and height.</dd></div>
+        <div><dt>Quantity</dt><dd>Number of copies.</dd></div>
+        <div><dt>Artwork</dt><dd>Let us know if your artwork is ready.</dd></div>
+        <div><dt>Timing</dt><dd>When you need it.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <div class="contact-zone">
+    <div class="wrap contact">
+      <section aria-labelledby="email-title">
+        <p class="label card-head">Print inquiries
+          <svg class="register" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor">
+            <circle cx="10" cy="10" r="6"/><path d="M0 10h20M10 0v20"/>
+          </svg>
+        </p>
+        <h2 id="email-title">Start a print inquiry</h2>
+        <a href="mailto:thebgb333@gmail.com?subject=Print%20project%20inquiry">thebgb333@gmail.com</a>
+      </section>
+      <section id="visit" aria-labelledby="visit-title">
+        <p class="label card-head">Romulus, MI
+          <svg class="register" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor">
+            <circle cx="10" cy="10" r="6"/><path d="M0 10h20M10 0v20"/>
+          </svg>
+        </p>
+        <h2 id="visit-title">Find the shop</h2>
+        <address>35465 Goddard Road, Romulus, MI</address>
+        <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=35465%20Goddard%20Road%2C%20Romulus%2C%20MI">Get directions</a>
+      </section>
+    </div>
   </div>
 </main>
-<footer><div class="wrap"><p>Website concept for review. Confirm current operations, available print formats and turnaround.</p></div></footer>
+<footer>
+  <div class="wrap footer-inner">
+    <p>House of Graphics · Romulus, Michigan</p>
+    <p class="preview"><strong>Preview:</strong> we'll confirm your current operations, print formats and turnaround with you.</p>
+  </div>
+</footer>
 </body>
 </html>
