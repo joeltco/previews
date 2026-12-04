@@ -1,17 +1,166 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Maria's Cleaning Services | Plymouth MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Maria’s Cleaning Services | Plymouth, Michigan</title>
+<meta name="description" content="House cleaning in Plymouth, Northville, Canton and Novi. Call Maria’s Cleaning Services to schedule an in-home estimate.">
 <style>
-body{margin:0;background:#ffe9d6;color:#4a2410;font:18px/1.6 "Century Gothic",Futura,sans-serif}
-.w{max-width:660px;margin:auto;padding:30px 20px}
-.box{background:#fff;border-radius:24px;padding:28px;margin:16px 0}
-h1{font-size:clamp(2.4rem,9vw,4.2rem);line-height:1.02;margin:0;color:#d1541c}
-ol{padding-left:22px}li{margin:8px 0}
-a.b{display:inline-block;background:#d1541c;color:#fff;border-radius:14px;padding:14px 22px;text-decoration:none;font-weight:700;margin:6px 8px 0 0}
-footer{font-size:.78rem;color:#8a6a58;padding:20px 6px}
-</style></head><body><main class="w">
-<div class="box"><h1>Maria's<br>Cleaning</h1><p>Your friendly neighborhood cleaning crew in Plymouth.</p><a class="b" href="tel:+17345367439">Call (734) 536-7439</a><a class="b" href="sms:+17345367439">Text us</a><a class="b" href="mailto:mariascleaning141@gmail.com">Email</a></div>
-<div class="box"><h2>Getting started</h2><ol><li>Call or text today.</li><li>We set an in-home estimate.</li><li>We take care of your home as we would our own.</li></ol></div>
-<div class="box"><h2>Cleaning</h2><p>House cleaning, with many years of experience (their own words, to be confirmed).</p><p><small>Examples, to be confirmed:</small> regular visits, deep cleans, move-in and move-out.</p></div>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer></main>
-</body></html>
+:root{--ink:#152d4d;--blue:#214a81;--paper:#f6f3ea;--mist:#e3edf4;--sun:#ffda72;--rule:#acbbc5;--serif:Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{width:min(calc(100% - 56px),1120px);margin-inline:auto}
+header{border-bottom:1px solid var(--rule)}
+.head{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-grid;text-decoration:none;line-height:1}
+.brand strong{font:italic 2rem/.92 var(--serif)}
+.brand span,.label{font-size:.79rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750}
+.brand span{margin-top:7px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.hero{padding:44px 0;background:var(--mist)}
+.hero-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:44px;align-items:center}
+.label{margin:0 0 13px}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.02;margin:0;letter-spacing:-.045em}
+h1{font-size:clamp(3.2rem,6.2vw,6rem)}
+h1 em{display:block;color:var(--blue)}
+h2{font-size:clamp(2.3rem,4.4vw,4.35rem)}
+.intro{max-width:33ch;margin:20px 0 22px}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+.button{display:inline-flex;justify-content:center;align-items:center;gap:.55em;min-height:53px;padding:12px 18px;background:var(--sun);color:var(--ink);border:1px solid var(--ink);border-radius:3px;text-decoration:none;font-weight:800}
+.button:hover{background:#ffe69d}
+.text{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.art{width:100%;height:auto;display:block}
+.estimate{padding:52px 0}
+.estimate-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
+.estimate p:not(.label){margin:13px 0 0;max-width:45ch}
+.contact{border-left:1px solid var(--rule);padding-left:32px}
+.contact .text{overflow-wrap:anywhere}
+.hours{display:grid;grid-template-columns:auto auto;gap:4px 16px;max-width:320px;margin:14px 0 0}
+.hours dd{margin:0;font-weight:700;text-align:right}
+.service{background:var(--blue);color:#fff;padding:44px 0}
+.service-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.service .label{color:var(--sun)}
+.towns{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr}
+.towns li{padding:10px 0;border-bottom:1px solid #829cbd;font-weight:650}
+.note{margin-block:0;padding:16px 0;font-size:.875rem}
+footer{border-top:1px solid var(--rule)}
+.foot{padding:18px 0;display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 36px)}
+  .head{min-height:70px;gap:12px}
+  .brand strong{font-size:1.65rem}
+  .brand span{font-size:.69rem}
+  nav a{font-size:.9rem}
+  .hero{padding:27px 0 22px}
+  .hero-grid,.estimate-grid,.service-grid{grid-template-columns:1fr;gap:20px}
+  .hero .button{width:100%;font-size:1.06rem;min-height:57px}
+  .intro{margin:14px 0 17px}
+  .estimate,.service{padding:31px 0}
+  .contact{border-left:0;border-top:1px solid var(--rule);padding:14px 0 0}
+  .foot{padding:13px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#" aria-label="Maria’s Cleaning Services"><strong>Maria’s</strong><span>Cleaning Services</span></a>
+    <nav aria-label="Main navigation"><a href="#estimate">Estimates &amp; hours</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label">Plymouth, Michigan</p>
+        <h1 id="hero-title">Come home <em>to clean.</em></h1>
+        <p class="intro">House cleaning from Maria’s Cleaning Services. Call or text to book an estimate at your home.</p>
+        <div class="actions">
+          <a class="button" href="tel:+17345367439">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 3H4c-1 0-1 1-1 2 0 9 7 16 16 16 1 0 2 0 2-1v-4l-5-2-2 2a12 12 0 0 1-6-6l2-2Z"/></svg>
+            Call (734) 536-7439
+          </a>
+          <a class="text" href="sms:+17345367439">Text for an estimate</a>
+        </div>
+      </div>
+      <svg class="art" viewBox="0 0 560 430" role="img" aria-labelledby="art-title">
+        <title id="art-title">A cleaning caddy on a windowsill overlooking a scene inspired by Plymouth’s Kellogg Park fountain</title>
+        <defs>
+          <pattern id="cloth" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 5h10M5 0v10" fill="none" stroke="#5178a1" stroke-width="1" opacity=".55"/></pattern>
+          <clipPath id="window"><path d="M63 311V122a81 81 0 0 1 81-81h276a81 81 0 0 1 81 81v189Z"/></clipPath>
+        </defs>
+        <rect x="2" y="2" width="556" height="426" rx="6" fill="#b8cedf" stroke="#214a81" stroke-width="2"/>
+        <path d="M52 318V121a92 92 0 0 1 92-92h276a92 92 0 0 1 92 92v197Z" fill="#f6f3ea" stroke="#152d4d" stroke-width="3"/>
+        <g clip-path="url(#window)">
+          <path fill="#d5e6ee" d="M60 40h445v274H60z"/>
+          <circle cx="376" cy="111" r="43" fill="#ffda72"/>
+          <path d="M63 220h440v98H63z" fill="#9eb6a6"/>
+          <path d="M65 223v-62l36-24 35 24v62m4 0v-72l35-18 37 18v72m8 0v-52h58v52" fill="#be745d" stroke="#784a44" stroke-width="2"/>
+          <path d="M82 191h11m18 0h11m30-12h14m15 0h15m-44 20h14m15 0h15m38-9h11m14 0h11" stroke="#f6e1b5" stroke-width="9"/>
+          <g fill="#688b7a"><path d="M369 224v-36a30 30 0 1 1 58 0v36Z"/><path d="M430 227v-72a41 41 0 1 1 79 0v72Z"/></g>
+          <path d="M397 226v-59m73 59v-94" stroke="#45695b" stroke-width="3"/>
+          <path d="M63 282c113-33 303-40 438-6v35H63Z" fill="#d9d4b9"/>
+          <g stroke="#214a81" stroke-width="2" stroke-linejoin="round">
+            <ellipse cx="342" cy="265" rx="67" ry="14" fill="#83a9cb"/>
+            <path d="M275 265c11 27 122 27 134 0-35 14-101 14-134 0Z" fill="#567da4"/>
+            <path d="M331 261l7-37h8l8 37Z" fill="#f6f3ea"/>
+            <path d="M319 224h46c-8 17-39 17-46 0Z" fill="#83a9cb"/>
+            <path d="M342 224v-25m-6 22c-8-15-20-9-24 7m36-7c8-15 20-9 24 7" fill="none" stroke-linecap="round"/>
+          </g>
+          <path d="M282 41v274M63 126h438" fill="none" stroke="#f6f3ea" stroke-width="8"/>
+        </g>
+        <path d="M63 311V122a81 81 0 0 1 81-81h276a81 81 0 0 1 81 81v189" fill="none" stroke="#152d4d" stroke-width="2"/>
+        <path d="M27 316h506v23H27z" fill="#f6f3ea" stroke="#152d4d" stroke-width="3"/>
+        <path d="M28 343h504v50H28z" fill="#a2bed2"/>
+        <ellipse cx="292" cy="383" rx="177" ry="18" fill="#7599ba"/>
+        <g stroke="#152d4d" stroke-width="3" stroke-linejoin="round">
+          <path d="M173 301v-32a58 58 0 0 1 116 0v32" fill="none" stroke-width="8"/>
+          <path d="M178 303v-41a26 26 0 0 1 16-25v-27h29v27a26 26 0 0 1 16 25v41Z" fill="#f6f3ea"/>
+          <path d="M190 210v-21l18-15h39v14l-26 6v16Z" fill="#be745d"/>
+          <path d="m240 189-7 25h-8l3-22" fill="#be745d"/>
+          <path d="M187 264h43v23h-43z" fill="#b8cedf"/>
+          <path d="M249 304v-48l8-15h27l9 15v48Z" fill="#688b7a"/>
+          <path d="M260 226h21v15h-21z" fill="#f6f3ea"/>
+          <path d="M153 294h157l-17 80H172Z" fill="#ffda72"/>
+          <path d="M153 291h157v13H153z" fill="#ffe9a3"/>
+          <path d="m186 321 6 36m15-36 3 36m19-36v36" fill="none" stroke="#ad7a37" stroke-linecap="round"/>
+          <path d="M260 293h49l31 25-13 55-23-13-25 5-19-15Z" fill="#82a7cd"/>
+          <path d="M260 293h49l31 25-13 55-23-13-25 5-19-15Z" fill="url(#cloth)"/>
+          <path d="m279 365 9-51 16-5m0 51 12-33" fill="none" stroke="#456c99"/>
+          <path d="m358 349 64-8 18 14-63 12Z" fill="#f6f3ea"/>
+          <path d="m358 349 19 18 63-12v14l-63 14-19-19Z" fill="#be745d"/>
+        </g>
+        <path d="M108 246v28m-14-14h28m312 12v25m-12-12h25M141 233v11m-5-6h10" stroke="#fff8e6" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+  <section class="estimate wrap" id="estimate" aria-labelledby="estimate-title">
+    <div class="estimate-grid">
+      <div>
+        <h2 id="estimate-title">Book an in-home estimate</h2>
+        <p>Tell us where you live and what you’d like cleaned when you call or text to set up a visit.</p>
+      </div>
+      <div class="contact">
+        <div class="actions"><a class="button" href="tel:+17345367439">Call (734) 536-7439</a><a class="text" href="sms:+17345367439">Text us</a></div>
+        <a class="text" href="mailto:mariascleaning141@gmail.com">mariascleaning141@gmail.com</a>
+        <dl class="hours" aria-label="Business hours">
+          <dt>Monday–Friday</dt><dd>9 am–5 pm</dd>
+          <dt>Saturday–Sunday</dt><dd>Closed</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <section class="service" aria-labelledby="service-title">
+    <div class="wrap service-grid">
+      <div><p class="label">Service area</p><h2 id="service-title">House cleaning near Plymouth</h2></div>
+      <ul class="towns"><li>Plymouth</li><li>Northville</li><li>Canton</li><li>Novi</li></ul>
+    </div>
+  </section>
+  <aside class="wrap note"><strong>Owner preview.</strong> We’ll confirm your hours and service list with you.</aside>
+</main>
+<footer><div class="wrap foot"><strong>Maria’s Cleaning Services</strong><span>Plymouth, Michigan</span></div></footer>
+</body>
+</html>
