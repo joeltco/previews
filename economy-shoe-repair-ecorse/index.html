@@ -4,40 +4,214 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Economy Shoe Repair · Local website sample</title>
+<meta name="description" content="Plan a visit to Economy Shoe Repair at 579 Visger Road in Ecorse, Michigan.">
+<title>Economy Shoe Repair | Ecorse, Michigan</title>
 <style>
-:root{--bg:#efe1ce;--ink:#382518;--accent:#edc08e}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
-.wrap{width:min(70rem,calc(100% - 2.25rem));margin:auto}
-header,footer{padding:1.25rem 0}
-header{border-bottom:2px solid var(--accent);font-weight:700}
-main{padding:clamp(2rem,7vw,6rem) 0}
-h1{font:700 clamp(2.5rem,7vw,5.25rem)/1.02 Georgia, serif;max-width:16ch;margin:.35em 0}
-h2{font-size:1.25rem;margin:0 0 .5rem}
-p{margin:0 0 .75rem}
-.options{padding:1.35rem}
-li+li{margin-top:.45rem}
-footer{border-top:1px solid var(--accent)}
-.hero{max-width:46rem;margin:auto}.intro{border-block:1px solid;padding:2rem 0}.options{padding-inline:0}.options ul{display:flex;gap:2rem;flex-wrap:wrap}
-@media(max-width:42rem){.hero,.options ul{display:block}.options{margin-top:1rem}}
+:root {
+  --ink:#30241d;
+  --leather:#493126;
+  --paper:#faf3e3;
+  --gold:#f5ce79;
+  --line:#cbb99e;
+  --display:Georgia,"Liberation Serif","Times New Roman",serif;
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+h1,h2,h3,p,figure {margin:0}
+a {color:inherit}
+a:focus-visible {outline:3px solid currentColor;outline-offset:4px}
+.wrap {width:min(69rem,calc(100% - 3rem));margin-inline:auto}
+header .wrap,.foot-inner {display:flex;justify-content:space-between;align-items:center;gap:1rem}
+header .wrap {min-height:74px}
+.mark {display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;line-height:1.15}
+.mark svg {width:1.8rem;height:2.25rem;flex:none}
+.mark b {display:block;font:700 1.25rem/1 var(--display)}
+.mark small {display:block;font-size:.75rem;font-weight:650;letter-spacing:.08em;margin-top:.22rem}
+nav a {display:inline-flex;align-items:center;min-height:44px;font-size:.875rem;font-weight:650;text-underline-offset:.28em}
+.hero {color:var(--paper);background:radial-gradient(ellipse at 79% 40%,#644334,var(--leather) 68%);border-bottom:3px solid var(--gold)}
+.hero .wrap {display:grid;gap:2rem;padding-block:2.55rem 2.25rem}
+.label {font-size:.875rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.hero .label {color:var(--gold)}
+h1,h2,h3 {font-family:var(--display);font-weight:400}
+h1 {font-size:clamp(2.35rem,10vw,3.1rem);line-height:.99;letter-spacing:-.035em;margin:.65rem 0 1rem}
+h1 span {display:block;color:var(--gold);font-style:italic}
+.hero-copy > p:not(.label) {font-size:1.0625rem;max-width:27ch}
+.button {display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.65rem 1.15rem;background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none;border-radius:3px}
+.button:hover {background:#ffe3a8}
+.hero .button {margin-top:1.25rem}
+.plate {align-self:center}
+.plate svg {width:100%;height:auto;display:block;filter:drop-shadow(0 7px 5px #261a1670)}
+.work {padding-block:2.9rem 3.1rem}
+h2 {font-size:clamp(2.15rem,5vw,3.65rem);line-height:1;letter-spacing:-.035em}
+.work .label {color:#754b31}
+.work h2 {margin:.5rem 0 .7rem}
+.work p {max-width:34ch}
+.work ul {list-style:none;padding:0;margin:1.5rem 0 0;border-block:1px solid var(--line)}
+.work li {display:grid;grid-template-columns:4rem minmax(0,1fr);align-items:center;gap:1rem;padding:1rem 0}
+.work li + li {border-top:1px dashed var(--line)}
+.work svg {display:block;width:100%;height:3.4rem;color:#70462c}
+.heel-sketch {background:#ead6b5;border-radius:.15rem .15rem .85rem .15rem}
+.sole-sketch {background:#f1e4cc;border-radius:50%}
+.seam-sketch {border-block:1px dashed #ab8b65}
+h3 {font-size:1.4rem;line-height:1.1;margin-bottom:.32rem}
+.visit {background:#efdfba;border-block:1px solid var(--line)}
+.visit .wrap {padding-block:2.5rem}
+.visit-details {display:grid;gap:1.5rem;margin-top:1.25rem}
+.visit-prep {border-top:1px dashed #ad9274;padding-top:1.1rem}
+.visit-prep p {max-width:39ch}
+.visit-prep p + p {margin-top:.6rem}
+.visit-ticket {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:.75rem;
+  padding:1rem;
+  border:1px solid #967756;
+  background:var(--paper);
+  box-shadow:3px 3px 0 #c1a27a;
+}
+.visit-ticket > svg {grid-column:2;grid-row:1;width:2.25rem;height:auto;color:#794b32}
+address {grid-column:1;grid-row:1;font-style:normal;border-right:1px dashed #ad9274;padding-right:.65rem}
+address strong {display:block;font:400 clamp(1.35rem,5.45vw,2.45rem)/1.12 var(--display);letter-spacing:-.025em}
+address span {display:block;margin-top:.25rem}
+.visit .button {background:var(--ink);color:var(--paper);margin-top:1rem}
+.visit .button:hover {background:var(--leather)}
+footer {background:var(--ink);color:var(--paper);padding-block:1.25rem}
+footer .mark svg,footer .mark small {color:var(--gold)}
+.foot-inner {flex-wrap:wrap}
+.preview-note {border-left:2px solid var(--gold);padding-left:.8rem;font-size:.9375rem}
+.preview-note strong {color:var(--gold)}
+@media(min-width:48rem) {
+  .hero .wrap {grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:center;gap:clamp(2rem,6vw,5rem);padding-block:4.1rem}
+  h1 {font-size:clamp(3.2rem,6.15vw,5.6rem)}
+  .work {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start;gap:clamp(2rem,6vw,5rem);padding-block:4.35rem}
+  .work-intro {padding-top:1.15rem}
+  .work ul {margin:0}
+  .work li {grid-template-columns:6rem 1fr;gap:1.6rem;padding:1.1rem .5rem}
+  .visit .wrap {padding-block:3.15rem}
+  .visit-details {grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:clamp(2rem,6vw,5rem)}
+  .visit-prep {border-top:0;border-left:1px dashed #ad9274;padding:0 0 0 1.5rem}
+  .visit-ticket {padding:1.3rem 1.5rem}
+  .visit-ticket > svg {width:3.8rem}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap">Economy Shoe Repair</div></header>
-<main class="wrap">
-  <div class="hero">
-    <section class="intro" aria-labelledby="headline">
-      <p>Shoe repair · Ecorse, Michigan</p>
-      <h1 id="headline">Bring your shoes in for a repair assessment</h1>
-      <p>579 Visger Road, Ecorse, MI</p>
-    </section>
-    <section class="options" aria-labelledby="visit">
-      <h2 id="visit">Before your visit or inquiry</h2>
-      <ul><li>Ask about a pair</li><li>Confirm drop-off hours</li></ul>
-    </section>
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top"><svg viewBox="0 0 36 44" fill="none" aria-hidden="true">
+        <path d="M22 2C11 2 5 9 5 18c0 5 3 8 3 12 0 3-2 5-2 7 0 4 4 5 9 5 7 0 9-3 9-9 0-4 4-9 6-15C34 8 30 2 22 2Z" stroke="currentColor" stroke-width="2"/>
+        <path d="M13 24V11h11m-11 6h8m-8 7h9m-11 9h9m-10 4h9" stroke="currentColor" stroke-width="2"/>
+      </svg><span><b>Economy</b><small>Shoe Repair</small></span></a>
+    <nav aria-label="Main navigation"><a href="#visit">Visit the shop</a></nav>
   </div>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="shop">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="label">Ecorse, Michigan</p>
+        <h1 id="shop">Economy <span>Shoe Repair</span></h1>
+        <p>Bring your shoes in for a repair assessment.</p>
+        <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=579+Visger+Road%2C+Ecorse%2C+MI">Get directions</a>
+      </div>
+      <figure class="plate" aria-hidden="true">
+        <svg viewBox="0 0 550 390" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="hide" x2="1" y2="1" gradientUnits="objectBoundingBox">
+              <stop stop-color="#684537"/><stop offset="1" stop-color="#38251e"/>
+            </linearGradient>
+            <linearGradient id="sole" x2="1" y2="1" gradientUnits="objectBoundingBox">
+              <stop stop-color="#ffdc8a"/><stop offset="1" stop-color="#cb8846"/>
+            </linearGradient>
+            <pattern id="grain" width="16" height="13" patternUnits="userSpaceOnUse">
+              <path d="M1 7l3-1m5 5 2-1m2-8h2" stroke="#f6cc92" stroke-opacity=".19" stroke-linecap="round"/>
+            </pattern>
+            <pattern id="tread" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M-4 3 12 13 28 3m-32 12 16 10 16-10" stroke="#6b442d" stroke-width="2.5" fill="none"/>
+            </pattern>
+            <path id="sign" d="M23 8h504q0 15 15 15v344q-15 0-15 15H23q0-15-15-15V23q15 0 15-15Z"/>
+            <path id="outsole" d="M266 21c-43 0-75 32-77 79-2 37 15 65 16 94 1 26-10 45 1 66 11 23 52 29 75 16 26-15 19-40 22-68 3-31 26-69 30-110 5-49-20-77-67-77Z"/>
+          </defs>
+          <use href="#sign" fill="url(#hide)" stroke="#c29466" stroke-width="2"/>
+          <use href="#sign" fill="url(#grain)"/>
+          <path d="M32 23h486q3 10 9 12v320q-8 4-10 12H33q-4-9-10-12V35q8-3 9-12Z" fill="none" stroke="#e6b57c" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+          <path d="M77 102h132M77 283h132m-140-8v-19m149 19v-19M69 111v17m149-17v17" fill="none" stroke="#ca9a6c" stroke-width="2"/>
+          <text x="142" y="221" text-anchor="middle" fill="#f7cd66" font-family="Georgia, Liberation Serif, serif" font-size="106" letter-spacing="-5">579</text>
+          <text x="144" y="253" text-anchor="middle" fill="#faf3e3" font-family="system-ui, sans-serif" font-size="17" font-weight="650" letter-spacing="2">VISGER ROAD</text>
+          <g transform="translate(76 7) rotate(28 305 186) scale(1.17)">
+            <use href="#outsole" fill="#251816" transform="translate(6 8)"/>
+            <use href="#outsole" fill="#845335" stroke="#251816" stroke-width="2" transform="translate(3 4)"/>
+            <use href="#outsole" fill="url(#sole)" stroke="#f8d28f" stroke-width="1.5"/>
+            <path d="M266 31c-37 0-65 28-67 69-2 37 15 65 16 94 1 28-10 46 0 62 10 18 45 22 62 11 20-13 13-36 16-60 4-33 26-72 30-110 4-42-16-66-57-66Z" fill="none" stroke="#593724" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+            <path d="M264 46c-28 0-51 23-52 56-1 27 10 50 15 70 23 8 39 7 62 0 8-24 19-49 22-75 3-31-12-51-47-51Zm-36 176c15 5 34 5 51 0l-1 24c-5 18-42 20-51 4-4-8 0-19 1-28Z" fill="url(#tread)" stroke="#6b442d" stroke-width="2"/>
+            <path d="M231 188q26 7 53-1m-53 12q23 7 50 0" fill="none" stroke="#6b442d" stroke-width="2"/>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+  <section class="work wrap" aria-labelledby="repairs">
+    <div class="work-intro">
+      <p class="label">Repair assessment</p>
+      <h2 id="repairs">What’s worn?</h2>
+      <p>Three spots to check before you bring in a pair.</p>
+    </div>
+    <ul>
+      <li>
+        <svg class="heel-sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 46h36c13 0 24-13 33-13h7v13c-5 4-14 6-23 7l-6 12H42l2-12H10zM45 63h12m-1-31L70 18h16v15M12 71h74"/>
+          <path d="M61 57l13 3m-15 2 12 4" stroke-dasharray="2 4"/>
+        </svg>
+        <div><h3>Worn heels</h3><p>Compare the back edges for uneven wear.</p></div>
+      </li>
+      <li>
+        <svg class="sole-sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 47c20 0 28-2 40-13 12-12 16-21 27-21 8 0 11 6 8 15-4 15-19 24-38 27l-37 2zM11 57v7h27c23 0 38-4 48-12M23 58v5m10-5v5m10-6v6m10-8v6m10-9v6"/>
+        </svg>
+        <div><h3>Loose soles</h3><p>Check for a gap where the sole meets the shoe.</p></div>
+      </li>
+      <li>
+        <svg class="seam-sketch" viewBox="0 0 96 78" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 29q40 19 76-10M10 52q42 11 76-10M17 30l-3 23m14-19-2 22m11-19-1 20m30-25 7 18m2-22 8 17"/>
+          <path d="m47 39 8 7-8 10m12-17 3 6-5 9" stroke-dasharray="3 4"/>
+        </svg>
+        <div><h3>Split seams</h3><p>Look for broken stitches where the shoe bends.</p></div>
+      </li>
+    </ul>
+  </section>
+  <section class="visit" id="visit" aria-labelledby="location">
+    <div class="wrap">
+      <h2 id="location">Visit the shop</h2>
+      <div class="visit-details">
+        <div>
+          <div class="visit-ticket">
+            <svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 7h58a6 6 0 0 1 6 6v58a6 6 0 0 1-6 6H13a6 6 0 0 1-6-6V13a6 6 0 0 1 6-6Z" stroke-dasharray="2 4"/>
+              <path d="M17 56h19q13 0 24-10l7-6v9l-5 4-1 8H50v-5q-6 5-15 5H17z"/>
+              <path d="m18 55 2-7 16-4q8-2 12-11l4-9 10 5 5 11M37 44l6 4m1-9 6 4m-2-10 6 4"/>
+            </svg>
+            <address><strong>579 Visger Road</strong><span>Ecorse, Michigan</span></address>
+          </div>
+          <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=579+Visger+Road%2C+Ecorse%2C+MI">Get directions</a>
+        </div>
+        <div class="visit-prep">
+          <h3>Before you visit</h3>
+          <p>Check drop-off hours before heading out. Bring both shoes and any pieces that came loose.</p>
+          <p>At the shop, ask about repair options, cost and pickup timing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><p>Website concept for review. Confirm hours, repair types and turnaround.</p></div></footer>
+<footer>
+  <div class="wrap foot-inner">
+    <a class="mark" href="#top"><svg viewBox="0 0 36 44" fill="none" aria-hidden="true">
+        <path d="M22 2C11 2 5 9 5 18c0 5 3 8 3 12 0 3-2 5-2 7 0 4 4 5 9 5 7 0 9-3 9-9 0-4 4-9 6-15C34 8 30 2 22 2Z" stroke="currentColor" stroke-width="2"/>
+        <path d="M13 24V11h11m-11 6h8m-8 7h9m-11 9h9m-10 4h9" stroke="currentColor" stroke-width="2"/>
+      </svg><span><b>Economy</b><small>Shoe Repair</small></span></a>
+    <p class="preview-note"><strong>Preview:</strong> we’ll confirm your hours and services with you.</p>
+  </div>
+</footer>
 </body>
 </html>
