@@ -1,21 +1,189 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Pilgrim's Roof Repair | Taylor MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pilgrim’s Roof Repair | Taylor, Michigan</title>
+<meta name="description" content="Residential roof leak repair in Taylor and Downriver. Call Pilgrim’s Roof Repair at (734) 374-8756.">
 <style>
-body{margin:0;background:#2b2f36;color:#eee8dc;font:17px/1.6 Georgia,serif}
-.w{max-width:720px;margin:auto;padding:0 22px}
-header{border-bottom:10px solid #c8892b;padding:44px 0 26px}
-h1{font-size:clamp(2.4rem,9vw,4.4rem);line-height:1;margin:0 0 10px}
-h2{color:#e8b25c;font-variant:small-caps;letter-spacing:.06em;margin-top:34px}
-li{padding:10px 0;border-bottom:1px dashed #666d78;list-style:none}ul{padding:0}
-a.b{display:inline-block;background:#c8892b;color:#1c1f24;padding:13px 22px;font-weight:700;text-decoration:none;margin:6px 8px 0 0}
-footer{font-size:.8rem;color:#a7abb3;padding:36px 0}
-</style></head><body>
-<header><div class="w"><h1>Pilgrim's<br>Roof Repair</h1><p>Family-owned residential roofing contractor in Taylor (their own description, to be confirmed).</p>
-<a class="b" href="tel:+17343748756">Call (734) 374-8756</a><a class="b" href="mailto:pilgrimsroofrepair@gmail.com">Email about a leak</a></div></header>
-<main class="w"><h2>Repairs</h2><ul><li>Roof leaks and roof repairs</li><li>Chimney and skylight repairs</li><li>Snow and ice dam removal</li><li>Gutter services</li></ul>
-<h2>Where</h2><p>Downriver and Southeast Michigan, from Taylor.</p>
-<h2>Hours</h2><p>Listed as 8 AM to 7 PM every day (to be confirmed).</p>
-<h2>Before you call</h2><p><small>Example text:</small> note where the water shows up inside and when it started.</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer></main>
-</body></html>
+:root {
+  --plum:#281e2b; --plum-light:#392b3c; --paper:#f7eee4; --peach:#ffac89;
+  --rust:#933c29; --rule:#d9c8bd;
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--plum);color:var(--plum);font:17px/1.55 system-ui,sans-serif}
+h1,h2,h3,p,figure {margin:0}
+h1,h2,h3 {font-family:Georgia,serif;font-weight:normal;line-height:1.02}
+a {color:inherit;text-underline-offset:.2em}
+a:focus-visible {outline:3px solid currentColor;outline-offset:5px}
+.wrap {width:min(1140px,calc(100% - 64px));margin-inline:auto}
+header,.hero {background:var(--plum);color:var(--paper)}
+.nav {min-height:95px;display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid #665364}
+.wordmark {display:grid;text-decoration:none;line-height:1;gap:6px}
+.wordmark strong {font:bold 30px/.9 Georgia,serif;letter-spacing:-.04em}
+.wordmark span,.label {font-size:.83rem;font-weight:750;text-transform:uppercase;letter-spacing:.14em}
+.wordmark span,.hero .label {color:var(--peach)}
+.nav-call {font-weight:750;white-space:nowrap}
+.hero-grid {display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;gap:48px;padding-block:56px 64px}
+h1 {font-size:clamp(4rem,7.5vw,7rem);letter-spacing:-.075em;margin:14px 0 21px}
+h1 em {display:block;color:var(--peach);font-weight:normal}
+.lede {max-width:34ch;color:#f1ddd3;font-size:1.14rem}
+.call {display:inline-flex;align-items:center;justify-content:center;background:var(--peach);color:var(--plum);padding:14px 19px;min-height:56px;font-weight:800;text-decoration:none;border-radius:4px}
+.call:hover {background:#ffc5ad}
+.hero .call {margin-top:26px}
+.roof-art {background:#382b3c;border:1px solid #795b70;border-radius:48% 48% 5px 5px / 20% 20% 5px 5px;overflow:hidden}
+.roof-art svg {width:100%;height:auto;display:block}
+.info {background:#f3c6b1}
+.info .wrap {display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-block:23px}
+.info p {font-size:1rem}
+.info .label {display:block;color:#773324;margin-bottom:3px}
+.services {background:var(--paper);padding-block:64px 72px}
+.services-grid {display:grid;grid-template-columns:.8fr 1.2fr;gap:54px}
+.services h2,.contact h2 {font-size:clamp(2.65rem,5.4vw,5rem);letter-spacing:-.065em}
+.services-list {padding:0;margin:0;list-style:none;border-top:1px solid var(--rule)}
+.services-list li {border-bottom:1px solid var(--rule);padding:17px 0 18px;display:grid;grid-template-columns:30px 1fr;gap:12px}
+.services-list svg {width:26px;height:26px;color:var(--rust);margin-top:2px}
+.services-list h3 {font-size:1.6rem}
+.services-list p {margin-top:5px;font-size:1rem}
+.contact {background:var(--plum-light);color:var(--paper);padding-block:49px 52px}
+.contact-grid {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px}
+.contact p {margin:10px 0 0;max-width:39ch}
+.contact-actions {display:grid;justify-items:start;justify-self:end;gap:10px}
+.contact-actions > a:last-child {overflow-wrap:anywhere}
+footer {background:var(--plum);color:var(--paper);padding:25px 0}
+footer .wrap {display:flex;align-items:center;justify-content:space-between;gap:16px}
+.owner-note {border-left:2px solid var(--peach);padding-left:12px;color:#f4d2c3;font-size:.88rem}
+.mobile-call {display:none}
+@media (max-width:720px) {
+  .wrap {width:calc(100% - 36px)}
+  .nav {min-height:73px}
+  .wordmark strong {font-size:25px}
+  .wordmark span,.label {font-size:.76rem}
+  .nav-call {font-size:.88rem}
+  .hero-grid,.services-grid,.contact-grid {grid-template-columns:1fr;gap:24px}
+  .hero-grid {padding-block:31px 23px}
+  h1 {font-size:clamp(3.25rem,16vw,5.5rem);margin:12px 0 16px}
+  .lede {font-size:1.04rem}
+  .hero .call {margin-top:18px;width:100%}
+  .info .wrap {grid-template-columns:1fr;gap:10px;padding-block:14px}
+  .services {padding-block:34px 38px}
+  .services-list li {padding-block:13px}
+  .services-list h3 {font-size:1.4rem}
+  .contact {padding-block:34px}
+  .contact-actions {justify-self:stretch}
+  .contact-actions .call {width:100%}
+  footer {padding-bottom:calc(95px + env(safe-area-inset-bottom))}
+  footer .wrap {align-items:start;flex-direction:column;gap:10px}
+  .mobile-call {display:block;position:fixed;z-index:2;inset:auto 0 0;background:var(--plum);padding:8px 18px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #795b70}
+  .mobile-call .call {width:100%}
+}
+@media (max-width:340px) {
+  .nav-call {display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="#" aria-label="Pilgrim’s Roof Repair"><strong>Pilgrim’s</strong><span>Roof Repair</span></a>
+    <a class="nav-call" href="tel:+17343748756">(734) 374-8756</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label">Taylor, Michigan</p>
+        <h1>Roof leak?<em>Call Pilgrim’s.</em></h1>
+        <p class="lede">Residential roof repair in Taylor and across Downriver. Tell us where the water is showing up.</p>
+        <a class="call" href="tel:+17343748756">Call (734) 374-8756</a>
+      </div>
+      <figure class="roof-art">
+        <svg viewBox="0 0 600 420" role="img" aria-labelledby="roof-title">
+          <title id="roof-title">Illustration of a brick ranch home in Taylor with a shingled roof, chimney flashing and skylight</title>
+          <defs>
+            <pattern id="bricks" width="50" height="24" patternUnits="userSpaceOnUse">
+              <rect width="50" height="24" fill="#ad594c"/>
+              <path d="M0 0h50M0 12h50M0 0v12m25 0v12" stroke="#df8c76" stroke-width="1.5"/>
+            </pattern>
+            <pattern id="shingles" width="56" height="24" patternUnits="userSpaceOnUse" patternTransform="skewX(25)">
+              <rect width="56" height="24" fill="#4b3546"/>
+              <path d="M0 0h56M0 12h56M0 0v12m28 0v12" stroke="#a47783" stroke-width="1.15"/>
+            </pattern>
+            <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M0 24V0H24" fill="none" stroke="#664b62" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="600" height="420" fill="url(#grid)"/>
+          <circle cx="389" cy="119" r="67" fill="#e79478"/>
+          <g fill="#77556d">
+            <path d="M0 292v-37l36-18 42 20v-34l40-30 46 30v69zM455 291v-38l48-28 42 23v-32l27-20 28 20v75z"/>
+            <path d="M542 343v-78h5v78m-20-53 14 9v-5l-12-12m18 11 13-13 2 4-15 16"/>
+          </g>
+          <path d="M0 337h600v83H0z" fill="#322433"/>
+          <path d="M0 355h600M0 389h600" stroke="#7e5e73"/>
+          <path d="M90 254h423v99H90z" fill="url(#bricks)" stroke="#241a29" stroke-width="4"/>
+          <path d="M57 258 140 151h287l103 107z" fill="url(#shingles)" stroke="#281e2b" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M57 258 140 151h287l103 107M57 258h473" fill="none" stroke="#e9a28c" stroke-width="3" stroke-linejoin="round"/>
+          <path d="m165 219 12-20h12v-12h17v-11h36l15 43z" fill="#edaa90" stroke="#281e2b" stroke-width="3"/>
+          <path d="M189 133h49v74h-49z" fill="url(#bricks)" stroke="#281e2b" stroke-width="3"/>
+          <path d="M184 130h59v10h-59z" fill="#f4c0a6" stroke="#281e2b" stroke-width="3"/>
+          <path d="m323 177 58 0 34 53h-69z" fill="#281e2b" stroke="#f3ab91" stroke-width="3"/>
+          <path d="m335 185 43 0 24 37h-50z" fill="#b67383"/>
+          <path d="m355 185 22 37" stroke="#f8c7b3" stroke-width="2"/>
+          <path d="M117 275h125v57H117z" fill="#ffca9f" stroke="#281e2b" stroke-width="5"/>
+          <path d="M178 276v55m-60-29h124" stroke="#70474e" stroke-width="3"/>
+          <path d="M269 271h53v82h-53z" fill="#4a3549" stroke="#281e2b" stroke-width="4"/>
+          <circle cx="310" cy="316" r="3" fill="#ffac89"/>
+          <path d="M355 275h137v78H355z" fill="#825669" stroke="#281e2b" stroke-width="4"/>
+          <path d="M357 290h133m-133 15h133m-133 15h133m-133 15h133" stroke="#c18a92" stroke-width="1.5"/>
+          <path d="m355 355-29 65h218l-51-65z" fill="#684b61"/>
+          <path d="M53 353h494" stroke="#f2aa8e" stroke-width="2"/>
+          <g fill="none" stroke="#f5b59c" stroke-width="1.5">
+            <path d="M62 113h63l59 104M513 109h-34l-91 84"/>
+            <circle cx="184" cy="217" r="4" fill="#382b3c"/>
+            <circle cx="388" cy="193" r="4" fill="#382b3c"/>
+          </g>
+          <g fill="#ffd1be" font-family="system-ui,sans-serif" font-size="14" font-weight="700" letter-spacing="1">
+            <text x="62" y="101">FLASHING</text>
+            <text x="458" y="97">SKYLIGHT</text>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+  <section class="info" aria-label="Business address and hours">
+    <div class="wrap">
+      <p><span class="label">Based in Taylor</span>14684 Mortenview Dr, Taylor, MI 48180</p>
+      <p><span class="label">Listed hours</span>Daily, 8 AM–7 PM</p>
+    </div>
+  </section>
+  <section class="services" aria-labelledby="services-title">
+    <div class="wrap services-grid">
+      <div class="intro">
+        <h2 id="services-title">What we repair</h2>
+      </div>
+      <ul class="services-list">
+        <li><svg viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2 13 11-9 11 9M6 12v10h14V12m-7 3s-3 3-3 5a3 3 0 0 0 6 0c0-2-3-5-3-5Z"/></svg><div><h3>Roof leaks &amp; flashing</h3><p>Residential leak repairs and flashing at walls and chimneys.</p></div></li>
+        <li><svg viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21h20L17 8H9Zm7 0 3-13m-7 6h14M16 8V3h5v12"/></svg><div><h3>Chimneys &amp; skylights</h3><p>Chimney repairs and rebuilds, plus skylight repairs.</p></div></li>
+        <li><svg viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2 6 20 8h3M4 9l15 6v6h4v-7M7 22v-8m-3 4h6m-5-3 4 6m0-6-4 6"/></svg><div><h3>Ice dams &amp; gutters</h3><p>Snow and ice dam removal and gutter cover installation.</p></div></li>
+      </ul>
+    </div>
+  </section>
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div><h2 id="contact-title">Talk through the leak.</h2><p>When you call, share where you first saw water and when it started.</p></div>
+      <div class="contact-actions">
+        <a class="call" href="tel:+17343748756">Call (734) 374-8756</a>
+        <a href="mailto:pilgrimsroofrepair@gmail.com">pilgrimsroofrepair@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><strong>Pilgrim’s Roof Repair</strong><p class="owner-note">Preview: we’ll confirm your hours and service list with you.</p></div>
+</footer>
+<div class="mobile-call"><a class="call" href="tel:+17343748756">Call Pilgrim’s · (734) 374-8756</a></div>
+</body>
+</html>
