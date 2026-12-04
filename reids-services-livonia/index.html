@@ -1,20 +1,276 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Reid's Services | Seasonal property maintenance, Livonia (sample)</title>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Reid’s Services offers snow removal, lawn service and landscaping in Livonia, Michigan.">
+<title>Reid’s Services | Livonia Seasonal Property Maintenance</title>
 <style>
-body{margin:0;background:#fff;color:#1c2630;font:17px/1.6 "Segoe UI",Roboto,sans-serif}
-.half{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.half div{padding:60px 26px;color:#fff}.summer{background:#3f7d32}.winter{background:#35689a}
-.half h2{font-size:2.2rem;margin:0 0 8px}
-.w{max-width:720px;margin:auto;padding:0 22px}
-h1{font-size:clamp(2rem,7vw,3.4rem);margin:34px 0 6px}
-a.b{display:inline-block;border-radius:6px;background:#1c2630;color:#fff;padding:13px 20px;text-decoration:none;font-weight:700;margin:6px 8px 0 0}
-footer{font-size:.78rem;color:#758090;padding:30px 0}
-</style></head><body>
-<div class="w"><h1>Reid's Services</h1><p>Seasonal property maintenance, Livonia. We care for your property so you have time for more important things.</p></div>
-<div class="half"><div class="summer"><h2>Warm months</h2><p>Lawn service<br>Landscaping</p></div><div class="winter"><h2>Cold months</h2><p>Snow removal</p></div></div>
-<main class="w"><p><a class="b" href="tel:+12488615739">Call (248) 861-5739</a><a class="b" href="mailto:reidsservices20@gmail.com">Email for an estimate</a></p>
-<h2>Hours</h2><p>Weekdays 8 to 6, Saturday 8 to 2, Sunday closed (to be confirmed).</p>
-<h2>Winter contracts</h2><p><small>Example text:</small> send your address and driveway size before the first snow.</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer></main>
-</body></html>
+:root {
+  color-scheme: light;
+  --navy: #172d3b;
+  --deep: #112531;
+  --linen: #faf5ea;
+  --ice: #dde9ec;
+  --clay: #a63721;
+  --peach: #f7bd98;
+  --muted: #4b5c62;
+  --rule: #c6c9be;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--deep);
+  color: var(--navy);
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #c57237; outline-offset: 5px; }
+.wrap { width: min(1120px, calc(100% - 96px)); margin-inline: auto; }
+.label { font-size: .875rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
+.serif { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.055em; line-height: .99; }
+.hero { background: var(--navy); color: var(--linen); }
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 23px;
+  border-bottom: 1px solid #536772;
+}
+.wordmark { display: inline-flex; align-items: baseline; gap: 8px; text-decoration: none; }
+.wordmark b { font: bold 2.25rem/.9 Georgia, serif; letter-spacing: -.075em; }
+.wordmark span { font-size: .875rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+.nav-phone { color: var(--peach); font-weight: 750; text-underline-offset: 5px; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0,.88fr) minmax(0,1.12fr);
+  align-items: center;
+  gap: 44px;
+  padding-block: 65px 72px;
+}
+.hero .label { color: var(--peach); }
+h1 { font-size: clamp(3.6rem, 6.4vw, 6.1rem); margin-block: 17px 22px; }
+h1 em { color: var(--peach); font-weight: inherit; }
+.lede { color: #e2ebed; max-width: 32ch; font-size: 1.125rem; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 12px 21px;
+  background: var(--clay);
+  color: white;
+  font-weight: 750;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.button:hover { background: #7d2919; }
+.hero .button { margin-top: 27px; background: var(--peach); color: var(--deep); }
+.hero .button:hover, .mobile-call:hover { background: #ffdbc3; }
+.button svg { width: 20px; height: 20px; flex: none; }
+.scenes { border: 1px solid #6d8088; padding: 9px; }
+.scene { display: block; width: 100%; height: auto; background: var(--ice); }
+.scenes figcaption { display: grid; grid-template-columns: 1fr 1fr; padding-top: 9px; }
+.scenes a { padding: 6px 9px; font-weight: 700; text-align: center; text-underline-offset: 5px; }
+.scenes a + a { border-left: 1px solid #6d8088; }
+.services { background: var(--linen); padding-block: 65px 69px; }
+.services .label { color: var(--clay); }
+.services h2, .contact h2 { font-size: clamp(2.8rem, 5vw, 4.8rem); margin-top: 10px; }
+.trades { margin-top: 30px; display: grid; grid-template-columns: .85fr 1.15fr; gap: 16px; }
+.trade { min-width: 0; padding: 30px; scroll-margin-top: 16px; }
+.winter { background: var(--ice); }
+.growing { background: #e7e8d4; }
+.trade h3 { margin-bottom: 14px; }
+.trade ul { list-style: none; padding: 0; margin: 0; }
+.trade li { border-top: 1px solid #aeb9b1; padding-block: 11px; font: 400 clamp(1.5rem, 2.4vw, 2rem)/1.1 Georgia, serif; letter-spacing: -.035em; }
+.contact { background: #efe7d8; padding-block: 55px 50px; }
+.contact-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 40px; align-items: center; }
+.contact h2 { font-size: clamp(2.8rem, 4.5vw, 4.2rem); }
+.contact p { margin-block: 17px 22px; max-width: 35ch; }
+.email { display: block; margin-top: 14px; overflow-wrap: anywhere; text-underline-offset: 4px; }
+.hours { padding: 24px 28px; background: var(--linen); border-top: 3px solid var(--clay); }
+.hours div { display: flex; justify-content: space-between; gap: 10px; padding-block: 9px; border-top: 1px solid var(--rule); }
+.hours dl { margin-top: 12px; }
+.hours dt { font-weight: 650; }
+.hours dd { text-align: right; }
+.owner-note { margin-top: 27px; padding-left: 12px; border-left: 2px solid var(--clay); color: var(--muted); font-size: .875rem; }
+footer { color: #e2ebed; padding-block: 24px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+footer a { text-underline-offset: 4px; }
+.mobile-call { display: none; }
+@media (max-width: 880px) {
+  .wrap { width: calc(100% - 48px); }
+  .hero-grid { gap: 24px; }
+  h1 { font-size: clamp(3.2rem, 8vw, 5rem); }
+  .contact-grid { gap: 24px; }
+}
+@media (max-width: 680px) {
+  .wrap { width: calc(100% - 36px); }
+  .masthead { padding-block: 21px; }
+  .nav-phone { display: none; }
+  .hero-grid { grid-template-columns: 1fr; padding-block: 34px 30px; gap: 28px; }
+  h1 { margin-block: 12px 17px; }
+  .hero .button { margin-top: 21px; width: 100%; }
+  .scenes { padding: 6px; }
+  .scenes figcaption { padding-top: 5px; }
+  .scenes a { font-size: .875rem; padding-inline: 2px; }
+  .services, .contact { padding-block: 38px; }
+  .trades, .contact-grid { grid-template-columns: 1fr; }
+  .trades { margin-top: 22px; gap: 10px; }
+  .trade { padding: 19px 21px 13px; }
+  .hours { padding: 17px 20px 12px; }
+  .contact .button { width: 100%; }
+  footer { padding-bottom: calc(85px + env(safe-area-inset-bottom)); }
+  .mobile-call {
+    display: flex;
+    position: fixed;
+    z-index: 2;
+    inset: auto 10px calc(10px + env(safe-area-inset-bottom)) 10px;
+    color: var(--deep);
+    background: var(--peach);
+    box-shadow: 0 3px 18px #11253155;
+  }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24">
+    <path d="M8 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-4l-5-2-2 2a13 13 0 0 1-6-6l2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<header class="hero">
+  <div class="wrap masthead">
+    <a class="wordmark" href="#top"><b>Reid’s</b> <span>Services</span></a>
+    <a class="nav-phone" href="tel:+12488615739">(248) 861-5739</a>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="label">Livonia, Michigan</p>
+      <h1 class="serif">From lawn<br>to <em>snow.</em></h1>
+      <p class="lede">Seasonal property maintenance for your Livonia home.</p>
+      <a class="button" href="tel:+12488615739"><svg aria-hidden="true"><use href="#phone"/></svg>Call (248) 861-5739</a>
+    </div>
+    <figure class="scenes">
+      <svg class="scene" viewBox="0 0 640 410" role="img" aria-labelledby="scene-title">
+        <title id="scene-title">Illustration of a Livonia brick ranch, with a snowy driveway on the left and a striped lawn on the right</title>
+        <defs>
+          <clipPath id="cold"><path d="M0 0h320v410H0z"/></clipPath>
+          <clipPath id="warm"><path d="M320 0h320v410H320z"/></clipPath>
+          <pattern id="brick" width="29" height="14" patternUnits="userSpaceOnUse">
+            <path d="M0 0h29M0 7h29M5 0v7m14 0v7" fill="none" stroke="#f4d1b7" opacity=".55"/>
+          </pattern>
+          <g id="ranch">
+            <path d="M89 193h465v112H89z" fill="var(--brick)"/>
+            <path d="M89 193h465v112H89z" fill="url(#brick)"/>
+            <path d="M442 147v-40h24v56" fill="var(--brick)"/>
+            <path d="M70 204l66-59h378l62 59z" fill="var(--roof)"/>
+            <path d="M70 204h506" stroke="#293e49" stroke-width="6"/>
+            <path d="M107 224h147v81H107z" fill="#eddec8" stroke="#334653" stroke-width="3"/>
+            <path d="M109 245h143m-143 15h143m-143 15h143m-143 15h143" stroke="#b8a79a" stroke-width="2"/>
+            <path d="M113 231h135v10H113z" fill="#536e7b"/>
+            <path d="M294 227h40v78h-40z" fill="#334653"/>
+            <path d="M301 234h26v26h-26z" fill="#f5c284"/>
+            <circle cx="325" cy="273" r="2" fill="#f5c284"/>
+            <path d="M368 223h144v53H368z" fill="#f2dfc7" stroke="#344958" stroke-width="4"/>
+            <path d="M374 229h132v40H374z" fill="var(--glass)"/>
+            <path d="M405 227v44m68-44v44" stroke="#f2dfc7" stroke-width="4"/>
+            <path d="M289 306h50l8 8h-65z" fill="#c3b9a8"/>
+          </g>
+        </defs>
+        <g clip-path="url(#cold)" style="--brick:#ad775f;--roof:#607985;--glass:#527482">
+          <path fill="#b3cbd6" d="M0 0h640v410H0z"/>
+          <circle cx="131" cy="81" r="35" fill="#e7eef0"/>
+          <path fill="#d9e6e9" d="M0 218q103-76 226-46l109 34v204H0z"/>
+          <g fill="none" stroke="#748c94" stroke-linecap="round">
+            <path d="M48 302l7-153m0 53L29 163m25 57 31-55m-30 10 12-44M41 181l-2-29m29 47 22-8" stroke-width="4"/>
+            <path d="M55 239L23 217m58-42 13-28m-39 22-10-31" stroke-width="2"/>
+          </g>
+          <path d="M0 302q140-39 335-6v114H0z" fill="#ecf4f4"/>
+          <use href="#ranch"/>
+          <path d="M77 197l58-54h379l54 53-17 2-47-45H140l-40 40zM441 106h27v5h-27z" fill="#f7fbf9"/>
+          <path d="M105 306h147l27 104H20z" fill="#8095a0"/>
+          <path d="M121 307L52 410m183-103 21 103" stroke="#b6c9ce" stroke-width="2"/>
+          <path d="M0 369q21-16 63-21l-38 62H0zm260-55q27 26 44 96h-28z" fill="#fff"/>
+          <g fill="#f5fafa">
+            <circle cx="37" cy="96" r="3"/><circle cx="101" cy="133" r="2"/><circle cx="237" cy="88" r="3"/>
+            <circle cx="204" cy="45" r="2"/><circle cx="276" cy="54" r="3"/><circle cx="290" cy="112" r="2"/>
+            <circle cx="66" cy="54" r="2"/><circle cx="13" cy="216" r="2"/><circle cx="283" cy="280" r="3"/>
+          </g>
+        </g>
+        <g clip-path="url(#warm)" style="--brick:#b36b50;--roof:#354c57;--glass:#769aa0">
+          <path fill="#eac7a1" d="M0 0h640v410H0z"/>
+          <circle cx="523" cy="81" r="44" fill="#fff0c9"/>
+          <path d="M390 106h57m-35-7h50m87 22h66" stroke="#f5dcc0" stroke-width="3" stroke-linecap="round"/>
+          <path d="M310 246q133-65 330-48v212H310z" fill="#7b8c62"/>
+          <path d="M595 274l-4-119h9l5 119z" fill="#745845"/>
+          <path d="M564 174c-20-7-16-34 0-42-2-23 23-35 39-20 20-10 40 9 32 27 18 15 8 42-15 44-15 13-46 11-56-9z" fill="#637950"/>
+          <path d="M576 139c8-20 35-18 46 0 12 3 15 20 4 29-14-8-31-9-50-2-10-7-8-20 0-27z" fill="#84935f"/>
+          <use href="#ranch"/>
+          <path d="M304 306h336v104H304z" fill="#698454"/>
+          <path d="M334 306h28l49 104h-45zm72 0h32l108 104h-52zm81 0h34l119 72v32h-8z" fill="#8f9d61"/>
+          <path d="M307 306h29l29 104h-29z" fill="#d6bd9d"/>
+          <path d="M349 301q67-13 175-6l38 24q-115-14-213 3z" fill="#6f4c3e"/>
+          <path d="M362 310c-12-10-8-28 5-29 6-19 29-16 35-4 16 1 19 18 11 30zm71-6c-7-9-4-24 9-28 8-16 29-17 37-2 15 0 22 15 14 31zm74 2c-5-14 7-28 21-24 14-9 30 10 22 25z" fill="#405f46"/>
+          <g fill="#efbc8c">
+            <circle cx="369" cy="290" r="3"/><circle cx="385" cy="282" r="4"/><circle cx="396" cy="295" r="3"/>
+            <circle cx="451" cy="284" r="4"/><circle cx="469" cy="279" r="3"/><circle cx="479" cy="293" r="3"/>
+          </g>
+        </g>
+        <path d="M320 0v410" stroke="#faf5ea" stroke-width="3"/>
+      </svg>
+      <figcaption><a href="#snow">Snow removal</a><a href="#lawn">Lawn &amp; landscaping</a></figcaption>
+    </figure>
+  </div>
+</header>
+<main>
+  <section class="services" aria-labelledby="services-heading">
+    <div class="wrap">
+      <h2 class="serif" id="services-heading">Services by season</h2>
+      <div class="trades">
+        <article class="trade winter" id="snow">
+          <h3 class="label">Cold months</h3>
+          <ul><li>Snow removal</li></ul>
+        </article>
+        <article class="trade growing" id="lawn">
+          <h3 class="label">Growing season</h3>
+          <ul><li>Lawn service</li><li>Landscaping</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="contact" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="hours">
+          <h3 class="label">Listed hours</h3>
+          <dl>
+            <div><dt>Monday–Friday</dt><dd>8 am–6 pm</dd></div>
+            <div><dt>Saturday</dt><dd>8 am–2 pm</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2 class="serif" id="contact-heading">Talk about your property.</h2>
+          <p>Have your address and the work you need handy when you call.</p>
+          <a class="button" href="tel:+12488615739"><svg aria-hidden="true"><use href="#phone"/></svg>Call (248) 861-5739</a>
+          <a class="email" href="mailto:reidsservices20@gmail.com">reidsservices20@gmail.com</a>
+        </div>
+      </div>
+      <aside class="owner-note"><strong>Owner preview.</strong> We’ll confirm your hours and service list with you.</aside>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span><strong>Reid’s Services</strong> · Livonia, MI</span>
+    <a href="https://nextdoor.com/pages/reids-services-seasonal-property-maintenance-livonia-mi/">Reid’s on Nextdoor</a>
+  </div>
+</footer>
+<a class="button mobile-call" href="tel:+12488615739"><svg aria-hidden="true"><use href="#phone"/></svg>Call (248) 861-5739</a>
+</body>
+</html>
