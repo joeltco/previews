@@ -1,20 +1,222 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Alpha and Omega House Painters | Wyandotte MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Alpha and Omega House Painters | Wyandotte, MI</title>
+<meta name="description" content="House painting and drywall repair in Wyandotte, Michigan. Call Alpha and Omega House Painters at (517) 945-6472.">
 <style>
-body{margin:0;background:#fffdf8;color:#262238;font:17px/1.6 Verdana,sans-serif;text-align:center}
-.stripe{height:46px;background:linear-gradient(90deg,#e4572e 0 25%,#f3a712 25% 50%,#4a9d8f 50% 75%,#3d348b 75%)}
-.w{max-width:680px;margin:auto;padding:0 22px}
-h1{font:700 clamp(2.3rem,8vw,3.8rem)/1.1 Georgia,serif;margin:44px 0 12px}
-a.b{display:inline-block;background:#3d348b;color:#fff;padding:13px 24px;margin:8px 4px;border-radius:6px;text-decoration:none;font-weight:700}
-.sw{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:34px 0}
-.sw div{width:190px;border:1px solid #ddd6c8;border-radius:10px;overflow:hidden;background:#fff}
-.sw i{display:block;height:80px}.sw p{margin:14px}
-footer{font-size:.78rem;color:#6d687c;padding:34px 0}
-</style></head><body><div class="stripe"></div><div class="w">
-<h1>Alpha and Omega<br>House Painters</h1><p>House painting and drywall repair in the Wyandotte area.</p>
-<a class="b" href="tel:+15179456472">Call (517) 945-6472</a><a class="b" href="sms:+15179456472">Text for an estimate</a>
-<div class="sw"><div><i style="background:#4a9d8f"></i><p>Interior painting (to be confirmed)</p></div><div><i style="background:#e4572e"></i><p>Exterior painting (to be confirmed)</p></div><div><i style="background:#f3a712"></i><p>Drywall repair</p></div></div>
-<h2>Before we visit</h2><p><small>Example text:</small> count the rooms and note any cracks or water marks.</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. Texting needs confirmation. No photos or reviews are copied.</footer></div>
-</body></html>
+:root{--ink:#281f39;--paper:#fff7ed;--plum:#442852;--accent:#94472f;--line:#dac8bc;--gold:#ffd278}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.055em;line-height:1.02}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.navigation{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}
+.wordmark{display:inline-flex;align-items:center;gap:13px;text-decoration:none}
+.monogram{font:italic 1.55rem Georgia,serif;letter-spacing:-.13em;padding:9px 12px 9px 8px;border:1px solid var(--plum)}
+.wordmark b{display:block;font:700 1.14rem/1.1 Georgia,serif}
+.wordmark small,.eyebrow,.label{font-size:.875rem;text-transform:uppercase;letter-spacing:.12em;font-weight:750}
+.wordmark small{display:block;margin-top:4px;font-size:.77rem}
+.nav-call{font-weight:750;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns: .86fr 1.14fr;gap:clamp(26px,5vw,70px);align-items:center;padding-block:58px}
+.eyebrow{color:var(--accent)}
+h1{font-size:clamp(3.65rem,6.4vw,6.15rem);margin:18px 0 20px}
+h1 em{display:block;color:var(--accent);font-weight:400}
+.intro p{font-size:1.12rem;max-width:34ch}
+.call{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:56px;padding:12px 20px;background:var(--plum);color:var(--paper);font-weight:760;text-decoration:none;border-radius:4px}
+.call:hover{background:#593865}
+.call svg{width:19px;height:19px;flex:none}
+.intro .call{margin-top:24px}
+figure{border:1px solid var(--line);border-radius:7px;overflow:hidden;box-shadow:0 12px 28px #44285214}
+.room{width:100%;height:auto;display:block;background:#e9c6ad}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 16px;background:#faeee3}
+figcaption .label{display:block;font-size:.76rem}
+.swatches{display:flex;gap:4px}
+.swatches button{width:46px;height:46px;padding:6px;display:grid;place-items:center;background:none;border:2px solid transparent;border-radius:50%;color:var(--plum);cursor:pointer}
+.swatches button::before{content:"";width:100%;height:100%;border-radius:50%;background:var(--sample);border:1px solid #281f3945}
+.swatches button[aria-pressed=true]{border-color:var(--plum)}
+.contact{background:var(--plum);color:var(--paper);padding-block:32px}
+.contact .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.contact h2{font-size:clamp(2.1rem,4vw,3.15rem);margin-bottom:8px}
+.contact .call,.mobile-call .call{background:var(--gold);color:var(--ink)}
+.contact .call:hover,.mobile-call .call:hover{background:#ffe1a1}
+.contact p{color:#f0dfea}
+.services{padding-block:56px 48px}
+.services h2{font-size:clamp(2.55rem,5vw,4.25rem);margin-bottom:24px}
+.trades{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.trade{overflow:hidden;border:1px solid var(--line);border-radius:7px;display:flex;flex-direction:column}
+.trade svg{display:block;width:100%;height:auto;margin-top:auto}
+.trade div{padding:24px 26px 19px}
+.trade h3{font-size:2.15rem;margin-bottom:8px}
+.trade p{max-width:44ch}
+.paint{background:#f6dfd0}
+.drywall{background:#eee3f1}
+.owner{margin-top:26px;padding:13px 16px;border-inline-start:3px solid var(--accent);background:#f7eee2;font-size:.9rem}
+footer{border-top:1px solid var(--line);padding-block:22px;background:#f9ede2;font-size:.92rem}
+.mobile-call{display:none}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 40px)}
+ .navigation{min-height:70px}
+ .nav-call{display:none}
+ .hero{grid-template-columns:1fr;padding-block:30px 32px;gap:24px}
+ h1{font-size:clamp(3.2rem,10.8vw,5rem);margin-block:12px 14px}
+ .intro .call{width:100%;margin-top:18px}
+ .contact .wrap{display:block}
+ .contact{padding-block:24px}
+ .contact .call{margin-top:16px;width:100%}
+ .services{padding-block:34px 28px}
+ .services h2{margin-bottom:16px}
+ .trades{grid-template-columns:1fr;gap:14px}
+ .trade div{padding:17px 18px 12px}
+ .trade h3{font-size:1.9rem}
+ .mobile-call{display:block;position:sticky;bottom:0;padding:8px 12px max(8px,env(safe-area-inset-bottom));background:var(--plum);z-index:2}
+ .mobile-call .call{width:100%}
+ html{scroll-padding-bottom:78px}
+}
+</style>
+</head>
+<body>
+<header class="wrap navigation">
+  <a class="wordmark" href="#" aria-label="Alpha and Omega House Painters home">
+    <span class="monogram" aria-hidden="true">AΩ</span>
+    <span><b>Alpha and Omega</b><small>House Painters</small></span>
+  </a>
+  <a class="nav-call" href="tel:+15179456472">(517) 945-6472</a>
+</header>
+<main>
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="intro">
+      <div class="eyebrow">Wyandotte, Michigan</div>
+      <h1 id="headline">See your home <em>in a new color.</em></h1>
+      <p>House painting and drywall repair from Alpha and Omega House Painters.</p>
+      <a class="call" href="tel:+15179456472">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m5 3 4 4-2 3q2 4 7 7l3-2 4 4-2 2C13 24 0 10 3 5Z"/></svg>
+        Call (517) 945-6472
+      </a>
+    </div>
+    <figure>
+      <svg class="room" viewBox="0 0 580 390" role="img" aria-label="Illustrated painted room with a bay window looking out over a Wyandotte riverfront scene">
+        <defs>
+          <pattern id="grain" width="13" height="11" patternUnits="userSpaceOnUse">
+            <path d="M1 2h1m6 5h1m3-5h1M4 10h1" stroke="#3e274d" opacity=".16"/>
+          </pattern>
+          <pattern id="rug" width="16" height="16" patternUnits="userSpaceOnUse">
+            <path d="M0 8 8 0l8 8-8 8Z" fill="none" stroke="#e6a777" stroke-width="1"/>
+          </pattern>
+          <clipPath id="glass"><path d="M74 94 124 68v149l-50 13Zm58-29h125v150H132Zm133 3 49 26v136l-49-13Z"/></clipPath>
+        </defs>
+        <path id="wall" fill="#b66d55" d="M0 0h580v290H0z"/>
+        <path fill="url(#grain)" d="M0 0h580v290H0z"/>
+        <path d="M0 30h580M0 39h580" stroke="#fff1d8" stroke-opacity=".45" stroke-width="2"/>
+        <path d="M0 276h580v15H0z" fill="#f6e4d0"/>
+        <path d="M0 291h580v99H0z" fill="#d1a486"/>
+        <path d="M143 291 15 390m212-99-65 99m152-99v99m86-99 66 99m20-99 94 72M0 323h580M0 358h580" stroke="#9d6654" stroke-opacity=".55"/>
+        <path d="M76 103 129 74h136l65 33v143l-67-15H130l-54 17Z" fill="#36253b" opacity=".22"/>
+        <path d="M65 90 123 57h140l61 33v154l-62-18H124l-59 18Z" fill="#fff0d9" stroke="#412b43" stroke-width="3"/>
+        <g clip-path="url(#glass)">
+          <path d="M69 58h250v180H69z" fill="#e9c8b8"/>
+          <circle cx="197" cy="113" r="27" fill="#fff0b4"/>
+          <path d="M63 159q48-15 95 0t159-10v87H63z" fill="#758487"/>
+          <path d="M62 169q72 6 133-2t126 5v64H62z" fill="#a9c4c7"/>
+          <path d="M83 189h60m18 12h79m-37-20h88m-146 32h32" stroke="#e2e2d1" stroke-width="2"/>
+          <path d="M61 229q52-28 117 2l143-2v16H61Z" fill="#645d70"/>
+          <path d="M78 224v-27l18-12 17 12v27m-32-26h29m132-33 13-6 21 1-4 5Z" fill="#59475c"/>
+          <path d="M194 63v158M71 138l54-17h138l55 17" fill="none" stroke="#fff0d9" stroke-width="5"/>
+        </g>
+        <path d="m60 242 63-17h142l63 17v9l-63-13H123l-63 13Z" fill="#ffedd7" stroke="#412b43" stroke-width="2"/>
+        <path d="m268 238 51 10 129 106-164-11Z" fill="#fff0bc" opacity=".28"/>
+        <path d="M201 342h250l60 48H131Z" fill="#78475d"/>
+        <path d="M201 342h250l60 48H131Z" fill="url(#rug)"/>
+        <g stroke="#412b43" stroke-width="3" stroke-linejoin="round">
+          <path d="M471 103h67v80h-67z" fill="#efd1a8"/>
+          <path d="M478 110h53v66h-53z" fill="#fff0d9"/>
+          <path d="M488 161q10-29 18-13t16-13v29h-34Z" fill="#a06a88" stroke="none"/>
+          <circle cx="501" cy="132" r="7" fill="#dd9c57" stroke="none"/>
+          <path d="m376 302-13 50m98-53 15 48" fill="none" stroke-width="6" stroke-linecap="round"/>
+          <path d="M373 275v-35q0-28 32-31h26q23 1 25 23l3 45" fill="#e6b56e"/>
+          <path d="M368 260q-13-5-13 11v24q0 15 15 15h89q15 0 15-15v-24q0-16-13-11l-12 21h-69Z" fill="#f2cb83"/>
+          <path d="M379 290h70" stroke="#b77e51"/>
+          <path d="M100 291h50l-6 42q-18 11-37 0Z" fill="#85415a"/>
+          <path d="M125 289q-22-35-28-65 23 4 28 65Zm0 0q-3-52 19-71 5 26-19 71Zm2-4q17-44 38-38-7 22-38 38Z" fill="#667667"/>
+        </g>
+        <path d="M0 0h580v390H0z" fill="url(#grain)" pointer-events="none" opacity=".55"/>
+      </svg>
+      <figcaption>
+        <div><span class="label">Try a wall color</span><strong id="shade" aria-live="polite">Brick Dust</strong></div>
+        <div class="swatches" role="group" aria-label="Wall colors">
+          <button type="button" aria-label="Brick Dust" aria-pressed="true" style="--sample:#b66d55" data-color="#b66d55"></button>
+          <button type="button" aria-label="River Blue" aria-pressed="false" style="--sample:#70919f" data-color="#70919f"></button>
+          <button type="button" aria-label="Soft Plum" aria-pressed="false" style="--sample:#a98aab" data-color="#a98aab"></button>
+        </div>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="contact" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-heading">Let’s talk about your walls.</h2>
+        <p>1024 22nd Street, Wyandotte, MI 48192</p>
+      </div>
+      <a class="call" href="tel:+15179456472">Call (517) 945-6472</a>
+    </div>
+  </section>
+  <section class="wrap services" aria-labelledby="services-heading">
+    <h2 id="services-heading">Painting &amp; drywall</h2>
+    <div class="trades">
+      <article class="trade paint">
+        <div><h3>House painting</h3><p>Repainting a room? Tell us which surfaces you want painted and any colors you’re considering.</p></div>
+        <svg viewBox="0 0 520 160" aria-hidden="true">
+          <defs><pattern id="roller-fleck" width="9" height="7" patternUnits="userSpaceOnUse"><path d="M1 2h2m3 3h1" stroke="#f6ddca" opacity=".45"/></pattern></defs>
+          <path d="M0 58h305q18 0 18 19v63q0 20-18 20H0Z" fill="#b66d55"/>
+          <path d="M0 58h305q18 0 18 19v63q0 20-18 20H0Z" fill="url(#roller-fleck)"/>
+          <g transform="translate(236 43) rotate(-12 80 48)" stroke="#442852" stroke-width="4">
+            <path d="M128 35h25v24L93 81v72" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="10" y="15" width="120" height="40" rx="9" fill="#e8ae7d"/>
+            <rect x="10" y="15" width="120" height="40" rx="9" fill="url(#roller-fleck)" stroke="none"/>
+            <rect x="83" y="108" width="20" height="65" rx="8" fill="#442852"/>
+          </g>
+        </svg>
+      </article>
+      <article class="trade drywall">
+        <div><h3>Drywall repair</h3><p>For a crack, hole or damaged patch, start with where it is and roughly how large it is.</p></div>
+        <svg viewBox="0 0 520 160" aria-hidden="true">
+          <defs><pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0h8M0 0v8" fill="none" stroke="#856785" stroke-width="1.3"/></pattern></defs>
+          <path d="M0 95h520v65H0z" fill="#d9bfd9"/>
+          <path d="M0 95h520m-520 10h520" stroke="#b99cbd" stroke-width="2"/>
+          <path d="m93 136 36-71 110 7-28 75Z" fill="#fbefe6"/>
+          <path d="m112 128 29-54 78 8-24 55Z" fill="url(#mesh)"/>
+          <g transform="translate(268 47) rotate(-15 78 52)" stroke="#442852" stroke-width="3" stroke-linejoin="round">
+            <path d="M20 2h138l-19 58-45 14H82L39 60Z" fill="#a7a4b7"/>
+            <path d="M20 2h138l-4 12H24Z" fill="#e8e2eb"/>
+            <rect x="76" y="69" width="24" height="76" rx="10" fill="#684770"/>
+            <path d="M83 89h10" stroke="#eed7ee" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </article>
+    </div>
+    <aside class="owner"><strong>Preview</strong> · We’ll confirm your hours and service list with you.</aside>
+  </section>
+</main>
+<footer><div class="wrap">Alpha and Omega House Painters · Wyandotte, Michigan</div></footer>
+<div class="mobile-call"><a class="call" href="tel:+15179456472">Call (517) 945-6472</a></div>
+<script>
+  const swatches = document.querySelectorAll('.swatches button');
+  const wall = document.getElementById('wall');
+  const shade = document.getElementById('shade');
+
+  for (const button of swatches) {
+    button.addEventListener('click', () => {
+      wall.setAttribute('fill', button.dataset.color);
+      shade.textContent = button.getAttribute('aria-label');
+      for (const swatch of swatches) {
+        swatch.setAttribute('aria-pressed', String(swatch === button));
+      }
+    });
+  }
+</script>
+</body>
+</html>
