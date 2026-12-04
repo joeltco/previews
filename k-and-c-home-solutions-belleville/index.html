@@ -1,18 +1,173 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>K &amp; C Home Solutions | Belleville MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="K & C Home Solutions in Belleville, Michigan. Call (734) 353-6854 to discuss a home repair.">
+<title>K &amp; C Home Solutions | Belleville, Michigan</title>
 <style>
-body{margin:0;background:#0b3d91;color:#fff;font:17px/1.55 Arial,sans-serif;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:28px 28px}
-.w{max-width:860px;margin:auto;padding:34px 20px}
-h1{font-weight:300;font-size:clamp(2.6rem,10vw,5rem);margin:0;border-bottom:2px solid #fff}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:30px 0}
-.g div{border:2px dashed #cfe0ff;padding:30px 12px;text-align:center;font-weight:700}
-a.b{display:inline-block;background:#fff;color:#0b3d91;padding:14px 22px;text-decoration:none;font-weight:700;margin:4px 6px 4px 0}
-footer{font-size:.78rem;color:#cfe0ff;margin-top:36px}
-</style></head><body><main class="w">
-<h1>K &amp; C Home Solutions</h1><p>Home repair and improvement in Belleville, Michigan.</p>
-<a class="b" href="tel:+17343536854">Call (734) 353-6854</a><a class="b" href="mailto:kchomesolutions101@gmail.com">Email your project</a>
-<div class="g"><div>Carpentry</div><div>Electrical</div><div>Painting</div><div>Plumbing fixtures</div><div>Appliance repair</div><div>Handyman jobs</div></div>
-<h2>Start a project</h2><p>Tell us the room, the problem and a good time to talk. Licensing, hours and service area to be confirmed.</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. No photos or reviews are copied.</footer>
-</main></body></html>
+:root {
+  --ink:#182d3b; --paper:#f8f3e8; --blue:#174e67; --light:#a4cdd1;
+  --rust:#a73e27; --rule:#c9c8bc; --muted:#465b64;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 system-ui,sans-serif }
+h1,h2,p { margin:0 }
+a { color:inherit }
+a:focus-visible { outline:3px solid #cf7540; outline-offset:5px }
+.wrap { width:min(1120px,calc(100% - 64px)); margin-inline:auto }
+.nav { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:92px }
+.wordmark { display:inline-flex; align-items:center; gap:12px; text-decoration:none }
+.wordmark strong { font:700 2rem/1 Georgia,serif; letter-spacing:-.09em }
+.wordmark span { padding-left:12px; border-left:1px solid var(--rule); font-size:.875rem; line-height:1.1; font-weight:750 }
+.navlinks { display:flex; align-items:center; gap:30px; font-weight:700 }
+.navlinks a { text-underline-offset:4px }
+header { border-bottom:1px solid var(--rule) }
+.hero { display:grid; grid-template-columns:.88fr 1.12fr; gap:44px; align-items:center; padding-block:52px }
+.kicker { display:flex; align-items:center; gap:10px; color:var(--rust); text-transform:uppercase; letter-spacing:.14em; font-size:.875rem; font-weight:800 }
+.kicker::before { content:""; width:22px; height:2px; background:currentColor }
+h1,h2 { font-family:Georgia,serif; font-weight:500; letter-spacing:-.055em; line-height:1 }
+h1 { font-size:clamp(3.4rem,6.1vw,5.5rem); margin:17px 0 22px }
+h1 em { color:var(--blue); font-weight:inherit }
+.lede { max-width:33ch; font-size:1.12rem; color:var(--muted) }
+.button { display:inline-flex; justify-content:center; align-items:center; gap:10px; min-height:56px; padding:12px 20px; background:var(--rust); color:white; text-decoration:none; font-weight:750; border-radius:5px }
+.button:hover { background:#843120 }
+.hero .button { margin-top:24px }
+.icon { width:20px; height:20px; flex:none }
+.elevation { margin:0; border:1px solid var(--blue); padding:7px; background:#e6e8de }
+.elevation svg { display:block; width:100%; height:auto }
+.contact { background:var(--ink); color:var(--paper) }
+.contact .wrap { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px 30px; padding-block:29px }
+.contact h2 { font-size:clamp(1.8rem,3vw,2.65rem) }
+.contact a { font-weight:700; text-decoration-color:var(--light); text-underline-offset:5px; overflow-wrap:anywhere }
+.services { display:grid; grid-template-columns:.7fr 1.3fr; gap:48px; padding-block:72px }
+.services h2 { font-size:clamp(2.8rem,5vw,4.25rem) }
+.services ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:1fr 1fr; column-gap:24px }
+.services li { border-top:1px solid var(--rule); padding:19px 0; display:flex; align-items:center; gap:12px; font-weight:700 }
+.services li::before { content:""; width:7px; height:7px; border:1px solid var(--rust); transform:rotate(45deg); flex:none }
+.owner { border-left:3px solid var(--rust); padding:12px 16px; background:#efe8da; color:var(--muted); font-size:.875rem; margin-bottom:42px }
+.owner strong { color:var(--ink) }
+footer { border-top:1px solid var(--rule); padding-block:23px; font-size:.875rem; color:var(--muted) }
+footer .wrap { display:flex; justify-content:space-between; gap:8px 22px; flex-wrap:wrap }
+.mobile-call { display:none }
+@media(max-width:760px) {
+  .wrap { width:calc(100% - 40px) }
+  .nav { min-height:70px }
+  .navlinks { gap:0 }
+  .desktop-call { display:none }
+  .hero { grid-template-columns:1fr; gap:28px; padding-block:33px 28px }
+  h1 { margin:13px 0 16px }
+  .hero .button { display:flex; margin-top:20px }
+  .contact .wrap { display:grid; gap:10px; padding-block:24px }
+  .services { grid-template-columns:1fr; gap:20px; padding-block:40px 32px }
+  .services ul { column-gap:12px }
+  .services li { padding-block:13px }
+  .owner { margin-bottom:28px }
+  footer { padding-bottom:calc(90px + env(safe-area-inset-bottom)) }
+  .mobile-call { display:flex; position:fixed; z-index:2; bottom:calc(10px + env(safe-area-inset-bottom)); left:12px; right:12px; box-shadow:0 5px 22px #182d3b55 }
+}
+@media(max-width:350px) {
+  .wrap { width:calc(100% - 32px) }
+  h1 { font-size:2.95rem }
+  .services ul { grid-template-columns:1fr }
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24">
+    <path d="M4 3h4l2 5-3 2c2 4 3 5 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<header>
+  <div class="nav wrap">
+    <a class="wordmark" href="#top" aria-label="K &amp; C Home Solutions"><strong>K&amp;C</strong><span>Home<br>Solutions</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a class="desktop-call" href="tel:+17343536854">(734) 353-6854</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="headline">
+    <div>
+      <p class="kicker">Belleville, Michigan</p>
+      <h1 id="headline">Home repair<br><em>starts here.</em></h1>
+      <p class="lede">From carpentry to appliance repair, talk with K &amp; C Home Solutions about what needs fixing.</p>
+      <a class="button" href="tel:+17343536854"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg> Call (734) 353-6854</a>
+    </div>
+    <figure class="elevation">
+      <svg viewBox="0 0 600 450" role="img" aria-labelledby="drawing-title">
+        <title id="drawing-title">Illustrated house elevation with a Belleville Lake backdrop</title>
+        <defs>
+          <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" fill="none" stroke="#a4cdd1" stroke-opacity=".18"/></pattern>
+          <pattern id="siding" width="12" height="10" patternUnits="userSpaceOnUse"><path d="M0 9.5h12" stroke="#8da8a9" stroke-width="1"/></pattern>
+          <pattern id="roof" width="13" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5h13M5 0v7.5" fill="none" stroke="#38667a"/></pattern>
+        </defs>
+        <path fill="#174e67" d="M0 0h600v450H0z"/>
+        <path fill="url(#grid)" d="M0 0h600v450H0z"/>
+        <circle cx="468" cy="99" r="38" fill="#e5ae76"/>
+        <path d="M0 244q53-41 103-27t82-13q49-22 115 13t132-7q79-37 168 17v105H0Z" fill="#316b7e"/>
+        <path d="M0 266h600v71H0z" fill="#508496"/>
+        <path d="M0 279h81m-51 13h68m381-12h121m-70 15h48m-62 12h70M0 313h92" fill="none" stroke="#a4cdd1" stroke-width="2"/>
+        <g fill="none" stroke="#a4cdd1" stroke-width="1.2" opacity=".85">
+          <path d="M119 101v45m365-45v90m-365-79h365m-365-5 8 10m357-10-8 10M86 166h38m-38 170h60m-50-170v170m-5-164 10-10m-10 179 10-10"/>
+          <path d="M130 376v23m350-23v23m-350-11h350m-355 5 10-10m340 10 10-10"/>
+        </g>
+        <path d="M0 338h600v112H0z" fill="#133d51"/>
+        <path d="M0 338h600" stroke="#a4cdd1" stroke-width="2"/>
+        <g stroke="#182d3b" stroke-width="3" stroke-linejoin="round">
+          <path d="M132 214h346v124H132Z" fill="#f2e5cd"/>
+          <path d="M132 214h346v124H132Z" fill="url(#siding)"/>
+          <path d="M403 155v-30h23v52" fill="#ad583b"/>
+          <path d="M115 222l54-63h235l95 63Z" fill="#20394a"/>
+          <path d="M115 222l54-63h235l95 63Z" fill="url(#roof)"/>
+          <path d="M147 236l83-91 84 91v102H147Z" fill="#f2e5cd"/>
+          <path d="M147 236l83-91 84 91v102H147Z" fill="url(#siding)"/>
+          <path d="M137 239l93-101 94 101" fill="none" stroke="#e5ae76" stroke-width="8"/>
+          <path d="M137 239l93-101 94 101" fill="none" stroke-width="2"/>
+          <circle cx="230" cy="202" r="14" fill="#508496"/>
+          <path d="M178 249h42v55h-42zm61 0h42v55h-42zm140 0h59v55h-59z" fill="#a4cdd1"/>
+          <path d="M199 250v54m61-54v54m149-54v54m-230-28h41m19 0h42m98 0h59" fill="none"/>
+          <path d="M326 266h37v72h-37Z" fill="#ad583b"/>
+          <path d="M333 274h23v24h-23Z" fill="#a4cdd1"/>
+          <circle cx="353" cy="310" r="2" fill="#f8f3e8" stroke="none"/>
+          <path d="M317 337h55v7h-55zm-6 7h67v7h-67z" fill="#c7bb9f"/>
+        </g>
+        <g stroke="#a4cdd1" opacity=".8" fill="none">
+          <path d="M29 405h542M29 415h542M42 398v23m516-23v23"/>
+          <path d="M47 332l8-19 6 19m7 0 7-13 6 13m445 1 8-15 6 15m-20 0-7-11-6 11"/>
+        </g>
+        <text x="30" y="43" fill="#d1e5e4" font-family="system-ui,sans-serif" font-size="15" letter-spacing="3">BELLEVILLE LAKE</text>
+      </svg>
+    </figure>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <h2 id="contact-heading">Email us about a repair</h2>
+      <a href="mailto:kchomesolutions101@gmail.com">kchomesolutions101@gmail.com</a>
+    </div>
+  </section>
+
+  <section class="services wrap" id="services" aria-labelledby="services-heading">
+    <h2 id="services-heading">Repair services</h2>
+    <ul>
+      <li>Carpentry</li>
+      <li>House painting</li>
+      <li>Appliance repair</li>
+      <li>Plumbing fixtures</li>
+      <li>Electrical work</li>
+      <li>Handyman work</li>
+    </ul>
+  </section>
+
+  <aside class="owner wrap"><strong>Preview.</strong> We’ll confirm your hours and service list with you.</aside>
+</main>
+<footer>
+  <div class="wrap"><strong>K &amp; C Home Solutions</strong><span>Belleville, Michigan</span></div>
+</footer>
+<a class="button mobile-call" href="tel:+17343536854"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg> Call (734) 353-6854</a>
+</body>
+</html>
