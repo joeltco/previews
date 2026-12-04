@@ -1,21 +1,251 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>ExteriorGrae LLC | Wyandotte MI (sample)</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="ExteriorGrae LLC specializes in home exterior work in Wyandotte, Michigan. Call (734) 796-5476 to discuss your project.">
+<title>ExteriorGrae LLC | Home Exteriors in Wyandotte</title>
 <style>
-body{margin:0;background:#e9e6df;color:#22251f;font:17px/1.6 "Trebuchet MS",sans-serif}
-.s{display:grid;grid-template-columns:minmax(0,300px) 1fr;min-height:100vh}
-aside{background:#2f3b2c;color:#f1efe6;padding:40px 28px}
-h1{font-size:2.5rem;line-height:1.05;margin:0 0 18px;overflow-wrap:anywhere}
-main{padding:40px 30px;max-width:620px}
-h2{border-left:8px solid #b5622d;padding-left:12px;margin-top:36px}
-a.b{display:block;text-align:center;background:#b5622d;color:#fff;padding:13px;margin-top:10px;border-radius:30px;text-decoration:none;font-weight:700}
-footer{font-size:.8rem;color:#6b6b62;margin-top:40px}
-@media(max-width:700px){.s{display:block}}
-</style></head><body><div class="s">
-<aside><h1>Exterior<wbr>Grae</h1><p>Home exteriors in Wyandotte.</p><a class="b" href="tel:+17347965476">Call (734) 796-5476</a><a class="b" href="sms:+17347965476">Text</a></aside>
-<main><h2>The outside of your home</h2><p>"Specialize in everything exterior homes", as your listing puts it. The exact services to show are to be confirmed.</p>
-<h2>Since 2019</h2><p>Listed as started in 2019, after 16 years of experience on the job (to be confirmed).</p>
-<h2>Asking for an estimate</h2><p><small>Example text:</small> send your street, a photo of the area and when you would like the work done.</p>
-<h2>Area</h2><p>Wyandotte. Wider service area to be confirmed.</p>
-<footer>Private sample website draft. Details come from a public listing and need confirmation. Texting needs confirmation. No photos or reviews are copied.</footer></main>
-</div></body></html>
+:root {
+  --ink:#302630;
+  --wine:#432d3d;
+  --copper:#f5ba8f;
+  --brick:#8b392e;
+  --paper:#fbf1e4;
+  --sand:#efdeca;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.6 system-ui,sans-serif }
+h1,h2,h3,p,figure { margin:0 }
+a { color:inherit; text-underline-offset:.23em }
+a:focus-visible { outline:3px solid currentColor; outline-offset:4px }
+.wrap { width:min(1160px,calc(100% - 80px)); margin-inline:auto }
+header { background:var(--wine); color:var(--paper) }
+.nav { min-height:84px; display:flex; justify-content:space-between; align-items:center; gap:20px; border-bottom:1px solid #ffffff38 }
+.wordmark { font:700 1.9rem/1 Georgia,serif; letter-spacing:-.065em }
+.wordmark span { color:var(--copper) }
+.wordmark small { font:650 .7rem/1 system-ui,sans-serif; letter-spacing:.12em; margin-left:.45em }
+.nav a { font-weight:650; white-space:nowrap }
+.hero { display:grid; grid-template-columns:.79fr 1.21fr; gap:36px; align-items:center; padding-block:66px 43px }
+.eyebrow { font-size:.875rem; font-weight:750; text-transform:uppercase; letter-spacing:.13em }
+.hero .eyebrow { color:var(--copper) }
+h1,h2 { font-family:Georgia,serif; font-weight:400; letter-spacing:-.062em; line-height:1 }
+h1 { font-size:clamp(3.55rem,6.25vw,6rem); margin:17px 0 21px }
+h1 em { display:block; color:var(--copper); font-weight:400 }
+.lede { max-width:32ch; color:#f2e3e7; font-size:1.125rem }
+.button { display:inline-flex; justify-content:center; align-items:center; min-height:56px; padding:10px 22px; background:var(--copper); color:var(--ink); font-weight:800; text-decoration:none; border-radius:3px }
+.button:hover { background:#ffdabd }
+.hero .button { margin-top:24px }
+.scene svg { display:block; width:100%; height:auto; border:1px solid #ffffff45 }
+figcaption { margin-top:9px; color:#eed6d6; font-size:.8125rem }
+.ribbon { background:var(--copper); border-block:1px solid #974f41; padding-block:15px }
+.ribbon .wrap { display:flex; justify-content:space-between; align-items:center; gap:12px }
+.ribbon a { font-weight:750 }
+.project { padding-block:83px 88px }
+h2 { font-size:clamp(2.65rem,5.4vw,5rem) }
+.project .eyebrow,.contact .eyebrow { color:var(--brick); margin-bottom:15px }
+.project-grid { display:grid; grid-template-columns:.84fr 1.16fr; gap:clamp(30px,7vw,108px); align-items:start }
+.project-intro p:last-child,.contact-intro { margin-top:17px; max-width:38ch }
+.brief { background:var(--sand); border-top:4px solid var(--brick); padding:26px 30px }
+.brief h3 { font:400 1.8rem/1.1 Georgia,serif; letter-spacing:-.025em; margin-bottom:12px }
+.brief dl { margin:0 }
+.brief dl div { display:grid; grid-template-columns:7rem 1fr; gap:12px; border-top:1px solid #aa817556; padding-block:13px }
+.brief dt { font-weight:800 }
+.brief dd { margin:0 }
+.contact { background:#ead2c5; padding-block:65px 58px; border-block:1px solid #c39b8a }
+.contact-grid { display:grid; grid-template-columns:1fr .72fr; gap:40px; align-items:center }
+.contact-links { padding:22px 0 22px 30px; border-left:1px solid #9f6b60 }
+.contact-links a { display:block; width:fit-content; overflow-wrap:anywhere }
+.contact-links .phone { font:400 clamp(1.75rem,3.4vw,3.15rem)/1.15 Georgia,serif; letter-spacing:-.045em }
+.contact-links .email { margin-top:12px; font-weight:700 }
+.closing { padding-block:26px 47px }
+.note { font-size:.875rem; background:var(--sand); padding:12px 16px; border-left:3px solid var(--brick) }
+.footer-line { border-bottom:1px solid #c39b8a; padding-bottom:16px; display:flex; justify-content:space-between; gap:8px 20px; flex-wrap:wrap; padding-top:22px; font-size:.875rem }
+.mobile { display:none }
+@media(max-width:850px) {
+  .wrap { width:calc(100% - 44px) }
+  .hero { grid-template-columns:1fr; gap:30px; padding-block:36px 24px }
+  .project { padding-block:52px }
+}
+@media(max-width:600px) {
+  .nav { min-height:64px }
+  .nav a { display:none }
+  h1 { font-size:clamp(3rem,11.7vw,4.3rem) }
+  .hero .button { width:100% }
+  .ribbon .eyebrow { font-size:.76rem; letter-spacing:.08em }
+  .ribbon a { font-size:.875rem }
+  .project-grid,.contact-grid { grid-template-columns:1fr; gap:23px }
+  .brief { padding:19px 18px 8px }
+  .brief dl div { grid-template-columns:5.2rem 1fr }
+  .contact { padding-block:38px }
+  .contact-links { padding:16px 0 0; border-left:0; border-top:1px solid #9f6b60 }
+  .closing { padding-bottom:calc(93px + env(safe-area-inset-bottom)) }
+  .mobile { display:flex; position:fixed; z-index:2; left:12px; right:12px; bottom:max(12px,env(safe-area-inset-bottom)); border:1px solid #884f40; box-shadow:0 4px 16px #3026304a }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="wordmark">Exterior<span>Grae</span><small>LLC</small></div>
+    <a href="tel:+17347965476">(734) 796-5476</a>
+  </div>
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">Home exteriors · Wyandotte, MI</p>
+      <h1>Start with <em>the outside.</em></h1>
+      <p class="lede">Have an exterior project in mind? Tell ExteriorGrae what you want to change about your home.</p>
+      <a class="button" href="tel:+17347965476">Call (734) 796-5476</a>
+    </div>
+    <figure class="scene">
+      <svg viewBox="0 0 720 586" role="img" aria-labelledby="house-title">
+        <title id="house-title">Architectural illustration of a Wyandotte corner house with a side gable, bay window and deep porch</title>
+        <defs>
+          <linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#c77e75"/><stop offset="1" stop-color="#f4cc9e"/></linearGradient>
+          <linearGradient id="glass" x2="100%" y2="100%"><stop stop-color="#38374a"/><stop offset=".55" stop-color="#6e6378"/><stop offset="1" stop-color="#bd938a"/></linearGradient>
+          <pattern id="clapboard" width="22" height="9" patternUnits="userSpaceOnUse">
+            <path d="M0 8.5h22" stroke="#5c3446" opacity=".48"/><path d="M0 1h22" stroke="#fff1cb" opacity=".45"/>
+          </pattern>
+          <pattern id="roof" width="32" height="14" patternUnits="userSpaceOnUse">
+            <path d="M0 7h32M0 14h32M9 0v7m13 0v7M3 7v7m14-7v7m12-7v7" stroke="#e1ae9b" opacity=".34"/>
+          </pattern>
+          <pattern id="brick" width="26" height="12" patternUnits="userSpaceOnUse">
+            <path d="M0 6h26M0 12h26M9 0v6m13 0v6M3 6v6m12-6v6" stroke="#ffe5b8" opacity=".45"/>
+          </pattern>
+          <pattern id="grain" width="47" height="39" patternUnits="userSpaceOnUse">
+            <path d="M3 7h3m7 5h2m20 13h3M8 24h3m13 11h3m13-29h3m-19 3h1m11 28h1" stroke="#ffe3ba" opacity=".55"/>
+            <path d="M10 5h1m9 11h2m-6 14h2m9-8h2m15-4h2M3 33h1" stroke="#522e42" opacity=".45"/>
+          </pattern>
+          <g id="sash">
+            <rect x="-4" y="-4" width="47" height="69" fill="#7f504d"/>
+            <rect width="39" height="60" fill="#f7dbb2"/>
+            <rect x="4" y="4" width="31" height="51" fill="url(#glass)"/>
+            <path d="m6 37 12-31h9L9 53H6Z" fill="#f7c8a6" opacity=".32"/>
+            <path d="M19.5 4v51M4 29.5h31" stroke="#f7dbb2" stroke-width="2"/>
+            <path d="M-6 61h51" stroke="#fff0ca" stroke-width="4"/>
+          </g>
+          <g id="post">
+            <path d="M-9 0H9v7H-9zM-6 7H6v109H-6zM-9 116H9v6H-9z" fill="#ffe2b9"/>
+            <path d="M3 7h3v109H3z" fill="#c08576"/>
+            <path d="M-6 18q19 0 25-16H9Q5 10-6 10z" fill="#ebbc9e"/>
+          </g>
+          <pattern id="rail" width="11" height="35" patternUnits="userSpaceOnUse"><path d="M5 0v35" stroke="#f3d1ac" stroke-width="3"/></pattern>
+        </defs>
+        <rect width="720" height="586" fill="url(#sky)"/>
+        <circle cx="570" cy="116" r="75" fill="#ffdbad"/>
+        <path d="M0 150h190m60-34h172m138 56h160M10 185h94m454 33h129" stroke="#ffe5b9" opacity=".65"/>
+        <path d="M0 333q115-19 210-2t226-8 284-7v104H0z" fill="#a56f72"/>
+        <path d="M0 350h720v45H0z" fill="#9b7c8c"/>
+        <path d="M22 362h128m-90 14h80m443-16h121m-152 23h147" stroke="#ebbaac" opacity=".7"/>
+        <path d="M0 405q99-29 250 3t470-21v199H0z" fill="#867786"/>
+        <path d="M0 477q190-11 348 32t372-27v104H0z" fill="#655669"/>
+        <path d="m0 507 216 9 272 29 232-39v80H0z" fill="#d1a794"/>
+        <path d="m0 531 214 7 276 26 230-36v58H0z" fill="#64505f"/>
+        <path d="m89 478 304-29 244 32-103 36-390-14z" fill="#544456" opacity=".62"/>
+        <g stroke="#74505d" stroke-width="2" stroke-linejoin="round">
+          <path d="M459 159h33v126h-33z" fill="#ad655d"/>
+          <path d="M459 159h33v126h-33z" fill="url(#brick)"/>
+          <path d="M453 156h45v10h-45z" fill="#e3b293"/>
+          <path d="m203 235 116-110 112 21 120 113-202 35z" fill="#4c3b50"/>
+          <path d="m203 235 116-110 112 21 120 113-202 35z" fill="url(#roof)"/>
+          <path d="M151 252 287 143l133 108v218l-269 21z" fill="#d39780"/>
+          <path d="M151 252 287 143l133 108v218l-269 21z" fill="url(#clapboard)"/>
+          <path d="m420 251 117 13v173l-117 32z" fill="#a96565"/>
+          <path d="m420 251 117 13v173l-117 32z" fill="url(#clapboard)"/>
+          <path d="m133 260 154-128 149 120-9 10-140-110-146 121z" fill="#fbe0b5"/>
+          <path d="m153 260 134-111 133 106M165 257l244-5M427 262l116 13" fill="none" stroke="#8d555e"/>
+          <path d="M169 261h238v86H169z" fill="#e1ac8d"/>
+          <path d="M169 261h238v86H169z" fill="url(#clapboard)"/>
+          <path d="M149 454h272v36H149z" fill="#8c5963"/>
+          <path d="M149 454h272v36H149z" fill="url(#brick)"/>
+          <path d="m420 452 117-30v18l-117 50z" fill="#754d5e"/>
+          <path d="m420 452 117-30v18l-117 50z" fill="url(#brick)"/>
+        </g>
+        <circle cx="286" cy="209" r="16" fill="#f4d5ac"/>
+        <circle cx="286" cy="209" r="11" fill="#795461"/>
+        <path d="M278 207h16m-15 5h14" stroke="#efc5a3"/>
+        <use href="#sash" x="211" y="269"/><use href="#sash" x="322" y="269"/>
+        <use href="#sash" transform="translate(467 295) skewY(-6) scale(.85)"/>
+        <use href="#sash" transform="translate(471 367) skewY(-10) scale(.85)"/>
+        <path d="M165 344h244v117H165z" fill="#9c5e61"/>
+        <path d="M165 344h244v117H165z" fill="url(#clapboard)"/>
+        <path d="m175 372 14-11h66l14 11v63l-14 10h-66l-14-10z" fill="#f4c7a5" stroke="#744858" stroke-width="2"/>
+        <use href="#sash" transform="translate(195 369) scale(.78 1)"/>
+        <use href="#sash" transform="translate(227 369) scale(.58 1)"/>
+        <path d="M302 359h54v107h-54z" fill="#ffdab0"/>
+        <path d="M307 364h44v102h-44z" fill="#623848"/>
+        <path d="M313 371h32v39h-32z" fill="url(#glass)"/>
+        <path d="M329 371v39m-16-22h32m-31 43h30v23h-30z" fill="none" stroke="#c38d82" stroke-width="2"/>
+        <circle cx="342" cy="422" r="2.1" fill="#ffce89"/>
+        <path d="m119 349 40-34h249l32 34z" fill="#4d3b50"/>
+        <path d="m119 349 40-34h249l32 34z" fill="url(#roof)"/>
+        <path d="M119 349h321v9H119zM132 465h297v8H132z" fill="#ffdcb4"/>
+        <path d="M146 426h145v36H146zm221 0h49v36h-49z" fill="url(#rail)"/>
+        <path d="M146 426h145m-145 35h145m76-35h49m-49 35h49" stroke="#ffdcb4" stroke-width="4"/>
+        <use href="#post" x="146" y="351"/><use href="#post" x="291" y="351"/><use href="#post" x="367" y="351"/><use href="#post" x="416" y="351"/>
+        <path d="M292 473h75v8h-75zm-7 8h89v8h-89zm-8 8h105v8H277z" fill="#e5b59f" stroke="#885c67"/>
+        <path d="M277 497h105l43 32-133-11z" fill="#dbb29d"/>
+        <path d="M81 487q12-30 28-27 12-21 31 3 14-5 24 22-41 12-83 2zm367-20q7-26 24-20 17-26 38-8 15-15 35 12-40 25-97 16z" fill="#655367"/>
+        <g fill="none" stroke="#634759" stroke-linecap="round">
+          <path d="M66 468q11-100-4-227m4 98-42-42m43 12 37-45m-34 108 48-41" stroke-width="6"/>
+          <path d="M632 464q-1-104 13-240m-9 98 52-63m-50 88-47-43m51-31-25-44" stroke-width="5"/>
+        </g>
+        <path d="M24 293q-39-39 8-57-9-37 33-43 16-22 45 9 37-3 40 33 26 24-5 51-37 26-73 4-28 20-48 3zm556-30q-15-27 22-37 1-40 40-33 30-20 47 13 36 1 31 38 10 31-26 36-29 14-51-4-38 19-63-13z" fill="#8a586d"/>
+        <path d="M21 267q-5-24 30-23 12-24 38-12 22-9 41 11m476 10q22-21 40-11 26-19 57 1" fill="none" stroke="#e3a08c" opacity=".52" stroke-width="3"/>
+        <path d="M593 449V358" stroke="#553c50" stroke-width="4"/>
+        <rect x="549" y="346" width="88" height="21" rx="2" fill="#553c50" stroke="#edc4a0"/>
+        <text x="593" y="360.5" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="750" font-size="11" letter-spacing="1" fill="#fff0d7">ORANGE ST</text>
+        <path d="M39 492l42 2m482-1 35-7M13 549l98 3m426 17 132-23" stroke="#f6cdab" opacity=".55"/>
+        <rect width="720" height="586" fill="url(#grain)" opacity=".38"/>
+        <rect x="11" y="11" width="698" height="564" fill="none" stroke="#ffdfb5" opacity=".65"/>
+      </svg>
+      <figcaption>Orange Street, Wyandotte · Original streetscape illustration</figcaption>
+    </figure>
+  </div>
+</header>
+<div class="ribbon">
+  <div class="wrap">
+    <span class="eyebrow">Wyandotte, Michigan</span>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+<main>
+  <section class="wrap project" aria-labelledby="project-heading">
+    <div class="project-grid">
+      <div class="project-intro">
+        <p class="eyebrow">What ExteriorGrae does</p>
+        <h2 id="project-heading">Home exterior work.</h2>
+        <p>ExteriorGrae LLC specializes in the outside of the home. Describe the part of your exterior you want to change so the conversation starts with the house itself.</p>
+      </div>
+      <div class="brief">
+        <h3>What to share about your project</h3>
+        <dl>
+          <div><dt>The house</dt><dd>Where it’s located and which side or area needs attention.</dd></div>
+          <div><dt>Scope</dt><dd>What you’re seeing now and what you’d like to change.</dd></div>
+          <div><dt>The timing</dt><dd>When you’d like to start and any dates you’re working around.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact ExteriorGrae</p>
+        <h2 id="contact-heading">Talk through the work.</h2>
+        <p class="contact-intro">Call to discuss your project, or email a photo that shows the area you have in mind.</p>
+      </div>
+      <div class="contact-links">
+        <a class="phone" href="tel:+17347965476">(734) 796-5476</a>
+        <a class="email" href="mailto:dgpokryfki@gmail.com?subject=Home%20exterior%20project">dgpokryfki@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap closing">
+  <p class="note"><strong>Owner preview.</strong> We’ll confirm your current hours and service list with you.</p>
+  <div class="footer-line"><strong>ExteriorGrae LLC</strong><span>669 Orange St, Wyandotte, MI 48192</span></div>
+</footer>
+<a class="button mobile" href="tel:+17347965476">Call (734) 796-5476</a>
+</body>
+</html>
