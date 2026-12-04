@@ -2,42 +2,224 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>My Sweets &amp; Savories Baking Co. · Local website sample</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="My Sweets &amp; Savories Baking Co. in Grosse Ile, Michigan. Call to ask about current bakes and dietary options.">
+<title>My Sweets &amp; Savories Baking Co. | Grosse Ile, Michigan</title>
 <style>
-:root{--bg:#fef2df;--ink:#50351d;--accent:#f4cd7c}
+:root{
+  --paper:#fff6e8; --ink:#302033; --plum:#492646; --berry:#842753;
+  --lilac:#e9d8e9; --gold:#f5d599; --rule:#bc9fae; --serif:Georgia,serif;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
-.wrap{width:min(70rem,calc(100% - 2.25rem));margin:auto}
-header,footer{padding:1.25rem 0}
-header{border-bottom:2px solid var(--accent);font-weight:700}
-main{padding:clamp(2rem,7vw,6rem) 0}
-h1{font:700 clamp(2.5rem,7vw,5.25rem)/1.02 Georgia, serif;max-width:16ch;margin:.35em 0}
-h2{font-size:1.25rem;margin:0 0 .5rem}
-p{margin:0 0 .75rem}
-.options{padding:1.35rem}
-li+li{margin-top:.45rem}
-footer{border-top:1px solid var(--accent)}
-.intro{text-align:center;padding:3rem 1rem;background:var(--accent);color:#302035;border-radius:1rem}.intro h1{margin-inline:auto}.options{margin:1.2rem auto;max-width:42rem;text-align:center}.options ul{padding:0;list-style:none}
-@media(max-width:42rem){.hero,.options ul{display:block}.options{margin-top:1rem}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+h1,h2,p,figure{margin:0}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{width:min(1140px,calc(100% - 48px));margin-inline:auto}
+header{border-top:6px solid var(--plum);border-bottom:1px solid var(--rule)}
+header .wrap,.wordmark,nav,.footer-grid{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header .wrap{min-height:85px;padding-block:10px}
+.wordmark{justify-content:flex-start;gap:12px;text-decoration:none}
+.monogram{display:grid;place-items:center;width:45px;aspect-ratio:1;flex:none;border:1px solid var(--berry);border-radius:50% 50% 46% 46%;font:italic 1.65rem var(--serif);color:var(--berry)}
+.brand{font:700 1.18rem/1.12 var(--serif)}
+.brand small,.label{display:block;font:700 .875rem/1.4 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+.brand small{margin-top:4px;color:var(--berry)}
+nav a{min-height:44px;display:inline-flex;align-items:center;font-weight:650}
+.hero{display:grid;grid-template-columns:.86fr 1.14fr;align-items:center;gap:30px;padding-block:56px 46px}
+.label{color:var(--berry)}
+h1{font:400 clamp(3.3rem,6.1vw,5.85rem)/.93 var(--serif);letter-spacing:-.065em;margin:13px 0 20px}
+h1 em{color:var(--berry);display:block}
+.lede{max-width:34ch;font-size:1.08rem}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:8px 21px;border-radius:5px;background:var(--berry);color:white;text-decoration:none;font-weight:750}
+.button:hover{background:var(--plum)}
+.button svg{width:20px;height:20px;flex:none}
+.hero .button{margin-top:22px}
+.hero figure{min-width:0}
+.hero figure svg{display:block;width:100%;height:auto;border:1px solid #996b82;border-radius:46% 46% 8px 8px / 14% 14% 8px 8px}
+figcaption{font-size:.8rem;text-align:right;margin-top:5px;color:#65495f}
+.contact{background:var(--plum);color:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px 48px;padding-block:35px}
+.contact h2{font:400 clamp(2rem,4vw,3rem)/1 var(--serif);letter-spacing:-.04em}
+.contact p{margin-top:8px}
+.contact-links{display:grid;justify-items:start}
+.contact-links a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.contact-links a:first-child{font:700 1.5rem var(--serif);color:var(--gold)}
+.options{padding-block:56px}
+.options-grid{display:grid;grid-template-columns:.9fr 1.1fr;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.option-art{display:grid;place-items:center;background:var(--lilac);border-right:1px solid var(--rule);padding:18px}
+.option-art svg{display:block;width:min(100%,370px);height:auto}
+.option-copy{padding:32px clamp(20px,4vw,50px)}
+.option-copy h2{font:400 clamp(2.1rem,4vw,3.6rem)/1 var(--serif);letter-spacing:-.045em}
+.option-copy p{margin-top:12px;max-width:43ch}
+.option-copy ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 0;padding:0}
+.option-copy li{font-weight:650;border:1px solid var(--rule);padding:5px 11px;border-radius:30px}
+footer{border-top:1px solid var(--rule)}
+.footer-grid{align-items:start;padding-block:24px;font-size:.875rem}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.preview{background:var(--lilac);border-left:3px solid var(--berry);padding:9px 12px;max-width:48ch}
+.sticky{display:none}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 32px)}
+  header .wrap{min-height:72px;gap:10px}
+  .wordmark{gap:8px}
+  .brand{font-size:1rem}
+  .brand small{font-size:.8rem}
+  .monogram{width:36px}
+  nav a:first-child{display:none}
+  .hero{grid-template-columns:1fr;gap:20px;padding-block:28px 21px}
+  .hero .button{width:100%;margin-top:16px}
+  h1{font-size:clamp(3.05rem,12vw,5rem);margin-block:9px 13px}
+  .contact .wrap{grid-template-columns:1fr;gap:10px;padding-block:25px}
+  .options{padding-block:30px}
+  .options-grid{grid-template-columns:1fr}
+  .option-art{border-right:0;border-bottom:1px solid var(--rule);padding:8px 16px}
+  .option-art svg{width:min(100%,300px)}
+  .option-copy{padding:22px 16px}
+  .footer-grid{display:grid;gap:8px;padding-block:18px}
+  body{padding-bottom:calc(55px + env(safe-area-inset-bottom))}
+  html{scroll-padding-bottom:calc(55px + env(safe-area-inset-bottom))}
+  .sticky{display:block;position:fixed;z-index:1;bottom:0;inset-inline:0;background:var(--paper);border-top:1px solid var(--rule);padding:5px max(16px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+  .sticky .button{width:100%;min-height:44px}
+}
 </style>
 </head>
-<body>
-<header><div class="wrap">My Sweets &amp; Savories Baking Co.</div></header>
-<main class="wrap">
-  <div class="hero">
-    <section class="intro" aria-labelledby="headline">
-      <p>Bakery · Grosse Ile, Michigan</p>
-      <h1 id="headline">Ask about your next bake</h1>
-      <p>Grosse Ile, MI</p>
-    </section>
-    <section class="options" aria-labelledby="visit">
-      <h2 id="visit">Before your visit or inquiry</h2>
-      <ul><li>Ask what’s on the menu</li><li>Confirm order and pickup details</li></ul>
-    </section>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="crust" x2=".2" y2="1"><stop stop-color="#ffe19c"/><stop offset=".58" stop-color="#e7a250"/><stop offset="1" stop-color="#af5b39"/></linearGradient>
+    <linearGradient id="bowl-glaze" x2=".9" y2=".6"><stop stop-color="#efbfdb"/><stop offset="1" stop-color="#a45b91"/></linearGradient>
+    <pattern id="linen" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+      <rect width="24" height="24" fill="#f5d7db"/>
+      <path d="M0 0h24v7H0zm0 0h7v24H0z" fill="#9b4f77" opacity=".32"/>
+      <path d="M0 0h7v7H0z" fill="#794666" opacity=".42"/>
+    </pattern>
+    <pattern id="grain" width="9" height="11" patternUnits="userSpaceOnUse">
+      <path d="M1 2h1m4 6h1" stroke="#4b233f" opacity=".18" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <symbol id="phone" viewBox="0 0 24 24">
+    <path d="M6 3h3l2 5-2 2c1 2.5 2.5 4 5 5l2-2 5 2v3c0 2-1 3-3 3A17 17 0 0 1 3 6c0-2 1-3 3-3Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="sweet-bake" viewBox="0 0 200 146">
+    <path d="M18 73c-3 17 5 40 21 51 29 22 95 22 125 0 13-10 23-33 18-50" fill="url(#crust)" stroke="#733b37" stroke-width="3"/>
+    <path d="M35 96l5 23m15-14 4 25m17-20 3 25m20-23v26m21-28-2 26m22-30-4 24m21-31-5 21m20-30-4 14" fill="none" stroke="#a65a39" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="100" cy="73" rx="83" ry="40" fill="#f8c77e" stroke="#733b37" stroke-width="3"/>
+    <ellipse cx="100" cy="73" rx="71" ry="31" fill="#872c51" stroke="#b75849" stroke-width="2"/>
+    <path d="M45 69c18-13 40-18 69-14m9 41c14-1 26-6 33-10" fill="none" stroke="#c9627a" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="#aa385b" stroke="#6e2345" stroke-width="1.5">
+      <circle cx="62" cy="74" r="9"/><circle cx="84" cy="60" r="10"/><circle cx="101" cy="79" r="11"/>
+      <circle cx="119" cy="62" r="9"/><circle cx="144" cy="69" r="10"/><circle cx="132" cy="86" r="8"/>
+      <circle cx="79" cy="87" r="8"/><circle cx="110" cy="94" r="7"/>
+    </g>
+    <path d="M30 61q12-12 32-16m71 1q20 3 35 16M56 80l2-4m22-10 3-2m13 13 4-3m43-9 3-2m-17 19 3-2" fill="none" stroke="#ffe3b1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M103 72q0-15 16-18-2 13-16 18zm0 0Q91 65 90 55q15 1 13 17Z" fill="#476d58" stroke="#324c45" stroke-width="1.5"/>
+  </symbol>
+  <symbol id="savory-bake" viewBox="0 0 216 155">
+    <path d="M19 111c-4-22 14-55 44-73 32-20 76-24 104-14 16 5 27 18 33 35 8 22 6 41-10 56-18 16-60 22-97 26-36 4-67-5-74-30Z" fill="url(#crust)" stroke="#733b37" stroke-width="3"/>
+    <path d="M22 111q14 25 69 22c43-3 81-14 106-41m-168 26c36 20 118 3 147-11" fill="none" stroke="#f6c581" stroke-width="3" stroke-linecap="round"/>
+    <path d="M44 95c15-30 47-50 79-55-28 13-47 27-58 47Zm34-1c16-27 43-46 69-51-22 15-37 28-47 48Zm35-1c16-24 37-40 58-44-17 13-29 24-39 41Z" fill="#fff0c3" stroke="#b16a45" stroke-width="2"/>
+    <path d="M51 68q20-21 49-28m50 57 28-11m-11 15 18-9m-34-59 13 3m-118 76 12 2" fill="none" stroke="#8d5038" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#46614b"><ellipse cx="84" cy="105" rx="6" ry="1.6" transform="rotate(-23 84 105)"/>
+      <ellipse cx="105" cy="112" rx="6" ry="1.6" transform="rotate(19 105 112)"/><ellipse cx="125" cy="104" rx="6" ry="1.5" transform="rotate(-21 125 104)"/>
+      <ellipse cx="169" cy="73" rx="6" ry="1.5" transform="rotate(-33 169 73)"/><ellipse cx="178" cy="77" rx="6" ry="1.5" transform="rotate(8 178 77)"/>
+    </g>
+  </symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <a class="wordmark" href="#top">
+      <span class="monogram" aria-hidden="true">&amp;</span>
+      <span class="brand">My Sweets &amp; Savories<small>Baking Co.</small></span>
+    </a>
+    <nav aria-label="Main navigation"><a href="#options">Baking options</a><a href="#contact">Contact</a></nav>
   </div>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="headline">
+    <div>
+      <p class="label">Grosse Ile, Michigan</p>
+      <h1 id="headline">Sweet &amp; savory.<em>Island baked.</em></h1>
+      <p class="lede">Ask what’s baking and talk through your order with the bakery.</p>
+      <a class="button" href="tel:+17346268263"><svg aria-hidden="true"><use href="#phone"/></svg>Call (734) 626-8263</a>
+    </div>
+    <figure>
+      <svg viewBox="0 0 560 425" role="img" aria-labelledby="art-title">
+        <title id="art-title">A berry tart, a scored savory loaf and a ceramic mixing bowl overlooking the Grosse Ile bridge</title>
+        <path fill="#e9cfdf" d="M0 0h560v425H0z"/>
+        <circle cx="403" cy="79" r="43" fill="#fff0c8"/>
+        <path d="M0 115q65-22 130 0 48-13 101 0 69-24 135-4 89-22 194 2v113H0Z" fill="#8a9b8b"/>
+        <path d="M0 143q91-8 160 3t190-5q125-4 210 6v150H0Z" fill="#789599"/>
+        <g fill="none" stroke="#3e5661" stroke-width="2.8" stroke-linejoin="round">
+          <path d="M22 146h516M42 146v27m115-27v28m123-28v29m123-29v28m115-28v27"/>
+          <path d="M42 146l23-28h69l23 28 26-32h71l26 32 26-32h71l26 32 23-28h69l23 28"/>
+          <path d="M42 146l36-28 18 28 18-28 19 28 12-14m12 14 40-32 20 32 19-32 22 32 10-15m12 15 40-32 20 32 19-32 22 32 10-15m12 15 36-28 18 28 18-28 19 28 13-14"/>
+        </g>
+        <path d="M22 198q36-6 72 0m12-16q30-5 58 0m166 10q31-6 57 0m28-12q48-5 105 0m-43 39q36-5 62 0" fill="none" stroke="#e2e9d6" stroke-width="2" opacity=".7" stroke-linecap="round"/>
+        <path d="M0 278q237-41 560 0v147H0Z" fill="#b67b69"/>
+        <path d="M0 301q88-11 163-12m255 35q76 1 142 12M0 389q119-20 235-17m228 36q49-2 97 4" fill="none" stroke="#8d545a" stroke-width="2" opacity=".75"/>
+        <path d="M85 324l270-52 159 100-276 53Z" fill="url(#linen)" stroke="#8f5571" stroke-width="2"/>
+        <ellipse cx="208" cy="287" rx="106" ry="15" fill="#663e55" opacity=".35"/>
+        <path d="M102 234q99 28 198 0-15 47-62 57h-71q-47-12-65-57Z" fill="url(#bowl-glaze)" stroke="#693e68" stroke-width="2.5"/>
+        <path d="M117 256q85 35 166 0m-152 13q71 28 137 1" fill="none" stroke="#663962" stroke-width="2"/>
+        <ellipse cx="201" cy="234" rx="99" ry="23" fill="#f2cee3" stroke="#693e68" stroke-width="2.5"/>
+        <ellipse cx="201" cy="235" rx="86" ry="15" fill="#9c638f"/>
+        <path d="M122 241q38-16 76-8t82 8q-80 19-158 0" fill="#f4d79c"/>
+        <g transform="translate(226 210) rotate(50)" fill="none" stroke-linecap="round">
+          <path d="M0-46V0" stroke="#704459" stroke-width="10"/><path d="M-1-44v34" stroke="#cf9179" stroke-width="5"/>
+          <path d="M0-1C-4 10-21 16-21 33a21 21 0 0 0 42 0C21 16 4 10 0-1Zm0 0c-3 14-10 24-10 36 0 10 4 19 10 19s10-9 10-19C10 23 3 13 0-1Z" stroke="#4c4b63" stroke-width="2"/>
+        </g>
+        <ellipse cx="361" cy="337" rx="148" ry="45" fill="#683c54" opacity=".45"/>
+        <ellipse cx="362" cy="326" rx="147" ry="49" fill="#efe1e5" stroke="#714766" stroke-width="2.5"/>
+        <ellipse cx="362" cy="325" rx="131" ry="37" fill="none" stroke="#b98fac" stroke-width="2"/>
+        <use href="#savory-bake" x="300" y="211" width="218" height="157"/>
+        <use href="#sweet-bake" x="201" y="258" width="191" height="140"/>
+        <path d="M0 0h560v425H0z" fill="url(#grain)"/>
+      </svg>
+      <figcaption>Illustrated bakery scene</figcaption>
+    </figure>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Have a date in mind?</h2>
+        <p>Ask what’s available, how far ahead to order and how to receive it.</p>
+      </div>
+      <div class="contact-links">
+        <a href="tel:+17346268263">(734) 626-8263</a>
+        <a href="mailto:mysweetsnsavories@gmail.com">mysweetsnsavories@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="options wrap" id="options" aria-labelledby="options-title">
+    <div class="options-grid">
+      <div class="option-art" aria-hidden="true">
+        <svg viewBox="0 0 390 190">
+          <ellipse cx="196" cy="105" rx="165" ry="62" fill="#ad7d9d" opacity=".45"/>
+          <ellipse cx="195" cy="96" rx="166" ry="63" fill="#fff3df" stroke="#754f76" stroke-width="2"/>
+          <ellipse cx="195" cy="96" rx="149" ry="51" fill="none" stroke="#a47f9d" stroke-width="2"/>
+          <path d="M54 127l227-72 45 53-217 53Z" fill="url(#linen)" stroke="#bd88a5"/>
+          <use href="#savory-bake" x="170" y="20" width="173" height="124" transform="rotate(8 255 90)"/>
+          <use href="#sweet-bake" x="52" y="46" width="165" height="120" transform="rotate(-9 137 106)"/>
+          <path d="M54 165q47 13 94 12m132-5q33-3 52-14" fill="none" stroke="#9c658e" opacity=".65" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="option-copy">
+        <h2 id="options-title">Baking options</h2>
+        <p>The bakery lists these options on its public profile. Ask which bakes are available and mention any ingredients you need to avoid.</p>
+        <ul><li>Gluten-free</li><li>Dairy-free</li><li>Egg-free</li></ul>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><p>Website concept for review. Confirm current offerings, order lead times and pickup details.</p></div></footer>
+<footer id="bakery-info">
+  <div class="wrap footer-grid">
+    <div><strong>My Sweets &amp; Savories Baking Co.</strong><br><a href="https://nextdoor.com/pages/my-sweets-savories-baking-co-grosse-ile-township-mi/">Bakery profile on Nextdoor</a></div>
+    <p class="preview"><strong>Owner preview.</strong> We’ll confirm your current bakes, hours and ordering details with you.</p>
+  </div>
+</footer>
+<div class="sticky"><a class="button" href="tel:+17346268263"><svg aria-hidden="true"><use href="#phone"/></svg>Call the bakery</a></div>
 </body>
 </html>
