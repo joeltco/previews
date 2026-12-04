@@ -4,40 +4,207 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Majestic Cuts · Local website sample</title>
+<meta name="description" content="Majestic Cuts in Ecorse, Michigan. Call Warren for haircuts, beard grooming and hot towel service, or see appointments on Booksy.">
+<title>Majestic Cuts | Barber in Ecorse, MI</title>
 <style>
-:root{--bg:#2b191b;--ink:#fff7ee;--accent:#f2b496}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
-.wrap{width:min(70rem,calc(100% - 2.25rem));margin:auto}
-header,footer{padding:1.25rem 0}
-header{border-bottom:2px solid var(--accent);font-weight:700}
-main{padding:clamp(2rem,7vw,6rem) 0}
-h1{font:700 clamp(2.5rem,7vw,5.25rem)/1.02 system-ui, sans-serif;max-width:16ch;margin:.35em 0}
-h2{font-size:1.25rem;margin:0 0 .5rem}
-p{margin:0 0 .75rem}
-.options{padding:1.35rem}
-li+li{margin-top:.45rem}
-footer{border-top:1px solid var(--accent)}
-.hero{max-width:52rem;margin:auto}.options{padding:0}.options ul{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:0;list-style:none}.options li{background:var(--accent);color:#321e32;border-radius:.5rem;padding:1.25rem}
-@media(max-width:42rem){.hero,.options ul{display:block}.options{margin-top:1rem}}
+:root {
+  color-scheme: light;
+  --night: #102b2a;
+  --deep: #0a2322;
+  --mint: #d5ef88;
+  --paper: #f3f2e6;
+  --ink: #17312e;
+  --line: #c6cdba;
+  --muted: #415953;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .24em; }
+a:focus-visible { outline: 3px solid #b66e28; outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+.wrap { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
+.mast, .hero { color: var(--paper); background: var(--night); }
+.mast .wrap { min-height: 5.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #547069; }
+.wordmark { display: inline-block; text-decoration: none; font: 900 1.34rem/.92 system-ui, sans-serif; text-transform: uppercase; letter-spacing: -.065em; }
+.wordmark span { color: var(--mint); }
+nav { display: flex; gap: clamp(1rem, 4vw, 2.4rem); font-size: .9rem; font-weight: 650; }
+nav a { display: grid; align-items: center; min-height: 44px; text-decoration: none; }
+nav a:hover, .text-link:hover { text-decoration: underline; }
+.hero-grid { min-height: 37rem; display: grid; grid-template-columns: 1fr 1.14fr; align-items: center; gap: 1.1rem; padding-block: 3.25rem; }
+.eyebrow { font-size: .81rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+.hero .eyebrow { color: var(--mint); }
+h1, h2 { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.062em; }
+h1 { font-size: clamp(4.5rem, 8vw, 7.25rem); line-height: .82; margin-block: 1.3rem 1.55rem; }
+h1 em { color: var(--mint); font-weight: inherit; }
+.hero-copy > p:not(.eyebrow) { color: #e0e9df; max-width: 31ch; font-size: 1.13rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.2rem; margin-top: 1.65rem; }
+.button { display: inline-flex; min-height: 3.35rem; align-items: center; justify-content: center; gap: .6rem; padding: .65rem 1.15rem; background: var(--mint); color: var(--deep); font-weight: 800; text-decoration: none; }
+.button:hover { background: #ebf9bf; }
+.button svg { width: 1.1rem; height: 1.1rem; }
+.text-link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; text-decoration-thickness: 1px; }
+.art { border: 1px solid #527069; background: var(--deep); }
+.art svg { display: block; width: 100%; height: auto; }
+.visit { background: var(--mint); }
+.visit-grid { display: grid; grid-template-columns: .9fr 1fr 1fr; gap: 2rem; padding-block: 2.9rem; align-items: start; }
+h2 { font-size: clamp(2.8rem, 5.7vw, 5.35rem); line-height: .95; }
+.visit h2 { font-size: clamp(2.5rem, 4vw, 3.65rem); }
+.visit p, address { margin-top: .4rem; }
+address { font-style: normal; }
+.services { padding-block: clamp(3.4rem, 8vw, 7rem); }
+.services-head { margin-bottom: 2rem; }
+.services-head .eyebrow { color: var(--muted); margin-bottom: .8rem; }
+.menu { display: grid; grid-template-columns: 1.04fr 1fr; border: 1px solid var(--line); }
+.feature { display: flex; flex-direction: column; justify-content: space-between; min-height: 19rem; gap: 2rem; background: var(--night); color: var(--paper); padding: clamp(1.45rem, 4vw, 3rem); }
+.feature svg { width: 8rem; height: auto; color: var(--mint); }
+.feature h3 { font: 400 clamp(2rem, 4.5vw, 3.7rem)/1 Georgia, serif; letter-spacing: -.035em; }
+.feature p { color: #dbe6dc; margin-top: .6rem; }
+.menu-list { list-style: none; padding: 0; margin: 0; display: grid; }
+.menu-list li { padding: 1.35rem clamp(1.4rem, 3vw, 2.4rem); align-content: center; }
+.menu-list li + li { border-top: 1px solid var(--line); }
+.menu-list h3 { font-size: 1.14rem; }
+.menu-list p { margin-top: .25rem; color: var(--muted); }
+footer { background: var(--deep); color: var(--paper); padding-block: 2rem; }
+.footer-line { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.owner-note { margin-top: 1.4rem; border-left: 2px solid #9fb16d; padding-left: .8rem; color: #d4e0d3; font-size: .84rem; }
+.owner-note strong { display: block; color: var(--mint); margin-bottom: .15rem; }
+@media (max-width: 54rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .mast .wrap { min-height: 4.5rem; }
+  .hero-grid { grid-template-columns: 1fr; gap: 1.55rem; min-height: 0; padding-block: 2.35rem 1rem; }
+  h1 { font-size: clamp(4rem, 13vw, 6.65rem); }
+  .actions { gap: .35rem; }
+  .actions > a { width: 100%; justify-content: center; }
+  .visit-grid { grid-template-columns: 1fr 1fr; column-gap: 1rem; row-gap: 1.45rem; padding-block: 2.15rem 1.45rem; }
+  .visit h2 { grid-column: 1 / -1; }
+  .menu { grid-template-columns: 1fr; }
+  .feature { min-height: 12rem; gap: 1rem; }
+  .feature svg { width: 5.75rem; }
+}
+@media (max-width: 22rem) {
+  .visit-grid { grid-template-columns: 1fr; }
+}
 </style>
 </head>
-<body>
-<header><div class="wrap">Majestic Cuts</div></header>
-<main class="wrap">
-  <div class="hero">
-    <section class="intro" aria-labelledby="headline">
-      <p>Barber shop · Ecorse, Michigan</p>
-      <h1 id="headline">A place for your next cut</h1>
-      <p>Ecorse, MI</p>
-    </section>
-    <section class="options" aria-labelledby="visit">
-      <h2 id="visit">Before your visit or inquiry</h2>
-      <ul><li>Ask which services are available</li><li>Confirm the shop address</li></ul>
-    </section>
+<body id="top">
+<header class="mast">
+  <div class="wrap">
+    <a class="wordmark" href="#top">Majestic <span>Cuts</span></a>
+    <nav aria-label="Main navigation"><a href="#visit">Visit</a><a href="#services">Services</a></nav>
   </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Barbershop · Ecorse, Michigan</p>
+        <h1 id="title">In Warren’s<br><em>chair.</em></h1>
+        <p>Fades, tapers and beard grooming on West Jefferson.</p>
+        <div class="actions">
+          <a class="button" href="tel:+13134774599">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3l-5-2-2 2a13 13 0 0 1-7-7l2-2Z"/></svg>
+            Call (313) 477-4599
+          </a>
+          <a class="text-link" href="https://booksy.com/en-us/9182_barberwizard_barber-shop_23797_ecorse">Book on Booksy</a>
+        </div>
+      </div>
+      <figure class="art">
+        <svg viewBox="0 0 600 470" role="img" aria-labelledby="art-title" xmlns="http://www.w3.org/2000/svg">
+          <title id="art-title">A barber’s clipper over an illustrated Detroit River shoreline at Ecorse</title>
+          <defs>
+            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7aa197" stroke-opacity=".17"/></pattern>
+            <linearGradient id="metal"><stop stop-color="#738871"/><stop offset=".28" stop-color="#f2eed1"/><stop offset=".55" stop-color="#c5d0a6"/><stop offset=".8" stop-color="#f5f0ce"/><stop offset="1" stop-color="#8fa285"/></linearGradient>
+            <linearGradient id="body" x2="1" y2=".35"><stop stop-color="#426858"/><stop offset=".36" stop-color="#284d42"/><stop offset="1" stop-color="#112e2a"/></linearGradient>
+            <pattern id="grip" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 2h6" stroke="#b4cf9d" stroke-opacity=".36"/></pattern>
+          </defs>
+          <path fill="#0b2726" d="M0 0h600v470H0z"/>
+          <path fill="url(#grid)" d="M0 0h600v470H0z"/>
+          <path d="M600 0H345l12 56 42 33 35 74 4 52 47 68 36 20 24 79 55 46z" fill="#1b4240"/>
+          <path d="M345 0l12 56 42 33 35 74 4 52 47 68 36 20 24 79 55 46" fill="none" stroke="#8aab85" stroke-width="2"/>
+          <g fill="none" stroke="#86a59a" stroke-opacity=".42">
+            <path d="M374 0l10 43 33 30 44 78 7 51 40 64 36 23 23 75 33 30"/>
+            <path d="M402 0l9 32 26 24 49 81 11 53 36 61 33 22 23 73 11 12"/>
+            <path d="M430 0l9 23 23 21 48 76 13 56 35 59 33 22 9 39"/>
+            <path d="M467 0l19 18 49 86 17 55 29 60 19 12"/>
+          </g>
+          <g fill="none" stroke="#75998d" stroke-opacity=".45">
+            <path d="M291 0l7 68 45 43 27 64 6 57 50 74 45 32 24 78 44 54"/>
+            <path d="M170 0l-13 75 78 53 31 76 3 75 47 76 58 53 24 62M79 0l7 78 51 74 20 90-5 53 46 100 79 75"/>
+            <path d="M0 78l86 0 71-3 141-7 59-12M0 150l137 2 98-24 108-17 56-22M0 231l157 11 109-38 104-29 64-12M0 322l152-27 117-16 107-47 62-17M0 415l198-20 118-40 110-49 59-23M103 470l95-75m176 13 97-70 50-35"/>
+          </g>
+          <path d="M320 0l9 65 44 38 30 67 7 58 48 67 43 26 24 78 57 71" fill="none" stroke="#cbe781" stroke-opacity=".75" stroke-dasharray="3 7" stroke-width="2"/>
+          <text x="31" y="47" fill="#d5ef88" font-family="system-ui,sans-serif" font-size="17" font-weight="750" letter-spacing="4">ECORSE, MI</text>
+          <text x="506" y="93" fill="#c2d8c3" font-family="system-ui,sans-serif" font-size="13" letter-spacing="2" transform="rotate(61 506 93)">DETROIT RIVER</text>
+          <path d="M31 65h65" stroke="#9bb977"/>
+          <ellipse cx="294" cy="404" rx="148" ry="16" fill="#041816" opacity=".7"/>
+          <g transform="rotate(22 302 233)">
+            <path d="M287 376h38v19q-19 14-38 0z" fill="#0c201b" stroke="#829f83" stroke-width="2"/>
+            <path d="M274 150h66l16 54-8 129q-3 41-35 49h-12q-33-8-37-49l-8-129z" fill="url(#body)" stroke="#a5c18d" stroke-width="2"/>
+            <path d="M270 210l9 119q4 31 21 40M342 221l-8 109q-2 22-12 33" fill="none" stroke="#99b698" stroke-opacity=".55" stroke-width="2"/>
+            <path d="M255 124h103v41l-14 22h-76l-13-22z" fill="url(#metal)" stroke="#ecedc9" stroke-width="2"/>
+            <path d="M248 104h117v47H248z" fill="url(#metal)" stroke="#edf0ca" stroke-width="2"/>
+            <path d="M253 105V90m9 15V88m9 17V86m9 19V85m9 20V84m9 21V84m9 21V84m9 21V84m9 21V84m9 21V85m9 20V86m9 19V88m9 17V90" stroke="#e6ecc5" stroke-width="4" stroke-linecap="round"/>
+            <path d="M253 141h107m-97 23h86" stroke="#6b856c" stroke-width="2"/>
+            <circle cx="281" cy="128" r="5" fill="#547061"/><circle cx="332" cy="128" r="5" fill="#547061"/>
+            <path d="M352 177l19 4v11l-17 2" fill="#adc097" stroke="#dae6bd" stroke-width="2"/>
+            <rect x="283" y="224" width="47" height="107" rx="21" fill="#15362d" stroke="#7c9a78"/>
+            <rect x="288" y="230" width="37" height="95" rx="17" fill="url(#grip)"/>
+            <rect x="298" y="204" width="17" height="8" rx="4" fill="#d5ef88"/>
+          </g>
+          <g fill="none" stroke="#d5ef88" stroke-width="1.5">
+            <path d="M132 283v32m-16-16h32m288 29v24m-12-12h24"/>
+            <circle cx="132" cy="299" r="4" fill="#d5ef88"/>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Address and menu: Warren Williams’s Barberwizard profile on Booksy. Phone and trade name: Telegram News business directory. -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit-grid">
+      <h2 id="visit-title">Find the shop</h2>
+      <div>
+        <h3 class="eyebrow">Address</h3>
+        <address>3411 W Jefferson Ave<br>Ecorse, MI 48229</address>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=3411+W+Jefferson+Ave+Ecorse+MI+48229">Get directions</a>
+      </div>
+      <div>
+        <h3 class="eyebrow">Hours</h3>
+        <p>See this week’s schedule.</p>
+        <a class="text-link" href="https://booksy.com/en-us/9182_barberwizard_barber-shop_23797_ecorse">Hours on Booksy</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap services" id="services" aria-labelledby="services-title">
+    <div class="services-head">
+      <p class="eyebrow">Hair &amp; face</p>
+      <h2 id="services-title">The barber menu</h2>
+    </div>
+    <div class="menu">
+      <div class="feature">
+        <svg viewBox="0 0 132 62" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M9 42h111a5 5 0 0 1 0 10H9a5 5 0 0 1 0-10Zm7 0V15m8 27V10m8 32V8m8 34V8m8 34V8m8 34V8m8 34V8m8 34V8m8 34V8m8 34V8m8 34V8m8 34V10m8 32V15" stroke-linecap="round"/>
+        </svg>
+        <div><h3>Haircuts</h3><p>Fades, tapers, afros and shear cuts.</p></div>
+      </div>
+      <ul class="menu-list" role="list">
+        <li><h3>Beard trim or shave</h3><p>Facial hair grooming on its own.</p></li>
+        <li><h3>Full hair &amp; face</h3><p>A haircut and facial hair grooming in one appointment.</p></li>
+        <li><h3>Mini-presidential</h3><p>A hair and face trim with a hot towel and steam.</p></li>
+        <li><h3>Presidential Service</h3><p>A cut, razor line-up, beard trim or shave, and a hot towel facial.</p></li>
+      </ul>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><p>Website concept for review. Confirm the current address, contact email and booking options.</p></div></footer>
+<footer>
+  <div class="wrap">
+    <div class="footer-line">
+      <a class="wordmark" href="#top">Majestic <span>Cuts</span></a>
+      <a class="text-link" href="tel:+13134774599">Call the shop</a>
+    </div>
+    <p class="owner-note"><strong>Owner preview</strong> We’ll confirm the shop address, hours and service list with you.</p>
+  </div>
+</footer>
 </body>
 </html>
